@@ -2,6 +2,8 @@
 
 **13 Power BI projects with their data, data models and 203 DAX measures.**
 
+**This is a selection.** I have published [34 Power BI reports](https://nabeelyusufanalytics.shop/powerbi/) and [34 matching Tableau versions](https://nabeelyusufanalytics.shop/tableau/) on my website. The 13 here come from my main projects. Most of the other 21 are shorter pieces on public datasets, and you can open or download them from the website.
+
 ![NHS A&E dashboard](screenshots/NHS_AE_capacity_1.png)
 
 | Dashboard | Question | Measures |
@@ -20,7 +22,7 @@
 | [Where my money went](Where%20my%20money%20went) | [Did a budget audit work? (synthetic data)](https://nabeelyusufanalytics.shop/spending/) | 14 |
 | [Qibla travel business](Qibla%20travel%20business) | [Which marketing brings bookings at the lowest cost? (synthetic data)](https://nabeelyusufanalytics.shop/qibla/) | 22 |
 
-There are pictures of every dashboard in [`screenshots`](screenshots), and more reports [on my website](https://nabeelyusufanalytics.shop/powerbi/).
+There are pictures of every dashboard in [`screenshots`](screenshots).
 
 ## Where to look
 
