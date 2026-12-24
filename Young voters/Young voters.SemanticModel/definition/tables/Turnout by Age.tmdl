@@ -1,0 +1,89 @@
+/// Ipsos How Britain Voted: estimated turnout by age group, 1997-2024. Fact table.
+table 'Turnout by Age'
+	lineageTag: 6e951204-03f4-5b4f-9641-9e76e2481104
+
+	/// Ipsos estimated turnout for the age group and election in context.
+	measure Turnout = DIVIDE(AVERAGE('Turnout by Age'[Turnout (%)]), 100)
+		formatString: 0%
+		displayFolder: Age
+		lineageTag: ab9f4e3d-b953-5b78-853f-134c7c9803a3
+
+	/// 65+ turnout minus 18-24 turnout, 2024.
+	measure 'Age Gap 2024 (points)' = CALCULATE(AVERAGE('Turnout by Age'[Turnout (%)]), 'Turnout by Age'[Election] = 2024, 'Age Group'[Age Group] = "65+") - CALCULATE(AVERAGE('Turnout by Age'[Turnout (%)]), 'Turnout by Age'[Election] = 2024, 'Age Group'[Age Group] = "18-24")
+		formatString: 0
+		displayFolder: Age
+		lineageTag: ce4742f6-60d9-5e12-a623-3829c938d107
+
+	/// 18-24 turnout as a share of 65+ turnout, 2024 (about half).
+	measure 'Young vs Old Ratio 2024' = DIVIDE(CALCULATE(AVERAGE('Turnout by Age'[Turnout (%)]), 'Turnout by Age'[Election] = 2024, 'Age Group'[Age Group] = "18-24"), CALCULATE(AVERAGE('Turnout by Age'[Turnout (%)]), 'Turnout by Age'[Election] = 2024, 'Age Group'[Age Group] = "65+"))
+		formatString: 0%
+		displayFolder: Age
+		lineageTag: a9712542-eaf1-549d-8385-fdfc5b39c114
+
+	column Election
+		dataType: int64
+		formatString: 0
+		lineageTag: d9ca0228-224f-5964-b9f4-7aaf85e5fbec
+		summarizeBy: none
+		sourceColumn: election
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Group Key'
+		dataType: string
+		isHidden
+		lineageTag: 420e9219-c2b0-5487-a5db-e8c36e079ae8
+		summarizeBy: none
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 478895df-9378-5d41-be7f-c84c843e8659
+		summarizeBy: none
+		sourceColumn: age_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Turnout (%)'
+		dataType: int64
+		formatString: 0
+		lineageTag: a2d270dc-f188-57e7-8326-e6c74f44fe74
+		summarizeBy: none
+		sourceColumn: turnout_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Measure Base'
+		dataType: string
+		lineageTag: 49c5c0da-7e13-5f61-b525-898dd0a75609
+		summarizeBy: none
+		sourceColumn: base
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Turnout by Age' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "turnout_by_age.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"election", Int64.Type},
+				            {"age_group", type text},
+				            {"age_order", Int64.Type},
+				            {"turnout_pct", Int64.Type},
+				            {"base", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

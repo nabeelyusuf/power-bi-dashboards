@@ -1,0 +1,232 @@
+/// One row per council and home type, September 2026, with the break-even 2-year rate (% a year).
+table Latest
+	lineageTag: 18000063-1c37-59fd-94b2-db42371789fd
+
+	/// Rent minus mortgage repayment, per month. Positive = buying is cheaper.
+	measure 'Monthly Gap' = SUM(Latest[rent]) - SUM(Latest[mortgage])
+		formatString: \£#,##0;-\£#,##0
+		displayFolder: Sep 2026
+		lineageTag: ee5e3a14-f12d-5ab6-a00b-89fe6dbcef39
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Median of rent minus repayment across the councils in view.
+	measure 'Typical Monthly Gap' = MEDIANX(Latest, Latest[rent] - Latest[mortgage])
+		formatString: \£#,##0;-\£#,##0
+		displayFolder: Sep 2026
+		lineageTag: a309fcd5-dfd3-5603-820a-2bd69ce970dd
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Councils = DISTINCTCOUNT(Latest[code])
+		formatString: #,##0
+		displayFolder: Sep 2026
+		lineageTag: 7cf8b0d2-12f7-568c-a3fc-314c89a5a565
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Councils Buying Cheaper Now' = SUM(Latest[buy_flag])
+		formatString: #,##0
+		displayFolder: Sep 2026
+		lineageTag: 52fe510c-da82-566f-917d-c2f6b636c497
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of councils in view where buying beats renting.
+	measure 'Share Buying Cheaper' = DIVIDE([Councils Buying Cheaper Now], [Councils])
+		formatString: 0%
+		displayFolder: Sep 2026
+		lineageTag: cf046104-7bab-5316-aa57-1b78849bb473
+
+	/// 2-year rate at which the repayment equals the rent.
+	measure 'Break-even Rate' = AVERAGE(Latest[breakeven_rate]) / 100
+		formatString: 0.00%
+		displayFolder: Sep 2026
+		lineageTag: 3ec797d1-95d5-5e61-8ae0-22aeb8173d19
+
+	/// 10% of the average price.
+	measure 'Deposit Needed' = SUM(Latest[price]) * 0.1
+		formatString: \£#,##0
+		displayFolder: Sep 2026
+		lineageTag: 8dd78868-4674-5c7c-8648-85820a358d09
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Rank of the council by monthly gap among councils in view (1 = buying saves most).
+	measure 'Gap Rank' = RANKX(ALLSELECTED(Council[Council]), [Monthly Gap], , DESC)
+		formatString: #,##0
+		displayFolder: Sep 2026
+		lineageTag: aa0c461c-e897-59e7-8775-226d177d8809
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column code
+		dataType: string
+		isHidden
+		lineageTag: 7bdb6d7e-392b-57a7-8ec6-2c8de1fc0b99
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column council
+		dataType: string
+		isHidden
+		lineageTag: bcae8c3d-4d79-55a9-99e8-74d6c82ccebd
+		summarizeBy: none
+		sourceColumn: council
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: ee8574e3-ff54-5cb1-893e-f9ff3ed77b31
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column price
+		dataType: int64
+		formatString: 0
+		lineageTag: 023a96f1-fe09-52ea-b7fe-0b4a932cffba
+		summarizeBy: none
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+	column rent
+		dataType: int64
+		formatString: 0
+		lineageTag: 919d6b3c-47bb-5f74-91cb-8528bf882aeb
+		summarizeBy: none
+		sourceColumn: rent
+
+		annotation SummarizationSetBy = Automatic
+
+	column mortgage
+		dataType: double
+		lineageTag: 451230b1-c9d1-5713-88e7-ac118687846b
+		summarizeBy: none
+		sourceColumn: mortgage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column breakeven_rate
+		dataType: double
+		lineageTag: b91c63a2-9c21-5eb5-a7fa-c9bf53805692
+		summarizeBy: none
+		sourceColumn: breakeven_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gap_2021
+		dataType: double
+		lineageTag: eb3229f5-bb6e-5ea7-b3a4-c88c9945cb93
+		summarizeBy: none
+		sourceColumn: gap_2021
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column price_ftb
+		dataType: int64
+		formatString: 0
+		lineageTag: 725d81e2-d20b-5d99-b0fd-82af92252319
+		summarizeBy: none
+		sourceColumn: price_ftb
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_type
+		dataType: string
+		isHidden
+		lineageTag: f9a45a89-5f70-584d-beaa-d3a6574310ad
+		summarizeBy: none
+		sourceColumn: home_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column lat
+		dataType: double
+		isHidden
+		lineageTag: b198a4e1-6e80-5a2c-aa36-8a808dcd947f
+		summarizeBy: none
+		sourceColumn: lat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column lon
+		dataType: double
+		isHidden
+		lineageTag: 58379070-047c-5cdd-9b4f-3c608a3a1481
+		summarizeBy: none
+		sourceColumn: lon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column buy_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: fb0c4c16-60d0-5cb1-9de9-5c61a3fc88fb
+		summarizeBy: none
+		sourceColumn: buy_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Buying cheaper when the monthly repayment is below the monthly rent.
+	column 'Who Wins' = IF(Latest[rent] > Latest[mortgage], "Buying cheaper", "Renting cheaper")
+		dataType: string
+		lineageTag: 6162b19f-0626-5de8-9fff-0792330834c5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Break-even rate against today's 5.37% and a fall to 4.50%.
+	column 'Versus Today' = IF(Latest[breakeven_rate] > 5.37, "Buying already cheaper", IF(Latest[breakeven_rate] > 4.5, "Cheaper if rates fall to 4.50%", "Needs rates below 4.50%"))
+		dataType: string
+		lineageTag: 8bc9cf4e-6723-53d0-8caf-3df3db955ac8
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Latest = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "latest_tab.csv"), [Delimiter = ",", Columns = 13, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"code", type text},
+				            {"council", type text},
+				            {"region", type text},
+				            {"price", Int64.Type},
+				            {"rent", Int64.Type},
+				            {"mortgage", type number},
+				            {"breakeven_rate", type number},
+				            {"gap_2021", type number},
+				            {"price_ftb", Int64.Type},
+				            {"home_type", type text},
+				            {"lat", type number},
+				            {"lon", type number},
+				            {"buy_flag", Int64.Type}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

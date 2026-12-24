@@ -1,0 +1,115 @@
+/// Monthly real pay: ONS real AWE (regular pay deflated by CPIH), January 2021 = 100. Fact table.
+table 'Real Pay'
+	lineageTag: 165fe84c-188f-55da-bd66-92e32e1ccea9
+
+	/// Real pay against January 2021. Blank where a month has no row in the current filter (e.g. the other colour series), so it never draws -100%.
+	measure 'Real Pay vs Jan 2021' =
+			VAR base =
+			    CALCULATE(AVERAGE('Real Pay'[Real Pay Index]), REMOVEFILTERS('Real Pay'), REMOVEFILTERS('Date'), 'Date'[Date] = DATE(2021, 1, 1))
+			VAR cur = AVERAGE('Real Pay'[Real Pay Index])
+			RETURN
+			    IF(ISBLANK(cur) || ISBLANK(base), BLANK(), DIVIDE(cur, base) - 1)
+		formatString: +0.0%;-0.0%
+		displayFolder: Pay
+		lineageTag: 655d45fe-b725-5cff-9ffb-c303946ef8a7
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Months in view when real pay was below its January 2021 level.
+	measure 'Months Below Jan 2021' = CALCULATE(COUNTROWS('Real Pay'), 'Real Pay'[Real Pay Index] < 100)
+		formatString: 0
+		displayFolder: Pay
+		lineageTag: 5986b6db-8fc9-5954-9550-9052e88ca3b4
+
+	measure 'Weekly Pay' = AVERAGE('Real Pay'[Weekly Regular Pay])
+		formatString: \£#,##0
+		displayFolder: Pay
+		lineageTag: d255bbf4-70b2-53a9-b17d-8129dbd952c4
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Month
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 7aa53d0a-b950-507d-9d45-5748f9009e97
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Weekly Regular Pay'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: ed79fdc6-3139-53e0-b55e-5c74ccd3302e
+		summarizeBy: none
+		sourceColumn: pay
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'CPIH Index'
+		dataType: double
+		lineageTag: 403bc9fd-28ee-5de3-a1f7-402056bc7619
+		summarizeBy: none
+		sourceColumn: cpih
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Real Pay Index'
+		dataType: double
+		lineageTag: 1b600fa5-f5fd-5213-939f-6411c712cc1e
+		summarizeBy: none
+		sourceColumn: real_index
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pay Needed To Keep Pace'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 54f768b5-2079-52d2-8c56-02efb81d1967
+		summarizeBy: none
+		sourceColumn: needed_to_keep_up
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Against Jan 2021'
+		dataType: string
+		lineageTag: bd604be6-e965-5e19-a9b5-6b81d4084e57
+		summarizeBy: none
+		sourceColumn: below
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Real Pay' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "real_pay.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"date", type date},
+				            {"pay", type number},
+				            {"cpih", type number},
+				            {"real_index", type number},
+				            {"needed_to_keep_up", type number},
+				            {"below", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

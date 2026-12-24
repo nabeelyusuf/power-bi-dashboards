@@ -1,0 +1,145 @@
+/// ONS Family Spending table A11 by age of household reference person, FYE 2019-2022 (last edition published). Fact table.
+table 'Spending by Age'
+	lineageTag: 83bc7a74-a10d-5378-bd26-d63776cc9f19
+
+	/// Average weekly spend per household.
+	measure 'Spend per Week' = SUM('Spending by Age'[GBP per Week])
+		formatString: \£0.00
+		displayFolder: Spending
+		lineageTag: 4ee25d21-629c-5b30-b57b-8a617ca2ac16
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Item spend as a share of total weekly household spending.
+	measure 'Share of Budget' = DIVIDE(SUM('Spending by Age'[GBP per Week]), SUM('Spending by Age'[Total Spend]))
+		formatString: 0.0%
+		displayFolder: Spending
+		lineageTag: 8a9a9d39-43a9-5afb-8139-b93844fb7de2
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'FYE Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fca19694-b65a-5e3d-af9d-10b0f881a180
+		summarizeBy: none
+		sourceColumn: fye
+
+		annotation SummarizationSetBy = Automatic
+
+	column COICOP
+		dataType: string
+		lineageTag: 355020ca-9fc8-57a7-88b5-db1dda837a1c
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: 8bdc7608-8dda-5a6b-8d9f-648c904d3c42
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Group Name'
+		dataType: string
+		isHidden
+		lineageTag: 94d5908e-1263-5813-978b-c780cb66d19f
+		summarizeBy: none
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Order (file)'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: bc46d968-c4f6-5660-8146-ac27c570d9a7
+		summarizeBy: none
+		sourceColumn: age_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GBP per Week'
+		dataType: double
+		lineageTag: c549d4ca-3e51-54db-a654-f39b3259a963
+		summarizeBy: none
+		sourceColumn: gbp_week
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Quality Flag'
+		dataType: string
+		lineageTag: a251c592-d461-5990-9146-cb9dc70ac449
+		summarizeBy: none
+		sourceColumn: flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Spend'
+		dataType: double
+		lineageTag: 0f3561cd-bf1e-599a-bfd7-303f6ff8ae3e
+		summarizeBy: none
+		sourceColumn: total_spend
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Share of Spend'
+		dataType: double
+		lineageTag: 0aa9ae2a-60d7-52a8-ba78-77cc63ba85c8
+		summarizeBy: none
+		sourceColumn: share_of_spend
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Year Label'
+		dataType: string
+		lineageTag: 2108880c-1e9f-5b21-b151-81fb2aa81414
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spend Item' = SWITCH('Spending by Age'[COICOP], "11.1.2", "Drinks out", "9.6.2", "Package holidays abroad", "Other")
+		dataType: string
+		lineageTag: e105d2fd-a5e1-5f10-a747-48c15786496b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Spending by Age' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "spend_by_age.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"fye", Int64.Type},
+				            {"code", type text},
+				            {"item", type text},
+				            {"age_group", type text},
+				            {"age_order", Int64.Type},
+				            {"gbp_week", type number},
+				            {"flag", type text},
+				            {"total_spend", type number},
+				            {"share_of_spend", type number},
+				            {"label", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

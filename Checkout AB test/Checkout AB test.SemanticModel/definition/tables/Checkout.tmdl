@@ -1,0 +1,47 @@
+/// The two checkouts under test. Dimension.
+table Checkout
+	lineageTag: d586f278-4c89-5039-90f0-abcb3a97192a
+
+	column Variant
+		dataType: string
+		lineageTag: 13402f7d-4a98-5f05-953f-c7335500fcdc
+		summarizeBy: none
+		sourceColumn: Variant
+
+		annotation SummarizationSetBy = Automatic
+
+	column Checkout
+		dataType: string
+		lineageTag: 1a9cdde3-f7d5-56f7-8b67-e0266f555abd
+		summarizeBy: none
+		sourceColumn: Checkout
+		sortByColumn: 'Checkout Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Checkout Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6b96a50d-7963-5200-b8ec-fec832c96ff2
+		summarizeBy: none
+		sourceColumn: Checkout Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Checkout = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Variant = text, Checkout = text, #"Checkout Order" = Int64.Type],
+				        {
+				            {"A", "Current (A)", 1},
+				            {"B", "One-page (B)", 2}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

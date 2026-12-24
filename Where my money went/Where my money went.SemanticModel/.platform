@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Where my money went"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "59f5e622-8790-57da-ac1c-c22b75e14d9d"
+  }
+}

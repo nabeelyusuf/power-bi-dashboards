@@ -1,0 +1,49 @@
+/// SIC 2007 subclasses: 56.30/1 licensed clubs (nightclubs and social clubs), 56.30/2 pubs and bars, 56.10/1 licensed restaurants, 56.10/2 cafes and unlicensed restaurants.
+table 'Venue Type'
+	lineageTag: ab422e02-70e9-552e-a3e1-f1c3d827ea1e
+
+	column 'Venue Type'
+		dataType: string
+		lineageTag: 44c82699-e041-55ab-b530-7f05d5ec3ed8
+		summarizeBy: none
+		sourceColumn: Venue Type
+		sortByColumn: 'Venue Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Format
+		dataType: string
+		lineageTag: f03c2aa3-f80b-5f0f-a2e3-7ac93ed08079
+		summarizeBy: none
+		sourceColumn: Format
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Venue Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ede2f195-4b0d-5fe1-97ec-fd97b09c8776
+		summarizeBy: none
+		sourceColumn: Venue Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Venue Type' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Venue Type" = text, Format = text, #"Venue Order" = Int64.Type],
+				        {
+				            {"Licensed clubs", "Late-night", 1},
+				            {"Pubs and bars", "Other", 2},
+				            {"Licensed restaurants", "Food-led", 3},
+				            {"Cafes and unlicensed restaurants", "Other", 4}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

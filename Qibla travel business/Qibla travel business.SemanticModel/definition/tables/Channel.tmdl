@@ -1,0 +1,52 @@
+/// Marketing channel. Dimension shared by Bookings and Marketing.
+table Channel
+	lineageTag: 6d2071a2-3117-50e3-bc5a-cf093eccfb73
+
+	column Channel
+		dataType: string
+		lineageTag: 3f18c084-53ec-5697-80e0-dd425880b109
+		summarizeBy: none
+		sourceColumn: Channel
+		sortByColumn: 'Channel Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Channel Type'
+		dataType: string
+		lineageTag: 131efc40-6a1f-5159-8dd0-17da9b94f7d4
+		summarizeBy: none
+		sourceColumn: Channel Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Channel Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2ba5f8ac-e24b-5150-a4f2-490090e4bd63
+		summarizeBy: none
+		sourceColumn: Channel Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Channel = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Channel = text, #"Channel Type" = text, #"Channel Order" = Int64.Type],
+				        {
+				            {"Google Search", "Paid", 1},
+				            {"Facebook Ads", "Paid", 2},
+				            {"Instagram Ads", "Paid", 3},
+				            {"WhatsApp Broadcast", "Paid", 4},
+				            {"Phone / walk-in", "Unpaid", 5},
+				            {"Referral", "Unpaid", 6},
+				            {"Returning customer", "Unpaid", 7}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

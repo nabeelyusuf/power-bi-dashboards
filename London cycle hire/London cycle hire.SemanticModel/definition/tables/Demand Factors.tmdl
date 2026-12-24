@@ -1,0 +1,56 @@
+/// Change in hires per day for each calendar and weather factor, from the regression.
+table 'Demand Factors'
+	lineageTag: 05efd7b2-266b-5fd4-986a-8b1ae822c1a9
+
+	measure 'Hires per Day' = SUM('Demand Factors'[Effect])
+		formatString: +#,##0;-#,##0
+		displayFolder: Model
+		lineageTag: 24333cac-4143-5659-8869-283db6f4e245
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Factor
+		dataType: string
+		lineageTag: 44124afc-0e98-511a-bbf6-341c08c49a75
+		summarizeBy: none
+		sourceColumn: factor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Effect
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a414a24-9042-510a-9d82-9154368c6999
+		summarizeBy: none
+		sourceColumn: effect
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kind
+		dataType: string
+		lineageTag: 81d27c08-3754-5f5d-b73b-a022731e16ee
+		summarizeBy: none
+		sourceColumn: kind
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Demand Factors' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "coef.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"factor", type text},
+				            {"effect", Int64.Type},
+				            {"kind", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,167 @@
+/// One row per hotel per night: rooms on the books a week out and how many were lost in the final week. Fact table.
+table Nights
+	lineageTag: 4079df1f-3683-526c-b0db-526776f336fa
+
+	/// Level that 9 nights in 10 reached: 10th percentile of the nightly share of rooms lost in the final week.
+	measure 'Safe Overbooking Level' = PERCENTILEX.INC(Nights, Nights[rate], 0.1)
+		formatString: 0.0%
+		displayFolder: Overbooking
+		lineageTag: 37ea4b59-d979-5fd1-916c-9290e725a8c1
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Average nightly share of rooms lost in the final week.
+	measure 'Average Late Loss' = AVERAGE(Nights[rate])
+		formatString: 0.0%
+		displayFolder: Overbooking
+		lineageTag: 938ee1d4-5ab6-59e6-961c-bf1e797d845e
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Rooms on the Books' = SUM(Nights[on_books])
+		formatString: #,##0
+		displayFolder: Overbooking
+		lineageTag: 2b989d39-c783-5ea8-9e0b-f94f6f01e445
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Rooms Lost Late' = SUM(Nights[late_lost])
+		formatString: #,##0
+		displayFolder: Overbooking
+		lineageTag: e0fedf6b-6c85-55a1-bd13-bc0a90a8c296
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Rooms lost in the final week ÷ rooms on the books, over the 28 nights up to the date in view.
+	measure 'Late Loss 28 Nights' =
+			VAR lastDay = MAX('Date'[Date])
+			VAR window = DATESINPERIOD('Date'[Date], lastDay, -28, DAY)
+			RETURN
+			    DIVIDE(CALCULATE([Rooms Lost Late], window), CALCULATE([Rooms on the Books], window))
+		formatString: 0.0%
+		displayFolder: Overbooking
+		lineageTag: 36c32598-57ec-5cbe-9b6f-caf1c462a0e8
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column hotel
+		dataType: string
+		isHidden
+		lineageTag: 40dae927-4df3-59e3-98f8-80e9f0b89498
+		summarizeBy: none
+		sourceColumn: hotel
+
+		annotation SummarizationSetBy = Automatic
+
+	column night
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 375fb005-6abe-58ef-b3f6-9f0f82604d38
+		summarizeBy: none
+		sourceColumn: night
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column month
+		dataType: string
+		lineageTag: 74bcacfe-ce91-5d22-96df-4ecae19f983a
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		lineageTag: b36cdf5f-2234-5564-a26e-b4dedb041feb
+		summarizeBy: none
+		sourceColumn: month_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column on_books
+		dataType: int64
+		formatString: 0
+		lineageTag: a29b7e6c-1f00-54e7-8dc3-0fad6654b96f
+		summarizeBy: none
+		sourceColumn: on_books
+
+		annotation SummarizationSetBy = Automatic
+
+	column late_lost
+		dataType: int64
+		formatString: 0
+		lineageTag: 80ab5c07-c7b5-55a7-8303-fe610ca3a8c1
+		summarizeBy: none
+		sourceColumn: late_lost
+
+		annotation SummarizationSetBy = Automatic
+
+	column rate
+		dataType: double
+		lineageTag: 2d753a06-1d31-5889-9ed9-a1b1a48f298d
+		summarizeBy: none
+		sourceColumn: rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column adr
+		dataType: double
+		lineageTag: 3142a1b0-7cea-57fe-a1d7-474d410da15a
+		summarizeBy: none
+		sourceColumn: adr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column period
+		dataType: string
+		lineageTag: bcd6364e-69cf-50f8-859d-33d656b38942
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = Automatic
+
+	column roll_p10
+		dataType: double
+		lineageTag: a5168ec4-4fde-5fc5-bbac-1d06a1f6a491
+		summarizeBy: none
+		sourceColumn: roll_p10
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Nights = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "nights.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"hotel", type text},
+				            {"night", type date},
+				            {"month", type text},
+				            {"month_num", Int64.Type},
+				            {"on_books", Int64.Type},
+				            {"late_lost", Int64.Type},
+				            {"rate", type number},
+				            {"adr", type number},
+				            {"period", type text},
+				            {"roll_p10", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

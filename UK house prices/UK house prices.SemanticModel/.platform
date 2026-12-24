@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "UK house prices"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6567862b-cf23-50f6-bbc2-d745575171f3"
+  }
+}

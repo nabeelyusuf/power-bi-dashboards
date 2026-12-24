@@ -1,0 +1,1515 @@
+hotel,arrival_month,month_num,segment,lead_band,deposit_type,bookings,cancelled,late_lost,no_shows,booked_value,cancelled_value,late_value,first_night_cancelled,band_order,month
+City hotel,2015-07-01,7,Corporate,0–7 days,No Deposit,4,0,0,0,455.0,0.0,0.0,0.0,1,Jul
+City hotel,2015-07-01,7,Direct,0–7 days,No Deposit,11,1,1,0,0.0,0.0,0.0,0.0,1,Jul
+City hotel,2015-07-01,7,Direct,31–90 days,No Deposit,9,9,9,6,1353.64,1353.64,1353.64,660.64,3,Jul
+City hotel,2015-07-01,7,Direct,91–180 days,No Deposit,1,1,1,1,205.5,205.5,205.5,68.5,4,Jul
+City hotel,2015-07-01,7,Group,0–7 days,No Deposit,8,2,2,0,958.81,140.8,140.8,35.2,1,Jul
+City hotel,2015-07-01,7,Group,181+ days,No Deposit,404,352,0,0,60028.0,52752.0,0.0,21912.0,5,Jul
+City hotel,2015-07-01,7,Group,181+ days,Non Refund,164,164,0,0,23284.0,23284.0,0.0,10216.0,5,Jul
+City hotel,2015-07-01,7,Group,31–90 days,No Deposit,13,5,2,0,1903.75,659.75,298.0,361.75,3,Jul
+City hotel,2015-07-01,7,Group,8–30 days,No Deposit,154,44,44,0,27301.6,8972.0,8972.0,2750.0,2,Jul
+City hotel,2015-07-01,7,Group,8–30 days,Non Refund,31,31,0,0,3844.0,3844.0,0.0,1922.0,2,Jul
+City hotel,2015-07-01,7,Group,91–180 days,No Deposit,128,65,0,0,16862.26,10949.0,0.0,4474.0,4,Jul
+City hotel,2015-07-01,7,Group,91–180 days,Non Refund,10,10,0,0,2580.0,2580.0,0.0,860.0,4,Jul
+City hotel,2015-07-01,7,Offline agent / tour operator,0–7 days,No Deposit,9,0,0,0,1887.5,0.0,0.0,0.0,1,Jul
+City hotel,2015-07-01,7,Offline agent / tour operator,181+ days,No Deposit,155,38,0,0,31409.0,8359.0,0.0,3564.5,5,Jul
+City hotel,2015-07-01,7,Offline agent / tour operator,31–90 days,No Deposit,6,0,0,0,2674.51,0.0,0.0,0.0,3,Jul
+City hotel,2015-07-01,7,Offline agent / tour operator,91–180 days,No Deposit,80,52,36,0,21574.4,14401.5,9865.5,4821.75,4,Jul
+City hotel,2015-07-01,7,Online travel agent,181+ days,No Deposit,24,17,2,0,7831.69,5967.76,153.0,1294.99,5,Jul
+City hotel,2015-07-01,7,Online travel agent,31–90 days,No Deposit,73,54,14,4,26578.5,20349.18,4995.4,3913.61,3,Jul
+City hotel,2015-07-01,7,Online travel agent,8–30 days,No Deposit,1,1,0,0,200.0,200.0,0.0,100.0,2,Jul
+City hotel,2015-07-01,7,Online travel agent,91–180 days,No Deposit,103,92,20,10,30553.71,27822.05,6791.06,6836.44,4,Jul
+City hotel,2015-07-01,7,Other,0–7 days,No Deposit,4,0,0,0,0.0,0.0,0.0,0.0,1,Jul
+City hotel,2015-07-01,7,Other,31–90 days,No Deposit,1,1,0,0,111.99,111.99,0.0,37.33,3,Jul
+City hotel,2015-08-01,8,Corporate,0–7 days,No Deposit,40,18,18,2,7780.1,5263.6,5263.6,1428.4,1,Aug
+City hotel,2015-08-01,8,Corporate,8–30 days,No Deposit,32,0,0,0,5735.0,0.0,0.0,0.0,2,Aug
+City hotel,2015-08-01,8,Corporate,8–30 days,Non Refund,5,5,5,0,734.0,734.0,734.0,367.0,2,Aug
+City hotel,2015-08-01,8,Direct,0–7 days,No Deposit,206,21,21,9,43332.84,3832.0,3832.0,1751.6,1,Aug
+City hotel,2015-08-01,8,Direct,8–30 days,No Deposit,34,2,0,0,10337.0,158.0,0.0,158.0,2,Aug
+City hotel,2015-08-01,8,Direct,91–180 days,No Deposit,4,2,0,0,819.0,360.0,0.0,180.0,4,Aug
+City hotel,2015-08-01,8,Group,0–7 days,No Deposit,36,5,5,0,6367.8,499.8,499.8,313.8,1,Aug
+City hotel,2015-08-01,8,Group,181+ days,No Deposit,204,204,0,0,41992.0,41992.0,0.0,12696.0,5,Aug
+City hotel,2015-08-01,8,Group,181+ days,Non Refund,397,397,0,0,49172.0,49172.0,0.0,24586.0,5,Aug
+City hotel,2015-08-01,8,Group,31–90 days,No Deposit,289,73,46,0,43789.0,12528.0,5812.0,4568.0,3,Aug
+City hotel,2015-08-01,8,Group,31–90 days,Non Refund,5,5,0,0,108.0,108.0,0.0,60.0,3,Aug
+City hotel,2015-08-01,8,Group,8–30 days,No Deposit,74,32,30,0,17627.3,7721.2,7510.0,2098.4,2,Aug
+City hotel,2015-08-01,8,Group,91–180 days,No Deposit,18,8,5,0,3843.0,1368.0,1320.0,464.0,4,Aug
+City hotel,2015-08-01,8,Group,91–180 days,Non Refund,103,103,0,0,21006.0,21006.0,0.0,7846.0,4,Aug
+City hotel,2015-08-01,8,Offline agent / tour operator,0–7 days,No Deposit,73,38,38,0,16472.76,8606.5,8606.5,3981.0,1,Aug
+City hotel,2015-08-01,8,Offline agent / tour operator,181+ days,No Deposit,1,1,0,0,186.18,186.18,0.0,93.09,5,Aug
+City hotel,2015-08-01,8,Offline agent / tour operator,181+ days,Non Refund,70,70,0,0,14210.0,14210.0,0.0,7105.0,5,Aug
+City hotel,2015-08-01,8,Offline agent / tour operator,31–90 days,No Deposit,142,71,1,0,28977.0,14413.0,203.0,7206.5,3,Aug
+City hotel,2015-08-01,8,Offline agent / tour operator,8–30 days,No Deposit,13,1,1,0,3105.75,415.5,415.5,138.5,2,Aug
+City hotel,2015-08-01,8,Offline agent / tour operator,91–180 days,No Deposit,135,63,34,2,37939.91,17472.75,9251.25,5803.0,4,Aug
+City hotel,2015-08-01,8,Online travel agent,0–7 days,No Deposit,305,27,27,1,91330.25,9278.07,9278.07,2866.37,1,Aug
+City hotel,2015-08-01,8,Online travel agent,181+ days,No Deposit,31,8,1,0,9041.91,2380.72,459.0,591.46,5,Aug
+City hotel,2015-08-01,8,Online travel agent,31–90 days,No Deposit,17,9,1,0,7062.1,4618.6,382.5,644.3,3,Aug
+City hotel,2015-08-01,8,Online travel agent,8–30 days,No Deposit,110,34,21,0,37271.38,12429.33,6188.49,3380.92,2,Aug
+City hotel,2015-08-01,8,Online travel agent,91–180 days,No Deposit,92,32,2,0,24087.58,8377.12,552.5,2399.43,4,Aug
+City hotel,2015-08-01,8,Other,0–7 days,No Deposit,32,3,3,1,48.0,48.0,48.0,30.0,1,Aug
+City hotel,2015-08-01,8,Other,8–30 days,No Deposit,3,0,0,0,0.0,0.0,0.0,0.0,2,Aug
+City hotel,2015-09-01,9,Corporate,0–7 days,No Deposit,67,7,7,4,9909.0,912.0,912.0,532.0,1,Sep
+City hotel,2015-09-01,9,Corporate,0–7 days,Non Refund,28,28,28,0,5500.0,5500.0,5500.0,2750.0,1,Sep
+City hotel,2015-09-01,9,Corporate,31–90 days,No Deposit,42,10,8,0,7525.0,1320.0,1190.0,920.0,3,Sep
+City hotel,2015-09-01,9,Corporate,8–30 days,No Deposit,15,1,1,1,3380.0,260.0,260.0,65.0,2,Sep
+City hotel,2015-09-01,9,Direct,0–7 days,No Deposit,128,12,12,4,33470.41,2046.8,2046.8,1551.6,1,Sep
+City hotel,2015-09-01,9,Direct,31–90 days,No Deposit,10,1,0,0,3346.0,300.0,0.0,100.0,3,Sep
+City hotel,2015-09-01,9,Direct,8–30 days,No Deposit,70,8,6,6,31752.1,2080.98,1053.0,1040.16,2,Sep
+City hotel,2015-09-01,9,Direct,91–180 days,No Deposit,3,0,0,0,1423.0,0.0,0.0,0.0,4,Sep
+City hotel,2015-09-01,9,Group,0–7 days,No Deposit,60,11,11,0,19665.0,3582.0,3582.0,876.0,1,Sep
+City hotel,2015-09-01,9,Group,181+ days,No Deposit,123,123,0,0,27412.0,27412.0,0.0,7638.0,5,Sep
+City hotel,2015-09-01,9,Group,181+ days,Non Refund,430,430,5,0,130214.0,130214.0,850.0,38192.0,5,Sep
+City hotel,2015-09-01,9,Group,31–90 days,No Deposit,301,68,41,0,53154.0,14928.0,8620.0,5023.0,3,Sep
+City hotel,2015-09-01,9,Group,31–90 days,Non Refund,203,203,20,0,107446.0,107446.0,3780.0,28598.0,3,Sep
+City hotel,2015-09-01,9,Group,8–30 days,No Deposit,141,3,1,0,79000.0,1354.0,850.0,422.0,2,Sep
+City hotel,2015-09-01,9,Group,8–30 days,Non Refund,9,9,6,0,1930.0,1930.0,1420.0,1930.0,2,Sep
+City hotel,2015-09-01,9,Group,91–180 days,No Deposit,51,12,2,0,5470.01,1320.0,120.0,660.0,4,Sep
+City hotel,2015-09-01,9,Group,91–180 days,Non Refund,33,33,0,0,5610.0,5610.0,0.0,5610.0,4,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,0–7 days,No Deposit,57,6,6,2,12250.58,1681.1,1681.1,737.3,1,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,0–7 days,Non Refund,8,8,8,0,1614.6,1614.6,1614.6,807.3,1,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,181+ days,No Deposit,214,100,2,0,42259.27,13498.89,924.0,5411.23,5,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,181+ days,Non Refund,162,162,0,0,29624.0,29624.0,0.0,15012.0,5,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,31–90 days,No Deposit,373,39,7,0,97393.39,7579.3,1457.3,3407.86,3,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,31–90 days,Non Refund,71,71,0,0,13854.0,13854.0,0.0,6927.0,3,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,8–30 days,No Deposit,64,13,6,0,18840.03,3033.32,2188.52,1035.87,2,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,8–30 days,Non Refund,42,42,22,0,9592.0,9592.0,4752.0,4796.0,2,Sep
+City hotel,2015-09-01,9,Offline agent / tour operator,91–180 days,No Deposit,65,16,2,0,15139.99,4662.56,270.0,1713.56,4,Sep
+City hotel,2015-09-01,9,Online travel agent,0–7 days,No Deposit,224,27,27,9,81723.32,9785.32,9785.32,3698.73,1,Sep
+City hotel,2015-09-01,9,Online travel agent,181+ days,No Deposit,31,11,0,0,11305.71,4347.75,0.0,973.25,5,Sep
+City hotel,2015-09-01,9,Online travel agent,31–90 days,No Deposit,115,22,1,0,40092.43,6816.98,267.75,2197.81,3,Sep
+City hotel,2015-09-01,9,Online travel agent,8–30 days,No Deposit,327,59,26,4,121248.59,25109.29,10409.65,7756.05,2,Sep
+City hotel,2015-09-01,9,Online travel agent,91–180 days,No Deposit,24,7,0,0,6506.74,2147.31,0.0,652.02,4,Sep
+City hotel,2015-09-01,9,Other,0–7 days,No Deposit,23,0,0,0,340.0,0.0,0.0,0.0,1,Sep
+City hotel,2015-09-01,9,Other,31–90 days,No Deposit,1,0,0,0,116.0,0.0,0.0,0.0,3,Sep
+City hotel,2015-09-01,9,Other,8–30 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,2,Sep
+City hotel,2015-10-01,10,Corporate,0–7 days,No Deposit,59,5,5,1,10150.0,629.0,629.0,383.0,1,Oct
+City hotel,2015-10-01,10,Corporate,31–90 days,No Deposit,4,0,0,0,520.0,0.0,0.0,0.0,3,Oct
+City hotel,2015-10-01,10,Corporate,8–30 days,No Deposit,50,1,0,0,10390.5,85.5,0.0,85.5,2,Oct
+City hotel,2015-10-01,10,Direct,0–7 days,No Deposit,92,13,13,2,26317.5,3580.0,3580.0,1605.4,1,Oct
+City hotel,2015-10-01,10,Direct,0–7 days,Non Refund,1,0,0,0,145.0,0.0,0.0,0.0,1,Oct
+City hotel,2015-10-01,10,Direct,31–90 days,No Deposit,20,8,2,0,6233.99,1449.29,278.7,784.27,3,Oct
+City hotel,2015-10-01,10,Direct,8–30 days,No Deposit,71,20,8,0,25053.6,4485.44,1296.5,2095.92,2,Oct
+City hotel,2015-10-01,10,Direct,91–180 days,No Deposit,1,0,0,0,389.32,0.0,0.0,0.0,4,Oct
+City hotel,2015-10-01,10,Group,0–7 days,No Deposit,49,2,2,0,11671.34,666.0,666.0,222.0,1,Oct
+City hotel,2015-10-01,10,Group,181+ days,No Deposit,78,52,7,0,14140.0,10390.0,690.0,2884.0,5,Oct
+City hotel,2015-10-01,10,Group,181+ days,Non Refund,338,338,0,0,41540.0,41540.0,0.0,21090.0,5,Oct
+City hotel,2015-10-01,10,Group,31–90 days,No Deposit,209,12,9,0,47700.9,2723.2,2188.0,1017.6,3,Oct
+City hotel,2015-10-01,10,Group,31–90 days,Non Refund,76,76,0,0,14322.0,14322.0,0.0,7068.0,3,Oct
+City hotel,2015-10-01,10,Group,31–90 days,Refundable,1,0,0,0,216.75,0.0,0.0,0.0,3,Oct
+City hotel,2015-10-01,10,Group,8–30 days,No Deposit,47,8,0,0,12935.19,2254.05,0.0,751.35,2,Oct
+City hotel,2015-10-01,10,Group,8–30 days,Non Refund,40,40,20,0,10526.0,10526.0,3596.0,3440.0,2,Oct
+City hotel,2015-10-01,10,Group,91–180 days,No Deposit,63,22,1,0,7471.0,2851.0,124.0,1383.0,4,Oct
+City hotel,2015-10-01,10,Group,91–180 days,Non Refund,62,62,0,0,34720.0,34720.0,0.0,8680.0,4,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,0–7 days,No Deposit,91,10,10,1,16184.65,2204.6,2204.6,1057.92,1,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,0–7 days,Refundable,1,0,0,0,170.0,0.0,0.0,0.0,1,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,181+ days,No Deposit,153,42,3,0,33236.67,10095.0,291.0,3294.75,5,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,181+ days,Non Refund,114,114,0,0,20772.0,20772.0,0.0,11131.0,5,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,31–90 days,No Deposit,288,44,6,3,65155.98,9739.74,1446.48,2954.05,3,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,31–90 days,Non Refund,18,18,0,0,3780.0,3780.0,0.0,1260.0,3,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,8–30 days,No Deposit,244,42,19,0,50655.53,5237.3,2790.0,4001.1,2,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,8–30 days,Non Refund,38,38,0,0,9840.0,9840.0,0.0,3280.0,2,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,91–180 days,No Deposit,194,17,8,0,40299.08,3471.0,1548.0,1735.5,4,Oct
+City hotel,2015-10-01,10,Offline agent / tour operator,91–180 days,Non Refund,183,183,0,0,33764.0,33764.0,0.0,16152.0,4,Oct
+City hotel,2015-10-01,10,Online travel agent,0–7 days,No Deposit,143,16,16,0,41749.62,5126.8,5126.8,2032.0,1,Oct
+City hotel,2015-10-01,10,Online travel agent,181+ days,No Deposit,22,7,2,0,6914.33,2521.61,535.5,605.87,5,Oct
+City hotel,2015-10-01,10,Online travel agent,31–90 days,No Deposit,316,69,9,1,99718.05,24060.16,2657.6,6610.56,3,Oct
+City hotel,2015-10-01,10,Online travel agent,8–30 days,No Deposit,253,54,27,1,98364.99,22289.78,10958.3,6704.84,2,Oct
+City hotel,2015-10-01,10,Online travel agent,91–180 days,No Deposit,29,1,0,0,9802.13,357.0,0.0,89.25,4,Oct
+City hotel,2015-10-01,10,Other,0–7 days,No Deposit,16,5,5,0,0.0,0.0,0.0,0.0,1,Oct
+City hotel,2015-10-01,10,Other,31–90 days,No Deposit,1,1,0,0,0.0,0.0,0.0,0.0,3,Oct
+City hotel,2015-10-01,10,Other,8–30 days,No Deposit,3,1,1,1,0.0,0.0,0.0,0.0,2,Oct
+City hotel,2015-11-01,11,Corporate,0–7 days,No Deposit,50,5,5,2,5473.69,325.0,325.0,325.0,1,Nov
+City hotel,2015-11-01,11,Corporate,31–90 days,No Deposit,6,0,0,0,455.0,0.0,0.0,0.0,3,Nov
+City hotel,2015-11-01,11,Corporate,8–30 days,No Deposit,36,4,3,0,3293.0,257.0,192.0,257.0,2,Nov
+City hotel,2015-11-01,11,Corporate,8–30 days,Non Refund,18,18,18,0,3420.0,3420.0,3420.0,1710.0,2,Nov
+City hotel,2015-11-01,11,Direct,0–7 days,No Deposit,61,11,11,0,11151.65,3524.87,3524.87,852.93,1,Nov
+City hotel,2015-11-01,11,Direct,181+ days,No Deposit,1,1,0,0,361.25,361.25,0.0,72.25,5,Nov
+City hotel,2015-11-01,11,Direct,31–90 days,No Deposit,10,6,2,1,2301.66,1230.66,393.3,524.22,3,Nov
+City hotel,2015-11-01,11,Direct,8–30 days,No Deposit,27,7,5,2,14920.64,8025.98,7080.78,679.46,2,Nov
+City hotel,2015-11-01,11,Group,0–7 days,No Deposit,18,4,4,1,3345.0,852.0,852.0,222.0,1,Nov
+City hotel,2015-11-01,11,Group,181+ days,No Deposit,12,2,0,0,1440.0,240.0,0.0,120.0,5,Nov
+City hotel,2015-11-01,11,Group,181+ days,Non Refund,30,30,0,0,5652.0,5652.0,0.0,1884.0,5,Nov
+City hotel,2015-11-01,11,Group,31–90 days,No Deposit,63,9,4,2,11739.4,2064.0,900.0,548.0,3,Nov
+City hotel,2015-11-01,11,Group,31–90 days,Non Refund,20,20,0,0,4440.0,4440.0,0.0,2220.0,3,Nov
+City hotel,2015-11-01,11,Group,8–30 days,No Deposit,2,2,2,0,384.0,384.0,384.0,128.0,2,Nov
+City hotel,2015-11-01,11,Group,91–180 days,No Deposit,247,56,26,6,57375.0,13530.0,5970.0,4415.0,4,Nov
+City hotel,2015-11-01,11,Offline agent / tour operator,0–7 days,No Deposit,24,4,4,1,4290.79,542.2,542.2,284.2,1,Nov
+City hotel,2015-11-01,11,Offline agent / tour operator,31–90 days,No Deposit,215,19,3,2,40869.13,3113.99,497.99,1350.33,3,Nov
+City hotel,2015-11-01,11,Offline agent / tour operator,31–90 days,Non Refund,19,19,0,0,2820.0,2820.0,0.0,1410.0,3,Nov
+City hotel,2015-11-01,11,Offline agent / tour operator,8–30 days,No Deposit,37,1,1,1,8797.36,110.0,110.0,55.0,2,Nov
+City hotel,2015-11-01,11,Offline agent / tour operator,8–30 days,Refundable,1,0,0,0,189.0,0.0,0.0,0.0,2,Nov
+City hotel,2015-11-01,11,Offline agent / tour operator,91–180 days,No Deposit,4,0,0,0,722.04,0.0,0.0,0.0,4,Nov
+City hotel,2015-11-01,11,Online travel agent,0–7 days,No Deposit,83,4,4,2,21795.03,2512.98,2512.98,390.09,1,Nov
+City hotel,2015-11-01,11,Online travel agent,181+ days,No Deposit,2,1,0,0,505.75,216.75,0.0,72.25,5,Nov
+City hotel,2015-11-01,11,Online travel agent,31–90 days,No Deposit,107,33,5,1,28381.08,9501.45,933.95,2879.14,3,Nov
+City hotel,2015-11-01,11,Online travel agent,8–30 days,No Deposit,102,34,20,2,31344.69,12681.24,7199.99,3245.71,2,Nov
+City hotel,2015-11-01,11,Online travel agent,91–180 days,No Deposit,13,7,2,0,2539.8,1228.25,144.5,505.75,4,Nov
+City hotel,2015-11-01,11,Other,0–7 days,No Deposit,15,3,3,1,237.0,0.0,0.0,0.0,1,Nov
+City hotel,2015-11-01,11,Other,8–30 days,No Deposit,2,1,0,0,0.0,0.0,0.0,0.0,2,Nov
+City hotel,2015-12-01,12,Corporate,0–7 days,No Deposit,43,0,0,0,6708.09,0.0,0.0,0.0,1,Dec
+City hotel,2015-12-01,12,Corporate,31–90 days,No Deposit,12,3,3,3,1435.0,195.0,195.0,195.0,3,Dec
+City hotel,2015-12-01,12,Corporate,8–30 days,No Deposit,48,9,5,0,6477.14,1354.34,779.34,494.78,2,Dec
+City hotel,2015-12-01,12,Corporate,8–30 days,Non Refund,1,0,0,0,150.0,0.0,0.0,0.0,2,Dec
+City hotel,2015-12-01,12,Direct,0–7 days,No Deposit,81,9,9,3,18770.95,2808.02,2808.02,810.67,1,Dec
+City hotel,2015-12-01,12,Direct,31–90 days,No Deposit,57,18,13,2,26765.47,9263.03,5883.53,1871.03,3,Dec
+City hotel,2015-12-01,12,Direct,8–30 days,No Deposit,44,17,11,5,14361.75,6365.08,4339.08,1415.94,2,Dec
+City hotel,2015-12-01,12,Direct,91–180 days,No Deposit,7,0,0,0,2546.75,0.0,0.0,0.0,4,Dec
+City hotel,2015-12-01,12,Group,0–7 days,No Deposit,3,1,1,0,973.5,290.0,290.0,72.5,1,Dec
+City hotel,2015-12-01,12,Group,181+ days,Non Refund,57,57,0,0,12670.5,12670.5,0.0,4223.5,5,Dec
+City hotel,2015-12-01,12,Group,31–90 days,No Deposit,29,1,1,0,5214.0,186.0,186.0,62.0,3,Dec
+City hotel,2015-12-01,12,Group,31–90 days,Non Refund,23,23,0,0,3840.0,3840.0,0.0,1920.0,3,Dec
+City hotel,2015-12-01,12,Group,8–30 days,No Deposit,16,0,0,0,6244.0,0.0,0.0,0.0,2,Dec
+City hotel,2015-12-01,12,Group,91–180 days,No Deposit,31,2,0,0,5230.6,205.6,0.0,102.8,4,Dec
+City hotel,2015-12-01,12,Group,91–180 days,Non Refund,39,39,0,0,8210.0,8210.0,0.0,2942.5,4,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,0–7 days,No Deposit,82,4,4,0,9547.11,174.0,174.0,58.0,1,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,31–90 days,No Deposit,74,8,1,0,20480.67,2286.1,280.0,708.7,3,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,31–90 days,Non Refund,192,192,0,0,36640.0,36640.0,0.0,18320.0,3,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,8–30 days,No Deposit,85,11,6,3,21038.46,3123.3,1189.0,843.0,2,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,8–30 days,Non Refund,20,20,0,0,3600.0,3600.0,0.0,1800.0,2,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,91–180 days,No Deposit,83,14,10,0,20055.29,3287.5,2068.5,1058.0,4,Dec
+City hotel,2015-12-01,12,Offline agent / tour operator,91–180 days,Non Refund,86,86,0,0,25490.0,25490.0,0.0,5895.0,4,Dec
+City hotel,2015-12-01,12,Online travel agent,0–7 days,No Deposit,98,7,7,0,21099.23,1304.09,1304.09,793.42,1,Dec
+City hotel,2015-12-01,12,Online travel agent,181+ days,No Deposit,5,5,0,0,1827.23,1827.23,0.0,402.62,5,Dec
+City hotel,2015-12-01,12,Online travel agent,31–90 days,No Deposit,162,55,8,3,62241.75,29068.1,4382.79,5815.86,3,Dec
+City hotel,2015-12-01,12,Online travel agent,8–30 days,No Deposit,154,49,17,2,43648.35,14550.8,5190.75,4784.07,2,Dec
+City hotel,2015-12-01,12,Online travel agent,91–180 days,No Deposit,77,37,6,1,21241.24,11438.99,1308.82,3244.29,4,Dec
+City hotel,2015-12-01,12,Other,0–7 days,No Deposit,19,1,1,0,8.0,0.0,0.0,0.0,1,Dec
+City hotel,2015-12-01,12,Other,31–90 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,3,Dec
+City hotel,2015-12-01,12,Other,8–30 days,No Deposit,7,0,0,0,0.0,0.0,0.0,0.0,2,Dec
+City hotel,2016-01-01,1,Corporate,0–7 days,No Deposit,56,2,2,1,5017.01,142.0,142.0,142.0,1,Jan
+City hotel,2016-01-01,1,Corporate,31–90 days,No Deposit,33,6,6,0,4703.0,744.0,744.0,372.0,3,Jan
+City hotel,2016-01-01,1,Corporate,8–30 days,No Deposit,20,4,3,1,2387.0,356.0,198.0,277.0,2,Jan
+City hotel,2016-01-01,1,Direct,0–7 days,No Deposit,88,9,9,3,15885.16,2216.0,2216.0,791.0,1,Jan
+City hotel,2016-01-01,1,Direct,31–90 days,No Deposit,13,2,1,0,3779.95,1306.0,261.0,182.0,3,Jan
+City hotel,2016-01-01,1,Direct,8–30 days,No Deposit,35,10,7,6,19451.69,12010.8,9235.8,846.72,2,Jan
+City hotel,2016-01-01,1,Direct,91–180 days,No Deposit,3,1,1,0,843.85,74.25,74.25,74.25,4,Jan
+City hotel,2016-01-01,1,Group,0–7 days,No Deposit,2,0,0,0,244.0,0.0,0.0,0.0,1,Jan
+City hotel,2016-01-01,1,Group,31–90 days,No Deposit,26,0,0,0,6990.0,0.0,0.0,0.0,3,Jan
+City hotel,2016-01-01,1,Group,31–90 days,Non Refund,68,68,0,0,5600.0,5600.0,0.0,5600.0,3,Jan
+City hotel,2016-01-01,1,Group,91–180 days,Non Refund,65,65,0,0,9100.0,9100.0,0.0,4550.0,4,Jan
+City hotel,2016-01-01,1,Offline agent / tour operator,0–7 days,No Deposit,32,1,1,0,4723.0,240.0,240.0,80.0,1,Jan
+City hotel,2016-01-01,1,Offline agent / tour operator,31–90 days,No Deposit,111,22,5,1,19997.22,3770.01,1251.01,1626.67,3,Jan
+City hotel,2016-01-01,1,Offline agent / tour operator,8–30 days,No Deposit,64,8,7,2,15442.39,1978.0,1966.0,582.2,2,Jan
+City hotel,2016-01-01,1,Offline agent / tour operator,91–180 days,No Deposit,90,32,1,0,19193.05,7710.0,240.0,2550.0,4,Jan
+City hotel,2016-01-01,1,Offline agent / tour operator,91–180 days,Non Refund,40,40,0,0,10500.0,10500.0,0.0,3500.0,4,Jan
+City hotel,2016-01-01,1,Online travel agent,0–7 days,No Deposit,244,24,24,8,45877.96,5543.24,5543.24,1880.13,1,Jan
+City hotel,2016-01-01,1,Online travel agent,31–90 days,No Deposit,96,27,3,0,24211.14,7480.77,365.17,2185.77,3,Jan
+City hotel,2016-01-01,1,Online travel agent,8–30 days,No Deposit,229,103,61,17,72381.07,42720.35,28827.17,8230.54,2,Jan
+City hotel,2016-01-01,1,Online travel agent,91–180 days,No Deposit,11,10,1,0,3537.37,3189.37,180.0,913.91,4,Jan
+City hotel,2016-01-01,1,Other,0–7 days,No Deposit,28,2,2,0,44.0,0.0,0.0,0.0,1,Jan
+City hotel,2016-01-01,1,Other,31–90 days,No Deposit,1,0,0,0,4.0,0.0,0.0,0.0,3,Jan
+City hotel,2016-02-01,2,Corporate,0–7 days,No Deposit,84,7,7,0,9729.99,517.0,517.0,517.0,1,Feb
+City hotel,2016-02-01,2,Corporate,0–7 days,Non Refund,1,0,0,0,70.0,0.0,0.0,0.0,1,Feb
+City hotel,2016-02-01,2,Corporate,31–90 days,No Deposit,12,3,1,1,1664.0,361.0,142.0,220.0,3,Feb
+City hotel,2016-02-01,2,Corporate,8–30 days,No Deposit,59,3,3,1,7075.0,213.0,213.0,213.0,2,Feb
+City hotel,2016-02-01,2,Corporate,91–180 days,No Deposit,119,71,2,2,10316.0,5690.0,170.0,5690.0,4,Feb
+City hotel,2016-02-01,2,Direct,0–7 days,No Deposit,125,21,21,12,22794.29,3896.0,3896.0,1582.2,1,Feb
+City hotel,2016-02-01,2,Direct,31–90 days,No Deposit,56,7,4,0,14620.12,1675.65,973.65,520.05,3,Feb
+City hotel,2016-02-01,2,Direct,8–30 days,No Deposit,44,10,8,5,12902.94,4288.0,3230.0,947.0,2,Feb
+City hotel,2016-02-01,2,Direct,91–180 days,No Deposit,7,0,0,0,2350.2,0.0,0.0,0.0,4,Feb
+City hotel,2016-02-01,2,Group,0–7 days,No Deposit,1,1,1,0,240.0,240.0,240.0,60.0,1,Feb
+City hotel,2016-02-01,2,Group,31–90 days,No Deposit,40,1,1,0,9232.0,200.0,200.0,50.0,3,Feb
+City hotel,2016-02-01,2,Group,31–90 days,Non Refund,182,182,0,0,30820.0,30820.0,0.0,13682.0,3,Feb
+City hotel,2016-02-01,2,Group,8–30 days,No Deposit,1,0,0,0,134.0,0.0,0.0,0.0,2,Feb
+City hotel,2016-02-01,2,Offline agent / tour operator,0–7 days,No Deposit,132,71,71,1,27071.15,12473.0,12473.0,4184.05,1,Feb
+City hotel,2016-02-01,2,Offline agent / tour operator,31–90 days,No Deposit,52,4,2,1,13145.62,950.08,226.0,216.44,3,Feb
+City hotel,2016-02-01,2,Offline agent / tour operator,31–90 days,Non Refund,55,55,0,0,12375.0,12375.0,0.0,4125.0,3,Feb
+City hotel,2016-02-01,2,Offline agent / tour operator,8–30 days,No Deposit,92,4,2,2,22890.88,1058.62,493.02,276.27,2,Feb
+City hotel,2016-02-01,2,Offline agent / tour operator,91–180 days,No Deposit,140,54,54,53,34940.06,11357.0,11357.0,3224.5,4,Feb
+City hotel,2016-02-01,2,Offline agent / tour operator,91–180 days,Non Refund,108,108,0,0,24300.0,24300.0,0.0,8100.0,4,Feb
+City hotel,2016-02-01,2,Online travel agent,0–7 days,No Deposit,304,57,57,27,74147.47,24410.12,24410.12,5284.16,1,Feb
+City hotel,2016-02-01,2,Online travel agent,31–90 days,No Deposit,300,101,18,5,77234.92,27669.2,5664.83,7695.99,3,Feb
+City hotel,2016-02-01,2,Online travel agent,8–30 days,No Deposit,387,145,67,17,130240.88,60844.19,34866.26,13424.46,2,Feb
+City hotel,2016-02-01,2,Online travel agent,91–180 days,No Deposit,29,17,5,2,7760.02,4338.7,798.58,1332.08,4,Feb
+City hotel,2016-02-01,2,Other,0–7 days,No Deposit,13,2,2,0,360.0,0.0,0.0,0.0,1,Feb
+City hotel,2016-02-01,2,Other,31–90 days,No Deposit,1,0,0,0,13.0,0.0,0.0,0.0,3,Feb
+City hotel,2016-02-01,2,Other,8–30 days,No Deposit,3,1,1,1,4.0,4.0,4.0,2.0,2,Feb
+City hotel,2016-03-01,3,Corporate,0–7 days,No Deposit,90,6,6,1,10152.0,817.0,817.0,452.0,1,Mar
+City hotel,2016-03-01,3,Corporate,31–90 days,No Deposit,25,0,0,0,5381.22,0.0,0.0,0.0,3,Mar
+City hotel,2016-03-01,3,Corporate,31–90 days,Refundable,2,0,0,0,171.0,0.0,0.0,0.0,3,Mar
+City hotel,2016-03-01,3,Corporate,8–30 days,No Deposit,55,7,6,0,9008.4,938.0,780.0,564.0,2,Mar
+City hotel,2016-03-01,3,Direct,0–7 days,No Deposit,91,3,3,1,21486.21,307.0,307.0,307.0,1,Mar
+City hotel,2016-03-01,3,Direct,0–7 days,Non Refund,1,0,0,0,89.0,0.0,0.0,0.0,1,Mar
+City hotel,2016-03-01,3,Direct,31–90 days,No Deposit,78,12,8,3,27979.14,6791.46,4633.54,1453.77,3,Mar
+City hotel,2016-03-01,3,Direct,8–30 days,No Deposit,26,12,7,6,8858.2,5581.0,2245.0,1881.9,2,Mar
+City hotel,2016-03-01,3,Direct,91–180 days,No Deposit,19,1,0,0,7740.3,576.0,0.0,144.0,4,Mar
+City hotel,2016-03-01,3,Group,0–7 days,No Deposit,44,5,5,0,9046.44,1233.0,1233.0,411.0,1,Mar
+City hotel,2016-03-01,3,Group,0–7 days,Non Refund,3,2,2,0,425.0,360.0,360.0,180.0,1,Mar
+City hotel,2016-03-01,3,Group,181+ days,No Deposit,1,1,0,0,0.0,0.0,0.0,0.0,5,Mar
+City hotel,2016-03-01,3,Group,181+ days,Non Refund,129,129,21,0,28506.99,28506.99,4443.39,10126.33,5,Mar
+City hotel,2016-03-01,3,Group,31–90 days,No Deposit,34,2,0,0,6839.0,520.0,0.0,130.0,3,Mar
+City hotel,2016-03-01,3,Group,31–90 days,Non Refund,11,10,0,0,2145.0,1920.0,0.0,960.0,3,Mar
+City hotel,2016-03-01,3,Group,8–30 days,No Deposit,19,3,2,1,5031.0,717.0,537.0,239.0,2,Mar
+City hotel,2016-03-01,3,Group,91–180 days,No Deposit,20,1,0,0,3307.9,224.4,0.0,112.2,4,Mar
+City hotel,2016-03-01,3,Group,91–180 days,Non Refund,105,105,0,0,19682.12,19682.12,0.0,7458.16,4,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,0–7 days,No Deposit,74,4,4,2,12949.71,298.4,298.4,242.4,1,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,181+ days,No Deposit,4,0,0,0,885.0,0.0,0.0,0.0,5,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,31–90 days,No Deposit,176,35,14,7,45426.23,9228.58,3969.5,2628.46,3,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,31–90 days,Non Refund,51,51,0,0,15540.0,15540.0,0.0,4385.0,3,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,8–30 days,No Deposit,106,12,10,5,21415.99,1762.21,1246.21,762.27,2,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,91–180 days,No Deposit,111,6,6,1,28681.03,1312.0,1312.0,426.0,4,Mar
+City hotel,2016-03-01,3,Offline agent / tour operator,91–180 days,Non Refund,128,128,0,0,34355.0,34355.0,0.0,12785.0,4,Mar
+City hotel,2016-03-01,3,Online travel agent,0–7 days,No Deposit,252,43,43,6,70716.19,15516.9,15516.9,5089.29,1,Mar
+City hotel,2016-03-01,3,Online travel agent,181+ days,No Deposit,3,1,0,0,1129.93,678.58,0.0,96.94,5,Mar
+City hotel,2016-03-01,3,Online travel agent,31–90 days,No Deposit,916,360,70,9,301550.51,123421.58,25498.19,35274.2,3,Mar
+City hotel,2016-03-01,3,Online travel agent,8–30 days,No Deposit,312,124,63,8,107952.82,49338.78,26550.02,14543.42,2,Mar
+City hotel,2016-03-01,3,Online travel agent,91–180 days,No Deposit,116,40,8,2,37409.86,14905.38,3660.57,3708.17,4,Mar
+City hotel,2016-03-01,3,Other,0–7 days,No Deposit,23,3,3,0,1215.0,0.0,0.0,0.0,1,Mar
+City hotel,2016-03-01,3,Other,91–180 days,No Deposit,2,0,0,0,6.0,0.0,0.0,0.0,4,Mar
+City hotel,2016-04-01,4,Corporate,0–7 days,No Deposit,44,5,5,1,4527.8,434.0,434.0,434.0,1,Apr
+City hotel,2016-04-01,4,Corporate,31–90 days,No Deposit,9,2,0,0,1516.0,130.0,0.0,130.0,3,Apr
+City hotel,2016-04-01,4,Corporate,8–30 days,No Deposit,16,1,1,0,4638.0,2730.0,2730.0,130.0,2,Apr
+City hotel,2016-04-01,4,Direct,0–7 days,No Deposit,72,8,8,2,12391.97,1353.65,1353.65,964.65,1,Apr
+City hotel,2016-04-01,4,Direct,181+ days,No Deposit,4,2,0,0,2131.6,986.8,0.0,246.7,5,Apr
+City hotel,2016-04-01,4,Direct,31–90 days,No Deposit,55,10,0,0,23238.26,3591.33,0.0,1043.02,3,Apr
+City hotel,2016-04-01,4,Direct,8–30 days,No Deposit,21,4,3,1,6758.51,1902.0,1556.0,593.0,2,Apr
+City hotel,2016-04-01,4,Direct,91–180 days,No Deposit,35,9,1,0,12159.5,3733.59,153.0,823.04,4,Apr
+City hotel,2016-04-01,4,Group,0–7 days,No Deposit,2,0,0,0,200.0,0.0,0.0,0.0,1,Apr
+City hotel,2016-04-01,4,Group,181+ days,No Deposit,45,25,1,0,12454.0,4472.0,140.0,1731.0,5,Apr
+City hotel,2016-04-01,4,Group,181+ days,Non Refund,153,153,0,0,25346.0,25346.0,0.0,10331.0,5,Apr
+City hotel,2016-04-01,4,Group,31–90 days,No Deposit,1,0,0,0,180.0,0.0,0.0,0.0,3,Apr
+City hotel,2016-04-01,4,Group,8–30 days,No Deposit,25,2,0,0,4220.0,222.0,0.0,148.0,2,Apr
+City hotel,2016-04-01,4,Group,91–180 days,No Deposit,120,19,2,0,17666.5,2472.0,270.0,1453.0,4,Apr
+City hotel,2016-04-01,4,Group,91–180 days,Non Refund,142,142,15,0,46454.0,46454.0,5850.0,13096.0,4,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,0–7 days,No Deposit,41,7,7,1,8268.87,1312.0,1312.0,627.0,1,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,181+ days,No Deposit,78,33,1,0,22037.6,8677.6,251.2,2192.4,5,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,181+ days,Non Refund,70,70,0,0,13580.0,13580.0,0.0,6000.0,5,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,31–90 days,No Deposit,173,18,4,2,36227.25,3026.3,716.8,1422.85,3,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,31–90 days,Non Refund,6,6,0,0,1800.0,1800.0,0.0,600.0,3,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,8–30 days,No Deposit,40,6,3,0,10909.35,1078.2,548.2,633.2,2,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,91–180 days,No Deposit,145,31,1,1,37524.28,9966.19,609.24,2825.19,4,Apr
+City hotel,2016-04-01,4,Offline agent / tour operator,91–180 days,Non Refund,305,305,0,0,68450.0,68450.0,0.0,30395.0,4,Apr
+City hotel,2016-04-01,4,Online travel agent,0–7 days,No Deposit,247,38,38,7,66405.57,16669.09,16669.09,4882.18,1,Apr
+City hotel,2016-04-01,4,Online travel agent,181+ days,No Deposit,18,8,0,0,5444.91,2301.91,0.0,845.97,5,Apr
+City hotel,2016-04-01,4,Online travel agent,31–90 days,No Deposit,935,367,54,15,336875.9,136624.88,19977.88,41786.8,3,Apr
+City hotel,2016-04-01,4,Online travel agent,8–30 days,No Deposit,331,148,48,8,120970.15,61728.83,19976.36,19427.83,2,Apr
+City hotel,2016-04-01,4,Online travel agent,91–180 days,No Deposit,380,114,19,7,127309.67,40684.96,7141.1,10463.59,4,Apr
+City hotel,2016-04-01,4,Other,0–7 days,No Deposit,27,3,3,2,7111.0,1235.0,1235.0,285.0,1,Apr
+City hotel,2016-04-01,4,Other,31–90 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,3,Apr
+City hotel,2016-04-01,4,Other,8–30 days,No Deposit,8,1,0,0,2402.0,0.0,0.0,0.0,2,Apr
+City hotel,2016-05-01,5,Corporate,0–7 days,No Deposit,96,5,5,1,15354.78,628.18,628.18,518.18,1,May
+City hotel,2016-05-01,5,Corporate,0–7 days,Non Refund,2,0,0,0,318.0,0.0,0.0,0.0,1,May
+City hotel,2016-05-01,5,Corporate,31–90 days,No Deposit,53,15,4,2,14075.6,4232.6,1369.6,1871.4,3,May
+City hotel,2016-05-01,5,Corporate,31–90 days,Non Refund,4,0,0,0,954.0,0.0,0.0,0.0,3,May
+City hotel,2016-05-01,5,Corporate,8–30 days,No Deposit,31,10,7,0,12204.8,2111.0,1541.0,968.0,2,May
+City hotel,2016-05-01,5,Corporate,91–180 days,Non Refund,39,38,0,0,11718.0,11400.0,0.0,3800.0,4,May
+City hotel,2016-05-01,5,Direct,0–7 days,No Deposit,79,12,12,3,19007.81,4100.46,4100.46,1519.99,1,May
+City hotel,2016-05-01,5,Direct,181+ days,No Deposit,15,2,2,0,4756.6,477.0,477.0,190.8,5,May
+City hotel,2016-05-01,5,Direct,31–90 days,No Deposit,62,22,13,11,23209.9,7234.73,2845.88,2799.63,3,May
+City hotel,2016-05-01,5,Direct,8–30 days,No Deposit,42,7,4,3,19627.57,7514.15,5502.69,944.99,2,May
+City hotel,2016-05-01,5,Direct,91–180 days,No Deposit,51,9,7,1,19450.47,3786.93,2764.53,1012.94,4,May
+City hotel,2016-05-01,5,Group,0–7 days,No Deposit,1,0,0,0,140.0,0.0,0.0,0.0,1,May
+City hotel,2016-05-01,5,Group,181+ days,No Deposit,282,38,18,0,71192.09,7699.0,3615.0,2941.0,5,May
+City hotel,2016-05-01,5,Group,181+ days,Non Refund,208,208,0,0,27452.0,27452.0,0.0,12812.0,5,May
+City hotel,2016-05-01,5,Group,31–90 days,No Deposit,72,33,14,2,12036.03,4455.0,1995.0,3815.0,3,May
+City hotel,2016-05-01,5,Group,91–180 days,No Deposit,30,5,4,0,5015.0,805.0,520.0,355.0,4,May
+City hotel,2016-05-01,5,Group,91–180 days,Non Refund,121,121,0,0,30100.0,30100.0,0.0,15050.0,4,May
+City hotel,2016-05-01,5,Offline agent / tour operator,0–7 days,No Deposit,84,2,2,0,19693.61,350.0,350.0,350.0,1,May
+City hotel,2016-05-01,5,Offline agent / tour operator,181+ days,No Deposit,85,33,11,0,25943.82,9467.0,3005.0,2785.5,5,May
+City hotel,2016-05-01,5,Offline agent / tour operator,181+ days,Non Refund,250,250,0,0,76220.0,76220.0,0.0,23290.0,5,May
+City hotel,2016-05-01,5,Offline agent / tour operator,31–90 days,No Deposit,133,18,12,2,39822.55,5210.09,3181.2,1695.98,3,May
+City hotel,2016-05-01,5,Offline agent / tour operator,31–90 days,Non Refund,1,1,0,0,280.0,280.0,0.0,140.0,3,May
+City hotel,2016-05-01,5,Offline agent / tour operator,8–30 days,No Deposit,60,9,0,0,14042.95,3283.6,0.0,1199.1,2,May
+City hotel,2016-05-01,5,Offline agent / tour operator,8–30 days,Non Refund,13,13,0,0,3640.0,3640.0,0.0,1820.0,2,May
+City hotel,2016-05-01,5,Offline agent / tour operator,91–180 days,No Deposit,120,14,8,1,34919.42,3903.68,1903.75,1298.36,4,May
+City hotel,2016-05-01,5,Offline agent / tour operator,91–180 days,Non Refund,20,20,0,0,4840.0,4840.0,0.0,2420.0,4,May
+City hotel,2016-05-01,5,Online travel agent,0–7 days,No Deposit,203,26,26,9,48539.9,7579.55,7579.55,3513.65,1,May
+City hotel,2016-05-01,5,Online travel agent,181+ days,No Deposit,48,13,2,0,15309.57,4074.8,806.4,1450.4,5,May
+City hotel,2016-05-01,5,Online travel agent,31–90 days,No Deposit,516,209,32,7,205880.81,85833.64,12608.54,28186.3,3,May
+City hotel,2016-05-01,5,Online travel agent,8–30 days,No Deposit,331,118,39,2,115837.88,47745.57,13879.72,16690.91,2,May
+City hotel,2016-05-01,5,Online travel agent,91–180 days,No Deposit,537,172,17,4,221603.16,73027.42,10709.82,20696.33,4,May
+City hotel,2016-05-01,5,Other,0–7 days,No Deposit,33,5,5,1,9865.0,1525.0,1525.0,425.0,1,May
+City hotel,2016-05-01,5,Other,31–90 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,3,May
+City hotel,2016-05-01,5,Other,8–30 days,No Deposit,16,8,4,2,12510.0,4610.0,4170.0,740.0,2,May
+City hotel,2016-06-01,6,Corporate,0–7 days,No Deposit,35,3,3,1,4247.95,487.5,487.5,287.5,1,Jun
+City hotel,2016-06-01,6,Corporate,31–90 days,No Deposit,7,1,0,0,1570.1,770.0,0.0,110.0,3,Jun
+City hotel,2016-06-01,6,Corporate,8–30 days,No Deposit,48,3,3,0,8233.0,330.0,330.0,230.0,2,Jun
+City hotel,2016-06-01,6,Corporate,8–30 days,Non Refund,10,10,0,0,2700.0,2700.0,0.0,900.0,2,Jun
+City hotel,2016-06-01,6,Corporate,91–180 days,No Deposit,4,0,0,0,1484.0,0.0,0.0,0.0,4,Jun
+City hotel,2016-06-01,6,Direct,0–7 days,No Deposit,73,4,4,3,14531.65,840.85,840.85,526.95,1,Jun
+City hotel,2016-06-01,6,Direct,181+ days,No Deposit,8,1,0,0,4677.39,551.64,0.0,91.94,5,Jun
+City hotel,2016-06-01,6,Direct,31–90 days,No Deposit,40,12,4,3,19461.91,9408.91,6805.28,1525.94,3,Jun
+City hotel,2016-06-01,6,Direct,8–30 days,No Deposit,30,9,2,1,16322.46,10123.09,1180.95,1360.67,2,Jun
+City hotel,2016-06-01,6,Direct,91–180 days,No Deposit,48,2,1,0,20167.33,1048.5,510.0,217.25,4,Jun
+City hotel,2016-06-01,6,Group,0–7 days,No Deposit,2,1,1,0,192.65,92.65,92.65,92.65,1,Jun
+City hotel,2016-06-01,6,Group,181+ days,No Deposit,64,7,3,0,11791.32,1244.97,659.97,479.99,5,Jun
+City hotel,2016-06-01,6,Group,181+ days,Non Refund,271,271,0,0,48415.0,48415.0,0.0,24015.0,5,Jun
+City hotel,2016-06-01,6,Group,31–90 days,No Deposit,40,0,0,0,7787.25,0.0,0.0,0.0,3,Jun
+City hotel,2016-06-01,6,Group,8–30 days,No Deposit,5,1,0,0,463.25,92.65,0.0,92.65,2,Jun
+City hotel,2016-06-01,6,Group,8–30 days,Non Refund,1,0,0,0,92.65,0.0,0.0,0.0,2,Jun
+City hotel,2016-06-01,6,Group,91–180 days,No Deposit,35,14,4,0,4573.5,2660.0,260.0,1460.0,4,Jun
+City hotel,2016-06-01,6,Group,91–180 days,Non Refund,40,40,0,0,20640.0,20640.0,0.0,4720.0,4,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,0–7 days,No Deposit,63,4,4,1,13909.12,656.25,656.25,399.75,1,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,181+ days,No Deposit,362,26,20,0,81979.53,5939.93,4292.0,2296.99,5,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,181+ days,Non Refund,340,340,0,0,88874.4,88874.4,0.0,36847.2,5,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,31–90 days,No Deposit,215,90,64,0,48269.06,16506.81,8048.02,10136.4,3,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,31–90 days,Non Refund,159,159,0,0,82000.0,82000.0,0.0,19100.0,3,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,8–30 days,No Deposit,65,38,37,0,12200.6,5060.0,4680.0,4535.0,2,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,8–30 days,Non Refund,34,34,0,0,8650.0,8650.0,0.0,4460.0,2,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,91–180 days,No Deposit,271,67,14,2,77589.51,16284.63,4569.95,6612.03,4,Jun
+City hotel,2016-06-01,6,Offline agent / tour operator,91–180 days,Non Refund,59,59,0,0,19360.0,19360.0,0.0,6070.0,4,Jun
+City hotel,2016-06-01,6,Online travel agent,0–7 days,No Deposit,258,25,25,4,66359.45,10641.41,10641.41,3419.53,1,Jun
+City hotel,2016-06-01,6,Online travel agent,181+ days,No Deposit,52,19,1,0,20616.74,8972.32,691.92,2351.02,5,Jun
+City hotel,2016-06-01,6,Online travel agent,31–90 days,No Deposit,496,208,47,14,172599.25,71869.74,15661.89,25469.82,3,Jun
+City hotel,2016-06-01,6,Online travel agent,8–30 days,No Deposit,303,105,42,4,111887.27,42762.31,17755.88,14421.88,2,Jun
+City hotel,2016-06-01,6,Online travel agent,91–180 days,No Deposit,449,163,20,5,183913.85,66225.48,7212.14,19222.02,4,Jun
+City hotel,2016-06-01,6,Online travel agent,91–180 days,Non Refund,1,0,0,0,695.8,0.0,0.0,0.0,4,Jun
+City hotel,2016-06-01,6,Other,0–7 days,No Deposit,22,3,3,1,1615.0,380.0,380.0,95.0,1,Jun
+City hotel,2016-06-01,6,Other,31–90 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,3,Jun
+City hotel,2016-06-01,6,Other,8–30 days,No Deposit,3,0,0,0,0.0,0.0,0.0,0.0,2,Jun
+City hotel,2016-07-01,7,Corporate,0–7 days,No Deposit,49,2,2,1,7789.45,790.0,790.0,218.0,1,Jul
+City hotel,2016-07-01,7,Corporate,0–7 days,Non Refund,1,0,0,0,212.0,0.0,0.0,0.0,1,Jul
+City hotel,2016-07-01,7,Corporate,31–90 days,No Deposit,25,4,4,0,2180.0,302.0,302.0,302.0,3,Jul
+City hotel,2016-07-01,7,Corporate,8–30 days,No Deposit,32,4,4,0,4797.75,550.0,550.0,340.0,2,Jul
+City hotel,2016-07-01,7,Corporate,91–180 days,No Deposit,3,0,0,0,928.0,0.0,0.0,0.0,4,Jul
+City hotel,2016-07-01,7,Corporate,91–180 days,Non Refund,2,0,0,0,954.0,0.0,0.0,0.0,4,Jul
+City hotel,2016-07-01,7,Direct,0–7 days,No Deposit,64,4,4,0,16026.94,1700.45,1700.45,740.45,1,Jul
+City hotel,2016-07-01,7,Direct,181+ days,No Deposit,45,8,0,0,14973.55,3024.28,0.0,757.53,5,Jul
+City hotel,2016-07-01,7,Direct,31–90 days,No Deposit,51,16,6,4,23449.04,7403.75,3096.45,2071.85,3,Jul
+City hotel,2016-07-01,7,Direct,8–30 days,No Deposit,25,5,2,1,9263.88,2532.42,847.52,925.47,2,Jul
+City hotel,2016-07-01,7,Direct,91–180 days,No Deposit,79,6,0,0,38781.22,2179.25,0.0,626.5,4,Jul
+City hotel,2016-07-01,7,Group,181+ days,No Deposit,46,2,1,0,8196.0,320.0,128.0,160.0,5,Jul
+City hotel,2016-07-01,7,Group,181+ days,Non Refund,184,184,0,0,25172.0,25172.0,0.0,11862.0,5,Jul
+City hotel,2016-07-01,7,Group,31–90 days,No Deposit,6,5,5,0,640.0,640.0,640.0,320.0,3,Jul
+City hotel,2016-07-01,7,Group,8–30 days,No Deposit,4,0,0,0,484.0,0.0,0.0,0.0,2,Jul
+City hotel,2016-07-01,7,Group,91–180 days,No Deposit,12,0,0,0,2456.4,0.0,0.0,0.0,4,Jul
+City hotel,2016-07-01,7,Group,91–180 days,Non Refund,20,20,0,0,2600.0,2600.0,0.0,1300.0,4,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,0–7 days,No Deposit,19,5,5,2,2984.8,757.0,757.0,336.25,1,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,181+ days,No Deposit,155,10,6,0,35448.98,2219.15,1308.0,1061.21,5,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,181+ days,Non Refund,50,50,0,0,33000.0,33000.0,0.0,5500.0,5,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,31–90 days,No Deposit,86,14,3,1,28974.97,7841.28,1204.71,1239.65,3,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,8–30 days,No Deposit,24,2,1,0,7529.12,321.3,85.0,203.15,2,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,91–180 days,No Deposit,162,31,9,2,63924.65,9531.53,2664.42,2458.32,4,Jul
+City hotel,2016-07-01,7,Offline agent / tour operator,91–180 days,Non Refund,20,20,0,0,4500.0,4500.0,0.0,1500.0,4,Jul
+City hotel,2016-07-01,7,Online travel agent,0–7 days,No Deposit,151,20,20,3,41092.02,5093.71,5093.71,2782.77,1,Jul
+City hotel,2016-07-01,7,Online travel agent,181+ days,No Deposit,206,62,4,3,86003.92,30181.72,3662.4,5901.76,5,Jul
+City hotel,2016-07-01,7,Online travel agent,31–90 days,No Deposit,477,184,27,5,182742.2,69406.53,10387.98,23825.4,3,Jul
+City hotel,2016-07-01,7,Online travel agent,8–30 days,No Deposit,189,63,30,4,72625.21,23669.92,9821.12,9841.72,2,Jul
+City hotel,2016-07-01,7,Online travel agent,91–180 days,No Deposit,905,316,34,7,410324.25,150994.25,14607.97,36700.22,4,Jul
+City hotel,2016-07-01,7,Other,0–7 days,No Deposit,13,1,1,0,158.0,0.0,0.0,0.0,1,Jul
+City hotel,2016-07-01,7,Other,8–30 days,No Deposit,2,0,0,0,70.0,0.0,0.0,0.0,2,Jul
+City hotel,2016-08-01,8,Corporate,0–7 days,No Deposit,33,2,2,0,4911.0,130.0,130.0,130.0,1,Aug
+City hotel,2016-08-01,8,Corporate,181+ days,No Deposit,1,0,0,0,445.0,0.0,0.0,0.0,5,Aug
+City hotel,2016-08-01,8,Corporate,181+ days,Non Refund,1,0,0,0,106.0,0.0,0.0,0.0,5,Aug
+City hotel,2016-08-01,8,Corporate,31–90 days,No Deposit,3,2,2,0,1666.92,1599.92,1599.92,248.74,3,Aug
+City hotel,2016-08-01,8,Corporate,8–30 days,No Deposit,9,1,1,0,1911.0,130.0,130.0,65.0,2,Aug
+City hotel,2016-08-01,8,Corporate,91–180 days,No Deposit,1,0,0,0,2544.0,0.0,0.0,0.0,4,Aug
+City hotel,2016-08-01,8,Corporate,91–180 days,Non Refund,3,1,1,0,1060.0,318.0,318.0,106.0,4,Aug
+City hotel,2016-08-01,8,Direct,0–7 days,No Deposit,84,4,4,1,22166.8,1249.0,1249.0,729.0,1,Aug
+City hotel,2016-08-01,8,Direct,181+ days,No Deposit,36,6,1,0,15739.05,2408.25,565.25,532.75,5,Aug
+City hotel,2016-08-01,8,Direct,31–90 days,No Deposit,49,17,3,2,21680.85,6615.95,1640.7,2179.75,3,Aug
+City hotel,2016-08-01,8,Direct,8–30 days,No Deposit,53,6,3,0,22687.22,2615.4,1574.9,740.7,2,Aug
+City hotel,2016-08-01,8,Direct,91–180 days,No Deposit,100,34,10,2,58695.26,18357.18,4057.9,4420.94,4,Aug
+City hotel,2016-08-01,8,Group,0–7 days,No Deposit,1,1,1,1,1050.0,1050.0,1050.0,150.0,1,Aug
+City hotel,2016-08-01,8,Group,181+ days,No Deposit,9,0,0,0,1984.8,0.0,0.0,0.0,5,Aug
+City hotel,2016-08-01,8,Group,181+ days,Non Refund,221,221,0,0,25432.0,25432.0,0.0,14577.0,5,Aug
+City hotel,2016-08-01,8,Group,8–30 days,No Deposit,1,1,1,0,1044.5,1044.5,1044.5,208.9,2,Aug
+City hotel,2016-08-01,8,Group,91–180 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,4,Aug
+City hotel,2016-08-01,8,Offline agent / tour operator,0–7 days,No Deposit,19,1,1,0,4087.75,240.0,240.0,80.0,1,Aug
+City hotel,2016-08-01,8,Offline agent / tour operator,181+ days,No Deposit,180,34,4,3,47988.49,9005.25,1297.0,2934.56,5,Aug
+City hotel,2016-08-01,8,Offline agent / tour operator,181+ days,Non Refund,21,20,0,0,4961.25,4600.0,0.0,2300.0,5,Aug
+City hotel,2016-08-01,8,Offline agent / tour operator,31–90 days,No Deposit,55,7,2,0,19208.03,1968.64,288.0,592.58,3,Aug
+City hotel,2016-08-01,8,Offline agent / tour operator,8–30 days,No Deposit,19,3,1,1,6007.88,1396.0,812.0,291.0,2,Aug
+City hotel,2016-08-01,8,Offline agent / tour operator,91–180 days,No Deposit,140,24,2,2,48773.69,7677.51,722.5,2207.37,4,Aug
+City hotel,2016-08-01,8,Online travel agent,0–7 days,No Deposit,251,27,27,3,66435.6,9696.43,9696.43,4033.36,1,Aug
+City hotel,2016-08-01,8,Online travel agent,0–7 days,Non Refund,9,9,9,0,1321.4,1321.4,1321.4,1321.4,1,Aug
+City hotel,2016-08-01,8,Online travel agent,181+ days,No Deposit,445,196,14,5,194827.94,92022.41,4892.3,20817.93,5,Aug
+City hotel,2016-08-01,8,Online travel agent,181+ days,Non Refund,1,0,0,0,335.32,0.0,0.0,0.0,5,Aug
+City hotel,2016-08-01,8,Online travel agent,31–90 days,No Deposit,454,174,20,4,214144.94,80006.23,7068.75,25362.86,3,Aug
+City hotel,2016-08-01,8,Online travel agent,8–30 days,No Deposit,273,88,29,3,106044.0,37448.13,11569.24,12485.4,2,Aug
+City hotel,2016-08-01,8,Online travel agent,91–180 days,No Deposit,877,367,23,6,399876.82,185001.28,9621.72,45489.43,4,Aug
+City hotel,2016-08-01,8,Other,0–7 days,No Deposit,5,0,0,0,0.0,0.0,0.0,0.0,1,Aug
+City hotel,2016-08-01,8,Other,8–30 days,No Deposit,4,1,1,0,0.0,0.0,0.0,0.0,2,Aug
+City hotel,2016-08-01,8,Other,91–180 days,No Deposit,3,0,0,0,0.0,0.0,0.0,0.0,4,Aug
+City hotel,2016-09-01,9,Corporate,0–7 days,No Deposit,70,5,5,4,15192.47,1315.0,1315.0,544.0,1,Sep
+City hotel,2016-09-01,9,Corporate,181+ days,Non Refund,4,4,1,0,1272.0,1272.0,318.0,424.0,5,Sep
+City hotel,2016-09-01,9,Corporate,31–90 days,No Deposit,6,0,0,0,1554.46,0.0,0.0,0.0,3,Sep
+City hotel,2016-09-01,9,Corporate,31–90 days,Non Refund,6,6,2,0,830.0,830.0,430.0,615.0,3,Sep
+City hotel,2016-09-01,9,Corporate,8–30 days,No Deposit,31,5,1,1,6768.81,1818.15,100.0,585.63,2,Sep
+City hotel,2016-09-01,9,Corporate,91–180 days,No Deposit,9,0,0,0,845.0,0.0,0.0,0.0,4,Sep
+City hotel,2016-09-01,9,Direct,0–7 days,No Deposit,90,19,19,5,23342.13,5205.59,5205.59,2820.9,1,Sep
+City hotel,2016-09-01,9,Direct,181+ days,No Deposit,24,5,0,0,7913.0,2086.8,0.0,654.3,5,Sep
+City hotel,2016-09-01,9,Direct,31–90 days,No Deposit,48,6,2,0,23233.94,4838.16,842.88,843.0,3,Sep
+City hotel,2016-09-01,9,Direct,8–30 days,No Deposit,71,11,4,1,24743.61,10971.36,1630.85,1860.11,2,Sep
+City hotel,2016-09-01,9,Direct,91–180 days,No Deposit,15,3,1,1,7301.57,1119.0,336.6,373.0,4,Sep
+City hotel,2016-09-01,9,Group,0–7 days,No Deposit,11,4,4,0,1743.0,822.0,822.0,303.0,1,Sep
+City hotel,2016-09-01,9,Group,181+ days,No Deposit,117,20,1,0,20822.4,2600.0,130.0,1300.0,5,Sep
+City hotel,2016-09-01,9,Group,181+ days,Non Refund,314,314,0,0,62495.0,62495.0,0.0,25460.0,5,Sep
+City hotel,2016-09-01,9,Group,31–90 days,No Deposit,83,40,1,0,24439.5,9985.0,480.0,4615.0,3,Sep
+City hotel,2016-09-01,9,Group,31–90 days,Non Refund,20,20,0,0,6300.0,6300.0,0.0,2100.0,3,Sep
+City hotel,2016-09-01,9,Group,8–30 days,No Deposit,5,2,0,0,1561.4,70.4,0.0,35.2,2,Sep
+City hotel,2016-09-01,9,Group,91–180 days,No Deposit,5,0,0,0,1046.4,0.0,0.0,0.0,4,Sep
+City hotel,2016-09-01,9,Group,91–180 days,Non Refund,29,29,0,0,8730.0,8730.0,0.0,3675.0,4,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,0–7 days,No Deposit,32,6,6,0,8914.65,1039.6,1039.6,655.4,1,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,181+ days,No Deposit,370,54,0,0,122435.13,19413.0,0.0,5122.0,5,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,181+ days,Non Refund,262,262,0,0,75630.0,75630.0,0.0,27460.0,5,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,31–90 days,No Deposit,150,29,6,1,43816.93,6994.3,1950.0,2662.87,3,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,8–30 days,No Deposit,49,6,4,1,12443.4,1527.1,1271.6,555.9,2,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,8–30 days,Non Refund,8,8,0,0,963.05,963.05,0.0,963.05,2,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,91–180 days,No Deposit,150,28,3,0,54088.09,9211.79,985.64,2974.03,4,Sep
+City hotel,2016-09-01,9,Offline agent / tour operator,91–180 days,Non Refund,2,2,0,0,250.0,250.0,0.0,250.0,4,Sep
+City hotel,2016-09-01,9,Online travel agent,0–7 days,No Deposit,193,32,32,1,56902.34,13311.77,13311.77,4945.11,1,Sep
+City hotel,2016-09-01,9,Online travel agent,181+ days,No Deposit,273,122,8,0,117333.15,55848.38,2424.75,13690.87,5,Sep
+City hotel,2016-09-01,9,Online travel agent,31–90 days,No Deposit,634,233,29,6,270046.3,105023.03,12545.24,33480.28,3,Sep
+City hotel,2016-09-01,9,Online travel agent,8–30 days,No Deposit,411,128,37,1,138715.67,48989.52,16202.89,18859.43,2,Sep
+City hotel,2016-09-01,9,Online travel agent,91–180 days,No Deposit,328,156,25,4,167631.71,85232.11,15609.06,21356.31,4,Sep
+City hotel,2016-09-01,9,Other,0–7 days,No Deposit,27,4,4,0,3900.0,660.0,660.0,440.0,1,Sep
+City hotel,2016-09-01,9,Other,31–90 days,No Deposit,4,0,0,0,548.0,0.0,0.0,0.0,3,Sep
+City hotel,2016-09-01,9,Other,8–30 days,No Deposit,10,3,3,0,1210.0,330.0,330.0,330.0,2,Sep
+City hotel,2016-10-01,10,Corporate,0–7 days,No Deposit,49,5,5,2,11568.0,1429.0,1429.0,599.0,1,Oct
+City hotel,2016-10-01,10,Corporate,181+ days,Non Refund,5,5,0,0,1590.0,1590.0,0.0,530.0,5,Oct
+City hotel,2016-10-01,10,Corporate,31–90 days,No Deposit,20,0,0,0,3088.0,0.0,0.0,0.0,3,Oct
+City hotel,2016-10-01,10,Corporate,8–30 days,No Deposit,39,4,3,1,5303.13,698.13,365.63,466.88,2,Oct
+City hotel,2016-10-01,10,Corporate,91–180 days,No Deposit,1,0,0,0,332.91,0.0,0.0,0.0,4,Oct
+City hotel,2016-10-01,10,Direct,0–7 days,No Deposit,80,13,13,2,19936.61,2467.0,2467.0,1705.0,1,Oct
+City hotel,2016-10-01,10,Direct,181+ days,No Deposit,18,6,3,0,6486.37,1922.5,692.6,632.4,5,Oct
+City hotel,2016-10-01,10,Direct,31–90 days,No Deposit,41,10,3,0,17458.46,2698.46,780.3,1325.23,3,Oct
+City hotel,2016-10-01,10,Direct,8–30 days,No Deposit,49,8,3,0,17618.84,4627.12,499.0,1432.95,2,Oct
+City hotel,2016-10-01,10,Direct,91–180 days,No Deposit,37,13,4,1,19309.77,7278.86,2755.06,1783.82,4,Oct
+City hotel,2016-10-01,10,Direct,91–180 days,Non Refund,10,10,0,0,2850.0,2850.0,0.0,950.0,4,Oct
+City hotel,2016-10-01,10,Group,0–7 days,No Deposit,2,0,0,0,446.0,0.0,0.0,0.0,1,Oct
+City hotel,2016-10-01,10,Group,181+ days,No Deposit,87,52,19,0,18698.0,11358.0,3610.0,4959.0,5,Oct
+City hotel,2016-10-01,10,Group,181+ days,Non Refund,352,352,0,0,62038.0,62038.0,0.0,26725.0,5,Oct
+City hotel,2016-10-01,10,Group,31–90 days,No Deposit,9,2,0,0,2470.5,684.0,0.0,228.0,3,Oct
+City hotel,2016-10-01,10,Group,31–90 days,Non Refund,22,22,0,0,4655.0,4655.0,0.0,2615.0,3,Oct
+City hotel,2016-10-01,10,Group,8–30 days,No Deposit,29,15,15,0,4949.5,2670.0,2670.0,2190.0,2,Oct
+City hotel,2016-10-01,10,Group,91–180 days,No Deposit,1,0,0,0,327.0,0.0,0.0,0.0,4,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,0–7 days,No Deposit,33,3,3,2,5155.2,237.0,237.0,237.0,1,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,181+ days,No Deposit,329,39,10,2,91493.95,14050.4,2420.0,3917.6,5,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,181+ days,Non Refund,232,232,0,0,64049.0,64049.0,0.0,22866.0,5,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,31–90 days,No Deposit,318,162,4,3,89613.0,46031.65,834.0,16377.8,3,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,31–90 days,Non Refund,27,27,0,0,5970.0,5970.0,0.0,2795.0,3,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,8–30 days,No Deposit,94,6,3,2,24603.05,2271.15,1012.0,719.15,2,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,91–180 days,No Deposit,131,40,14,3,36509.61,8840.5,2439.04,4074.95,4,Oct
+City hotel,2016-10-01,10,Offline agent / tour operator,91–180 days,Non Refund,50,50,0,0,16675.0,16675.0,0.0,5750.0,4,Oct
+City hotel,2016-10-01,10,Online travel agent,0–7 days,No Deposit,194,14,14,6,60029.37,5866.7,5866.7,2003.86,1,Oct
+City hotel,2016-10-01,10,Online travel agent,181+ days,No Deposit,487,251,42,10,177306.0,86920.71,10303.62,25931.74,5,Oct
+City hotel,2016-10-01,10,Online travel agent,181+ days,Non Refund,13,13,0,0,4505.0,4505.0,0.0,1126.25,5,Oct
+City hotel,2016-10-01,10,Online travel agent,31–90 days,No Deposit,609,247,47,2,235434.19,99602.02,19672.66,31571.68,3,Oct
+City hotel,2016-10-01,10,Online travel agent,8–30 days,No Deposit,283,90,31,1,107147.45,35940.89,13669.99,12487.59,2,Oct
+City hotel,2016-10-01,10,Online travel agent,91–180 days,No Deposit,483,250,45,3,190019.72,98212.06,8343.45,30319.07,4,Oct
+City hotel,2016-10-01,10,Other,0–7 days,No Deposit,37,4,4,0,6893.0,440.0,440.0,220.0,1,Oct
+City hotel,2016-10-01,10,Other,181+ days,No Deposit,1,0,0,0,6.0,0.0,0.0,0.0,5,Oct
+City hotel,2016-10-01,10,Other,31–90 days,No Deposit,2,1,1,0,0.0,0.0,0.0,0.0,3,Oct
+City hotel,2016-10-01,10,Other,8–30 days,No Deposit,11,1,1,1,1971.0,285.0,285.0,95.0,2,Oct
+City hotel,2016-10-01,10,Other,91–180 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,4,Oct
+City hotel,2016-11-01,11,Corporate,0–7 days,No Deposit,88,8,8,3,15046.95,969.0,969.0,642.0,1,Nov
+City hotel,2016-11-01,11,Corporate,181+ days,No Deposit,1,0,0,0,160.0,0.0,0.0,0.0,5,Nov
+City hotel,2016-11-01,11,Corporate,181+ days,Non Refund,5,5,0,0,1409.0,1409.0,0.0,561.0,5,Nov
+City hotel,2016-11-01,11,Corporate,31–90 days,No Deposit,11,1,1,0,2681.0,205.5,205.5,68.5,3,Nov
+City hotel,2016-11-01,11,Corporate,8–30 days,No Deposit,36,7,3,1,5262.25,818.0,222.0,510.0,2,Nov
+City hotel,2016-11-01,11,Corporate,91–180 days,No Deposit,7,1,0,0,2036.2,474.0,0.0,79.0,4,Nov
+City hotel,2016-11-01,11,Corporate,91–180 days,Refundable,1,1,0,0,474.0,474.0,0.0,79.0,4,Nov
+City hotel,2016-11-01,11,Direct,0–7 days,No Deposit,51,7,7,0,12219.36,1013.12,1013.12,777.53,1,Nov
+City hotel,2016-11-01,11,Direct,181+ days,No Deposit,6,6,0,0,1403.1,1403.1,0.0,448.0,5,Nov
+City hotel,2016-11-01,11,Direct,31–90 days,No Deposit,75,15,6,1,25374.31,6505.96,1839.44,1571.17,3,Nov
+City hotel,2016-11-01,11,Direct,8–30 days,No Deposit,55,13,7,0,23671.76,12525.09,2832.03,1751.63,2,Nov
+City hotel,2016-11-01,11,Direct,91–180 days,No Deposit,13,0,0,0,5670.07,0.0,0.0,0.0,4,Nov
+City hotel,2016-11-01,11,Group,0–7 days,No Deposit,13,0,0,0,2353.0,0.0,0.0,0.0,1,Nov
+City hotel,2016-11-01,11,Group,181+ days,No Deposit,95,2,1,0,19516.05,431.0,294.0,284.0,5,Nov
+City hotel,2016-11-01,11,Group,181+ days,Non Refund,300,299,0,0,70643.2,70493.2,0.0,25510.2,5,Nov
+City hotel,2016-11-01,11,Group,31–90 days,No Deposit,51,29,29,1,9375.0,4820.0,4820.0,2195.0,3,Nov
+City hotel,2016-11-01,11,Group,31–90 days,Non Refund,23,23,0,0,6210.0,6210.0,0.0,2070.0,3,Nov
+City hotel,2016-11-01,11,Group,8–30 days,No Deposit,15,3,1,0,2286.0,356.0,180.0,178.0,2,Nov
+City hotel,2016-11-01,11,Group,91–180 days,No Deposit,49,49,0,0,3675.0,3675.0,0.0,3675.0,4,Nov
+City hotel,2016-11-01,11,Group,91–180 days,Non Refund,1,1,0,0,270.0,270.0,0.0,90.0,4,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,0–7 days,No Deposit,26,1,1,0,5638.95,420.0,420.0,105.0,1,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,181+ days,No Deposit,7,2,0,0,1330.05,314.16,0.0,123.08,5,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,181+ days,Non Refund,210,210,0,0,49550.0,49550.0,0.0,17210.0,5,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,31–90 days,No Deposit,164,5,4,3,40962.65,1406.0,1202.0,400.0,3,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,8–30 days,No Deposit,57,10,5,0,12026.0,2187.3,1057.5,837.7,2,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,91–180 days,No Deposit,35,10,1,1,7715.3,4156.9,119.0,821.2,4,Nov
+City hotel,2016-11-01,11,Offline agent / tour operator,91–180 days,Non Refund,88,88,0,0,29220.0,29220.0,0.0,9740.0,4,Nov
+City hotel,2016-11-01,11,Online travel agent,0–7 days,No Deposit,153,27,27,6,52638.05,13102.62,13102.62,2959.17,1,Nov
+City hotel,2016-11-01,11,Online travel agent,181+ days,No Deposit,93,47,2,1,26539.08,15640.02,489.9,4185.72,5,Nov
+City hotel,2016-11-01,11,Online travel agent,31–90 days,No Deposit,678,258,29,8,237686.79,93009.08,13203.25,25883.9,3,Nov
+City hotel,2016-11-01,11,Online travel agent,8–30 days,No Deposit,435,133,38,7,157979.08,53133.3,24934.77,14652.16,2,Nov
+City hotel,2016-11-01,11,Online travel agent,91–180 days,No Deposit,202,91,5,1,64778.26,28649.33,1470.22,8592.73,4,Nov
+City hotel,2016-11-01,11,Other,0–7 days,No Deposit,24,4,4,0,1855.0,568.0,568.0,284.0,1,Nov
+City hotel,2016-11-01,11,Other,181+ days,No Deposit,1,0,0,0,18.0,0.0,0.0,0.0,5,Nov
+City hotel,2016-11-01,11,Other,31–90 days,No Deposit,7,2,2,0,190.0,0.0,0.0,0.0,3,Nov
+City hotel,2016-11-01,11,Other,8–30 days,No Deposit,7,1,1,1,334.0,316.0,316.0,79.0,2,Nov
+City hotel,2016-11-01,11,Other,91–180 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,4,Nov
+City hotel,2016-12-01,12,Corporate,0–7 days,No Deposit,53,2,2,0,6184.0,152.0,152.0,152.0,1,Dec
+City hotel,2016-12-01,12,Corporate,181+ days,Non Refund,4,4,0,0,1272.0,1272.0,0.0,424.0,5,Dec
+City hotel,2016-12-01,12,Corporate,31–90 days,No Deposit,5,0,0,0,558.0,0.0,0.0,0.0,3,Dec
+City hotel,2016-12-01,12,Corporate,8–30 days,No Deposit,53,7,5,0,8044.44,725.0,457.0,526.0,2,Dec
+City hotel,2016-12-01,12,Direct,0–7 days,No Deposit,80,15,15,2,16674.3,3519.01,3519.01,1710.92,1,Dec
+City hotel,2016-12-01,12,Direct,181+ days,No Deposit,18,10,3,1,6764.25,2673.87,886.8,760.92,5,Dec
+City hotel,2016-12-01,12,Direct,31–90 days,No Deposit,39,11,2,0,16665.84,2969.65,504.0,1063.05,3,Dec
+City hotel,2016-12-01,12,Direct,8–30 days,No Deposit,40,13,2,0,15449.96,7921.0,490.0,1601.0,2,Dec
+City hotel,2016-12-01,12,Direct,91–180 days,No Deposit,16,1,0,0,9808.72,243.5,0.0,121.75,4,Dec
+City hotel,2016-12-01,12,Group,181+ days,Non Refund,85,85,0,0,9934.0,9934.0,0.0,5224.0,5,Dec
+City hotel,2016-12-01,12,Group,31–90 days,No Deposit,18,18,2,0,8329.51,8329.51,970.06,1189.93,3,Dec
+City hotel,2016-12-01,12,Group,8–30 days,No Deposit,4,3,3,0,762.0,195.0,195.0,195.0,2,Dec
+City hotel,2016-12-01,12,Group,8–30 days,Non Refund,25,25,0,0,11890.38,11890.38,0.0,1906.73,2,Dec
+City hotel,2016-12-01,12,Group,91–180 days,Non Refund,1,1,0,0,460.02,460.02,0.0,76.67,4,Dec
+City hotel,2016-12-01,12,Offline agent / tour operator,0–7 days,No Deposit,28,2,2,2,4759.97,130.0,130.0,130.0,1,Dec
+City hotel,2016-12-01,12,Offline agent / tour operator,181+ days,No Deposit,61,12,5,1,23868.82,3709.4,1593.6,949.58,5,Dec
+City hotel,2016-12-01,12,Offline agent / tour operator,181+ days,Non Refund,82,82,0,0,13460.0,13460.0,0.0,5230.0,5,Dec
+City hotel,2016-12-01,12,Offline agent / tour operator,31–90 days,No Deposit,141,13,4,2,36328.36,5322.9,1276.5,1685.5,3,Dec
+City hotel,2016-12-01,12,Offline agent / tour operator,8–30 days,No Deposit,47,1,1,0,10296.67,240.0,240.0,80.0,2,Dec
+City hotel,2016-12-01,12,Offline agent / tour operator,91–180 days,No Deposit,35,2,0,0,10904.83,549.95,0.0,160.65,4,Dec
+City hotel,2016-12-01,12,Online travel agent,0–7 days,No Deposit,213,23,23,5,56044.84,8076.16,8076.16,2113.32,1,Dec
+City hotel,2016-12-01,12,Online travel agent,181+ days,No Deposit,298,212,4,0,119580.5,88939.92,1846.66,18943.55,5,Dec
+City hotel,2016-12-01,12,Online travel agent,31–90 days,No Deposit,497,242,23,5,174759.93,89677.17,8934.23,24787.76,3,Dec
+City hotel,2016-12-01,12,Online travel agent,8–30 days,No Deposit,365,157,37,5,132679.83,66104.42,16511.3,16371.25,2,Dec
+City hotel,2016-12-01,12,Online travel agent,91–180 days,No Deposit,226,125,7,0,92939.16,48993.81,1543.0,13639.66,4,Dec
+City hotel,2016-12-01,12,Other,0–7 days,No Deposit,13,2,2,0,0.0,0.0,0.0,0.0,1,Dec
+City hotel,2016-12-01,12,Other,181+ days,No Deposit,1,0,0,0,100.0,0.0,0.0,0.0,5,Dec
+City hotel,2016-12-01,12,Other,31–90 days,No Deposit,4,0,0,0,0.0,0.0,0.0,0.0,3,Dec
+City hotel,2016-12-01,12,Other,8–30 days,No Deposit,8,1,1,0,0.0,0.0,0.0,0.0,2,Dec
+City hotel,2017-01-01,1,Corporate,0–7 days,No Deposit,61,2,2,0,8395.08,270.0,270.0,135.0,1,Jan
+City hotel,2017-01-01,1,Corporate,31–90 days,No Deposit,4,0,0,0,264.0,0.0,0.0,0.0,3,Jan
+City hotel,2017-01-01,1,Corporate,31–90 days,Non Refund,100,100,0,0,7500.0,7500.0,0.0,7500.0,3,Jan
+City hotel,2017-01-01,1,Corporate,8–30 days,No Deposit,19,2,2,0,2216.0,214.0,214.0,147.0,2,Jan
+City hotel,2017-01-01,1,Direct,0–7 days,No Deposit,103,3,3,0,21608.92,531.0,531.0,225.8,1,Jan
+City hotel,2017-01-01,1,Direct,181+ days,No Deposit,8,3,0,0,636.3,201.45,0.0,201.45,5,Jan
+City hotel,2017-01-01,1,Direct,31–90 days,No Deposit,29,9,1,1,11240.69,4972.01,316.8,908.17,3,Jan
+City hotel,2017-01-01,1,Direct,8–30 days,No Deposit,35,5,2,1,12605.87,1921.52,743.0,514.22,2,Jan
+City hotel,2017-01-01,1,Direct,91–180 days,No Deposit,10,2,1,0,2796.36,630.9,237.6,210.3,4,Jan
+City hotel,2017-01-01,1,Group,0–7 days,No Deposit,32,1,1,0,5072.0,180.0,180.0,60.0,1,Jan
+City hotel,2017-01-01,1,Group,181+ days,Non Refund,69,69,0,0,8113.0,8113.0,0.0,4259.0,5,Jan
+City hotel,2017-01-01,1,Group,31–90 days,No Deposit,154,30,9,0,25725.0,4416.0,1410.0,2074.0,3,Jan
+City hotel,2017-01-01,1,Group,31–90 days,Non Refund,174,174,0,0,27812.0,27812.0,0.0,13906.0,3,Jan
+City hotel,2017-01-01,1,Group,8–30 days,No Deposit,74,11,1,1,12964.0,2029.0,207.0,721.0,2,Jan
+City hotel,2017-01-01,1,Group,91–180 days,No Deposit,1,0,0,0,170.0,0.0,0.0,0.0,4,Jan
+City hotel,2017-01-01,1,Group,91–180 days,Non Refund,29,29,0,0,5829.0,5829.0,0.0,1943.0,4,Jan
+City hotel,2017-01-01,1,Offline agent / tour operator,0–7 days,No Deposit,33,1,1,0,8861.26,738.0,738.0,123.0,1,Jan
+City hotel,2017-01-01,1,Offline agent / tour operator,181+ days,No Deposit,2,0,0,0,612.0,0.0,0.0,0.0,5,Jan
+City hotel,2017-01-01,1,Offline agent / tour operator,31–90 days,No Deposit,27,11,0,0,7678.19,1972.04,0.0,852.76,3,Jan
+City hotel,2017-01-01,1,Offline agent / tour operator,31–90 days,Non Refund,40,40,0,0,7800.0,7800.0,0.0,2600.0,3,Jan
+City hotel,2017-01-01,1,Offline agent / tour operator,8–30 days,No Deposit,32,4,1,1,10000.52,1431.12,150.0,395.28,2,Jan
+City hotel,2017-01-01,1,Offline agent / tour operator,91–180 days,No Deposit,8,0,0,0,2319.2,0.0,0.0,0.0,4,Jan
+City hotel,2017-01-01,1,Online travel agent,0–7 days,No Deposit,226,20,20,4,59719.76,9771.18,9771.18,2280.63,1,Jan
+City hotel,2017-01-01,1,Online travel agent,181+ days,No Deposit,105,72,4,0,32186.52,23346.09,1176.4,6617.45,5,Jan
+City hotel,2017-01-01,1,Online travel agent,31–90 days,No Deposit,417,202,13,5,151392.43,79288.69,5497.1,19010.75,3,Jan
+City hotel,2017-01-01,1,Online travel agent,8–30 days,No Deposit,395,161,38,2,167838.45,85310.15,25248.35,15479.95,2,Jan
+City hotel,2017-01-01,1,Online travel agent,91–180 days,No Deposit,153,91,4,0,62358.39,38373.54,1460.2,8883.87,4,Jan
+City hotel,2017-01-01,1,Other,0–7 days,No Deposit,17,1,1,1,1644.0,395.0,395.0,79.0,1,Jan
+City hotel,2017-02-01,2,Corporate,0–7 days,No Deposit,39,5,5,0,4335.8,460.8,460.8,380.8,1,Feb
+City hotel,2017-02-01,2,Corporate,31–90 days,No Deposit,4,0,0,0,483.0,0.0,0.0,0.0,3,Feb
+City hotel,2017-02-01,2,Corporate,8–30 days,No Deposit,13,0,0,0,1348.0,0.0,0.0,0.0,2,Feb
+City hotel,2017-02-01,2,Direct,0–7 days,No Deposit,134,9,9,1,21977.11,577.7,577.7,485.9,1,Feb
+City hotel,2017-02-01,2,Direct,181+ days,No Deposit,7,7,2,0,2279.0,2279.0,598.4,532.35,5,Feb
+City hotel,2017-02-01,2,Direct,31–90 days,No Deposit,43,6,3,0,16884.77,2131.0,1200.4,542.2,3,Feb
+City hotel,2017-02-01,2,Direct,8–30 days,No Deposit,58,11,5,1,24037.42,9979.96,1298.0,1353.83,2,Feb
+City hotel,2017-02-01,2,Direct,91–180 days,No Deposit,14,5,1,0,8679.65,4951.45,231.0,457.05,4,Feb
+City hotel,2017-02-01,2,Group,0–7 days,No Deposit,4,1,1,0,659.99,75.0,75.0,75.0,1,Feb
+City hotel,2017-02-01,2,Group,181+ days,No Deposit,1,0,0,0,312.0,0.0,0.0,0.0,5,Feb
+City hotel,2017-02-01,2,Group,181+ days,Non Refund,68,68,0,0,7912.0,7912.0,0.0,4192.0,5,Feb
+City hotel,2017-02-01,2,Group,31–90 days,No Deposit,87,4,2,0,16868.0,572.0,130.0,208.0,3,Feb
+City hotel,2017-02-01,2,Group,31–90 days,Non Refund,156,156,0,0,26170.0,26170.0,0.0,10985.0,3,Feb
+City hotel,2017-02-01,2,Group,8–30 days,No Deposit,72,16,2,0,19113.0,4080.0,1005.0,1185.0,2,Feb
+City hotel,2017-02-01,2,Group,91–180 days,No Deposit,154,58,58,37,18543.0,4350.0,4350.0,4350.0,4,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,0–7 days,No Deposit,31,3,3,1,4976.77,644.2,644.2,199.4,1,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,181+ days,No Deposit,1,1,0,0,68.0,68.0,0.0,68.0,5,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,181+ days,Non Refund,1,1,0,0,312.0,312.0,0.0,78.0,5,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,31–90 days,No Deposit,43,2,2,0,13873.2,450.0,450.0,150.0,3,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,31–90 days,Non Refund,15,15,0,0,4558.0,4558.0,0.0,1187.0,3,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,8–30 days,No Deposit,92,6,3,1,29207.45,1801.8,1155.8,464.26,2,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,8–30 days,Non Refund,34,34,0,0,6460.0,6460.0,0.0,3230.0,2,Feb
+City hotel,2017-02-01,2,Offline agent / tour operator,91–180 days,No Deposit,15,1,1,0,3565.0,300.0,300.0,75.0,4,Feb
+City hotel,2017-02-01,2,Online travel agent,0–7 days,No Deposit,226,19,19,5,56246.25,5207.0,5207.0,2352.8,1,Feb
+City hotel,2017-02-01,2,Online travel agent,181+ days,No Deposit,96,52,2,2,29968.67,17854.6,410.2,4810.67,5,Feb
+City hotel,2017-02-01,2,Online travel agent,31–90 days,No Deposit,494,238,22,4,185805.84,90942.55,9525.58,23910.56,3,Feb
+City hotel,2017-02-01,2,Online travel agent,8–30 days,No Deposit,504,171,26,1,184913.95,71602.16,15104.34,18154.02,2,Feb
+City hotel,2017-02-01,2,Online travel agent,91–180 days,No Deposit,148,77,2,1,53315.47,29873.13,499.2,7625.47,4,Feb
+City hotel,2017-02-01,2,Other,0–7 days,No Deposit,15,2,2,1,0.0,0.0,0.0,0.0,1,Feb
+City hotel,2017-02-01,2,Other,8–30 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,2,Feb
+City hotel,2017-03-01,3,Corporate,0–7 days,No Deposit,45,1,1,0,6725.2,80.0,80.0,80.0,1,Mar
+City hotel,2017-03-01,3,Corporate,181+ days,No Deposit,9,3,1,0,6600.0,2160.0,720.0,270.0,5,Mar
+City hotel,2017-03-01,3,Corporate,31–90 days,No Deposit,8,3,1,0,1203.0,514.0,380.0,229.0,3,Mar
+City hotel,2017-03-01,3,Corporate,8–30 days,No Deposit,27,2,2,0,3345.0,510.0,510.0,160.0,2,Mar
+City hotel,2017-03-01,3,Direct,0–7 days,No Deposit,100,13,13,2,16692.72,1289.4,1289.4,695.2,1,Mar
+City hotel,2017-03-01,3,Direct,181+ days,No Deposit,4,0,0,0,1252.08,0.0,0.0,0.0,5,Mar
+City hotel,2017-03-01,3,Direct,31–90 days,No Deposit,70,6,2,0,20828.39,2125.4,712.8,532.3,3,Mar
+City hotel,2017-03-01,3,Direct,8–30 days,No Deposit,63,13,8,2,18421.09,5999.8,3781.5,1511.7,2,Mar
+City hotel,2017-03-01,3,Direct,91–180 days,No Deposit,18,2,0,0,5902.76,629.76,0.0,179.44,4,Mar
+City hotel,2017-03-01,3,Group,0–7 days,No Deposit,8,1,1,0,1279.25,190.0,190.0,95.0,1,Mar
+City hotel,2017-03-01,3,Group,181+ days,No Deposit,20,6,0,0,4783.5,1773.0,0.0,591.0,5,Mar
+City hotel,2017-03-01,3,Group,181+ days,Non Refund,85,85,0,0,9890.0,9890.0,0.0,5240.0,5,Mar
+City hotel,2017-03-01,3,Group,31–90 days,No Deposit,46,7,0,0,10746.0,1656.0,0.0,552.0,3,Mar
+City hotel,2017-03-01,3,Group,31–90 days,Non Refund,28,28,0,0,6225.0,6225.0,0.0,3065.0,3,Mar
+City hotel,2017-03-01,3,Group,8–30 days,No Deposit,47,15,15,2,11408.57,2838.0,2838.0,1481.0,2,Mar
+City hotel,2017-03-01,3,Group,8–30 days,Non Refund,106,106,0,0,28875.0,28875.0,0.0,10065.0,2,Mar
+City hotel,2017-03-01,3,Group,91–180 days,No Deposit,195,1,1,0,37970.0,360.0,360.0,90.0,4,Mar
+City hotel,2017-03-01,3,Group,91–180 days,Non Refund,75,75,0,0,17225.0,17225.0,0.0,6275.0,4,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,0–7 days,No Deposit,21,1,1,1,3792.2,110.7,110.7,110.7,1,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,181+ days,No Deposit,8,0,0,0,2136.0,0.0,0.0,0.0,5,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,181+ days,Non Refund,17,17,0,0,4590.0,4590.0,0.0,1530.0,5,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,31–90 days,No Deposit,174,22,7,3,49983.45,4814.6,1439.0,1623.92,3,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,31–90 days,Non Refund,140,140,0,0,28685.0,28685.0,0.0,11835.0,3,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,8–30 days,No Deposit,62,7,5,4,15310.05,1632.72,1257.72,559.88,2,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,91–180 days,No Deposit,52,4,1,1,18162.09,1006.75,272.0,271.75,4,Mar
+City hotel,2017-03-01,3,Offline agent / tour operator,91–180 days,Non Refund,13,13,0,0,2295.0,2295.0,0.0,1105.0,4,Mar
+City hotel,2017-03-01,3,Online travel agent,0–7 days,No Deposit,221,25,25,5,52620.42,10180.76,10180.76,2593.18,1,Mar
+City hotel,2017-03-01,3,Online travel agent,181+ days,No Deposit,175,102,8,1,54507.22,31170.02,2596.79,9079.17,5,Mar
+City hotel,2017-03-01,3,Online travel agent,31–90 days,No Deposit,806,295,37,9,299391.26,124625.14,13199.23,32032.19,3,Mar
+City hotel,2017-03-01,3,Online travel agent,8–30 days,No Deposit,341,116,30,3,111055.58,43031.05,12225.96,13424.73,2,Mar
+City hotel,2017-03-01,3,Online travel agent,91–180 days,No Deposit,362,166,10,2,119035.27,55590.59,4068.64,15902.39,4,Mar
+City hotel,2017-03-01,3,Other,0–7 days,No Deposit,28,1,1,0,5001.7,190.0,190.0,95.0,1,Mar
+City hotel,2017-03-01,3,Other,31–90 days,No Deposit,5,0,0,0,0.0,0.0,0.0,0.0,3,Mar
+City hotel,2017-03-01,3,Other,8–30 days,No Deposit,4,1,0,0,79.0,79.0,0.0,79.0,2,Mar
+City hotel,2017-04-01,4,Corporate,0–7 days,No Deposit,19,3,3,0,3274.0,285.0,285.0,285.0,1,Apr
+City hotel,2017-04-01,4,Corporate,31–90 days,No Deposit,16,4,1,0,3160.0,1020.0,440.0,400.0,3,Apr
+City hotel,2017-04-01,4,Corporate,31–90 days,Non Refund,35,35,0,0,8925.0,8925.0,0.0,2975.0,3,Apr
+City hotel,2017-04-01,4,Corporate,31–90 days,Refundable,1,0,0,0,77.0,0.0,0.0,0.0,3,Apr
+City hotel,2017-04-01,4,Corporate,8–30 days,No Deposit,9,1,1,0,858.0,95.0,95.0,95.0,2,Apr
+City hotel,2017-04-01,4,Direct,0–7 days,No Deposit,64,5,5,1,23758.66,635.5,635.5,460.5,1,Apr
+City hotel,2017-04-01,4,Direct,181+ days,No Deposit,21,5,0,0,8572.06,1393.0,0.0,488.5,5,Apr
+City hotel,2017-04-01,4,Direct,31–90 days,No Deposit,92,14,4,3,43704.93,8816.0,3932.0,2016.65,3,Apr
+City hotel,2017-04-01,4,Direct,8–30 days,No Deposit,62,8,3,0,24115.14,3567.37,1284.25,1175.09,2,Apr
+City hotel,2017-04-01,4,Direct,8–30 days,Non Refund,6,6,0,0,615.6,615.6,0.0,615.6,2,Apr
+City hotel,2017-04-01,4,Direct,91–180 days,No Deposit,93,10,0,0,44451.59,6031.77,0.0,1378.56,4,Apr
+City hotel,2017-04-01,4,Group,0–7 days,No Deposit,1,1,1,0,18.0,18.0,18.0,6.0,1,Apr
+City hotel,2017-04-01,4,Group,181+ days,No Deposit,30,8,7,0,6572.12,1414.0,1120.0,658.0,5,Apr
+City hotel,2017-04-01,4,Group,181+ days,Non Refund,6,6,0,0,1750.0,1750.0,0.0,580.0,5,Apr
+City hotel,2017-04-01,4,Group,31–90 days,No Deposit,42,11,0,0,13148.99,3339.0,0.0,777.0,3,Apr
+City hotel,2017-04-01,4,Group,31–90 days,Non Refund,193,193,0,0,64725.0,64725.0,0.0,21095.0,3,Apr
+City hotel,2017-04-01,4,Group,8–30 days,No Deposit,5,0,0,0,1391.52,0.0,0.0,0.0,2,Apr
+City hotel,2017-04-01,4,Group,91–180 days,No Deposit,107,21,0,0,33077.71,6504.0,0.0,2018.0,4,Apr
+City hotel,2017-04-01,4,Group,91–180 days,Non Refund,257,257,0,0,67545.0,67545.0,0.0,25860.0,4,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,0–7 days,No Deposit,18,2,2,0,2751.0,301.5,301.5,301.5,1,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,181+ days,No Deposit,41,10,0,0,11707.68,2760.0,0.0,870.0,5,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,181+ days,Non Refund,102,102,0,0,22290.0,22290.0,0.0,9190.0,5,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,31–90 days,No Deposit,141,20,3,1,50390.9,7966.2,1505.9,1963.75,3,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,8–30 days,No Deposit,5,2,0,0,812.5,184.0,0.0,184.0,2,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,91–180 days,No Deposit,176,35,0,0,79568.6,18359.7,0.0,3823.1,4,Apr
+City hotel,2017-04-01,4,Offline agent / tour operator,91–180 days,Non Refund,147,147,0,0,54241.0,54241.0,0.0,15566.5,4,Apr
+City hotel,2017-04-01,4,Online travel agent,0–7 days,No Deposit,134,14,14,0,47750.16,6396.5,6396.5,2307.0,1,Apr
+City hotel,2017-04-01,4,Online travel agent,181+ days,No Deposit,326,221,10,2,137479.98,94263.48,6592.5,26527.17,5,Apr
+City hotel,2017-04-01,4,Online travel agent,31–90 days,No Deposit,698,292,19,3,325615.98,144562.2,8641.32,42174.29,3,Apr
+City hotel,2017-04-01,4,Online travel agent,8–30 days,No Deposit,318,127,29,4,123803.8,51708.41,11518.92,19186.81,2,Apr
+City hotel,2017-04-01,4,Online travel agent,8–30 days,Refundable,1,1,1,0,365.01,365.01,365.01,121.67,2,Apr
+City hotel,2017-04-01,4,Online travel agent,91–180 days,No Deposit,707,351,14,2,320644.87,164257.11,6197.42,45784.99,4,Apr
+City hotel,2017-04-01,4,Online travel agent,91–180 days,Refundable,2,2,0,0,396.0,396.0,0.0,198.0,4,Apr
+City hotel,2017-04-01,4,Other,0–7 days,No Deposit,22,6,6,0,3130.0,1752.0,1752.0,465.5,1,Apr
+City hotel,2017-04-01,4,Other,31–90 days,No Deposit,2,1,0,0,0.0,0.0,0.0,0.0,3,Apr
+City hotel,2017-04-01,4,Other,8–30 days,No Deposit,10,0,0,0,6637.0,0.0,0.0,0.0,2,Apr
+City hotel,2017-05-01,5,Corporate,0–7 days,No Deposit,58,1,1,0,6967.5,65.0,65.0,65.0,1,May
+City hotel,2017-05-01,5,Corporate,31–90 days,No Deposit,15,0,0,0,2890.49,0.0,0.0,0.0,3,May
+City hotel,2017-05-01,5,Corporate,8–30 days,No Deposit,30,9,2,1,7768.0,2270.0,485.0,1375.0,2,May
+City hotel,2017-05-01,5,Direct,0–7 days,No Deposit,64,7,7,0,16171.5,1893.0,1893.0,693.5,1,May
+City hotel,2017-05-01,5,Direct,181+ days,No Deposit,16,5,1,0,6747.1,2519.6,777.6,604.55,5,May
+City hotel,2017-05-01,5,Direct,31–90 days,No Deposit,72,14,5,1,37786.24,5964.29,1362.9,2068.62,3,May
+City hotel,2017-05-01,5,Direct,8–30 days,No Deposit,66,15,7,2,26989.26,6855.04,1733.0,2398.06,2,May
+City hotel,2017-05-01,5,Direct,91–180 days,No Deposit,85,17,4,1,35861.28,8736.79,1315.5,2421.9,4,May
+City hotel,2017-05-01,5,Group,0–7 days,No Deposit,28,2,2,0,8520.0,650.0,650.0,260.0,1,May
+City hotel,2017-05-01,5,Group,0–7 days,Non Refund,24,24,24,0,2160.0,2160.0,2160.0,2160.0,1,May
+City hotel,2017-05-01,5,Group,181+ days,No Deposit,105,36,1,0,26456.28,8428.41,338.01,2892.87,5,May
+City hotel,2017-05-01,5,Group,181+ days,Non Refund,187,187,0,0,52470.0,52470.0,0.0,21900.0,5,May
+City hotel,2017-05-01,5,Group,31–90 days,No Deposit,105,37,14,2,33752.09,9805.01,3038.01,4083.67,3,May
+City hotel,2017-05-01,5,Group,31–90 days,Non Refund,42,42,0,0,9390.0,9390.0,0.0,5130.0,3,May
+City hotel,2017-05-01,5,Group,8–30 days,No Deposit,62,32,2,1,12688.0,6620.0,360.0,3417.5,2,May
+City hotel,2017-05-01,5,Group,91–180 days,No Deposit,7,0,0,0,1608.0,0.0,0.0,0.0,4,May
+City hotel,2017-05-01,5,Group,91–180 days,Non Refund,446,446,0,0,164710.0,164710.0,0.0,57385.0,4,May
+City hotel,2017-05-01,5,Offline agent / tour operator,0–7 days,No Deposit,31,1,1,1,8967.1,570.0,570.0,190.0,1,May
+City hotel,2017-05-01,5,Offline agent / tour operator,0–7 days,Non Refund,1,1,1,1,396.0,396.0,396.0,99.0,1,May
+City hotel,2017-05-01,5,Offline agent / tour operator,181+ days,No Deposit,92,23,0,0,22349.62,4197.1,0.0,2085.2,5,May
+City hotel,2017-05-01,5,Offline agent / tour operator,181+ days,Non Refund,63,63,0,0,16974.2,16974.2,0.0,6251.4,5,May
+City hotel,2017-05-01,5,Offline agent / tour operator,31–90 days,No Deposit,99,24,1,1,36939.65,12889.99,84.6,2811.47,3,May
+City hotel,2017-05-01,5,Offline agent / tour operator,31–90 days,Non Refund,11,11,0,0,2956.0,2956.0,0.0,1478.0,3,May
+City hotel,2017-05-01,5,Offline agent / tour operator,8–30 days,No Deposit,42,9,2,1,12458.6,2449.2,485.0,934.4,2,May
+City hotel,2017-05-01,5,Offline agent / tour operator,8–30 days,Non Refund,9,9,0,0,2304.0,2304.0,0.0,1152.0,2,May
+City hotel,2017-05-01,5,Offline agent / tour operator,91–180 days,No Deposit,133,25,5,5,43235.14,8190.52,1311.9,2390.64,4,May
+City hotel,2017-05-01,5,Offline agent / tour operator,91–180 days,Non Refund,121,121,15,15,50261.8,50261.8,5940.0,18925.6,4,May
+City hotel,2017-05-01,5,Online travel agent,0–7 days,No Deposit,151,19,19,5,44211.76,4861.1,4861.1,3227.1,1,May
+City hotel,2017-05-01,5,Online travel agent,181+ days,No Deposit,467,280,8,2,196060.72,119004.13,2193.39,35078.56,5,May
+City hotel,2017-05-01,5,Online travel agent,31–90 days,No Deposit,516,214,15,5,274351.07,119015.08,8264.69,35162.16,3,May
+City hotel,2017-05-01,5,Online travel agent,31–90 days,Refundable,1,1,1,0,861.3,861.3,861.3,172.26,3,May
+City hotel,2017-05-01,5,Online travel agent,8–30 days,No Deposit,471,167,26,4,197784.96,83813.64,15731.0,27360.32,2,May
+City hotel,2017-05-01,5,Online travel agent,91–180 days,No Deposit,871,368,18,2,384671.8,167535.85,8515.8,50237.88,4,May
+City hotel,2017-05-01,5,Other,0–7 days,No Deposit,38,5,5,0,5921.0,95.0,95.0,95.0,1,May
+City hotel,2017-05-01,5,Other,8–30 days,No Deposit,15,1,1,0,2110.0,0.0,0.0,0.0,2,May
+City hotel,2017-06-01,6,Corporate,0–7 days,No Deposit,34,2,2,1,4476.45,305.0,305.0,185.0,1,Jun
+City hotel,2017-06-01,6,Corporate,181+ days,Non Refund,2,2,0,0,920.0,920.0,0.0,230.0,5,Jun
+City hotel,2017-06-01,6,Corporate,31–90 days,No Deposit,5,0,0,0,1229.5,0.0,0.0,0.0,3,Jun
+City hotel,2017-06-01,6,Corporate,8–30 days,No Deposit,64,17,5,2,10268.5,1890.0,690.0,1690.0,2,Jun
+City hotel,2017-06-01,6,Corporate,91–180 days,No Deposit,7,0,0,0,1078.0,0.0,0.0,0.0,4,Jun
+City hotel,2017-06-01,6,Corporate,91–180 days,Non Refund,33,33,0,0,14520.0,14520.0,0.0,3630.0,4,Jun
+City hotel,2017-06-01,6,Direct,0–7 days,No Deposit,67,5,5,0,21650.93,4807.08,4807.08,958.76,1,Jun
+City hotel,2017-06-01,6,Direct,181+ days,No Deposit,24,2,0,0,11675.29,846.0,0.0,213.0,5,Jun
+City hotel,2017-06-01,6,Direct,31–90 days,No Deposit,69,19,0,0,35323.84,12251.5,0.0,3235.6,3,Jun
+City hotel,2017-06-01,6,Direct,8–30 days,No Deposit,60,14,3,0,33946.68,14182.11,1343.2,2608.96,2,Jun
+City hotel,2017-06-01,6,Direct,91–180 days,No Deposit,112,29,3,0,47160.31,11741.17,729.0,4029.89,4,Jun
+City hotel,2017-06-01,6,Group,181+ days,No Deposit,142,30,0,0,47943.81,8770.0,0.0,2920.0,5,Jun
+City hotel,2017-06-01,6,Group,181+ days,Non Refund,220,220,0,0,61345.0,61345.0,0.0,22410.0,5,Jun
+City hotel,2017-06-01,6,Group,31–90 days,No Deposit,14,11,1,0,1938.01,1280.0,380.0,995.0,3,Jun
+City hotel,2017-06-01,6,Group,8–30 days,No Deposit,9,2,0,0,3000.06,676.02,0.0,225.34,2,Jun
+City hotel,2017-06-01,6,Group,91–180 days,No Deposit,23,15,5,0,5685.31,2285.31,640.0,1881.77,4,Jun
+City hotel,2017-06-01,6,Group,91–180 days,Non Refund,179,179,0,0,79790.0,79790.0,0.0,22160.0,4,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,0–7 days,No Deposit,13,0,0,0,2726.08,0.0,0.0,0.0,1,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,181+ days,No Deposit,130,17,2,0,31659.15,4220.02,520.32,1428.38,5,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,181+ days,Non Refund,133,133,0,0,44845.0,44845.0,0.0,14980.0,5,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,31–90 days,No Deposit,51,13,3,0,14335.69,3463.99,1069.2,1244.48,3,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,8–30 days,No Deposit,43,8,3,1,11059.2,1520.0,349.0,926.0,2,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,8–30 days,Non Refund,9,9,0,0,2997.0,2997.0,0.0,1498.5,2,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,91–180 days,No Deposit,112,23,3,2,36774.01,8555.1,776.1,2158.7,4,Jun
+City hotel,2017-06-01,6,Offline agent / tour operator,91–180 days,Non Refund,214,214,0,0,95625.0,95625.0,0.0,29240.0,4,Jun
+City hotel,2017-06-01,6,Online travel agent,0–7 days,No Deposit,130,11,11,1,35525.66,3336.81,3336.81,1547.07,1,Jun
+City hotel,2017-06-01,6,Online travel agent,181+ days,No Deposit,353,146,9,4,172811.81,79296.72,5699.58,18931.29,5,Jun
+City hotel,2017-06-01,6,Online travel agent,31–90 days,No Deposit,592,223,14,3,281142.54,107199.74,6853.2,33495.47,3,Jun
+City hotel,2017-06-01,6,Online travel agent,8–30 days,No Deposit,299,83,22,3,110213.15,33089.61,9040.71,12905.62,2,Jun
+City hotel,2017-06-01,6,Online travel agent,8–30 days,Non Refund,1,1,1,0,97.58,97.58,97.58,97.58,2,Jun
+City hotel,2017-06-01,6,Online travel agent,91–180 days,No Deposit,752,330,11,5,359570.82,156003.96,4663.86,47285.0,4,Jun
+City hotel,2017-06-01,6,Other,0–7 days,No Deposit,56,14,14,2,10146.66,3007.0,3007.0,1317.0,1,Jun
+City hotel,2017-06-01,6,Other,8–30 days,No Deposit,6,2,1,0,660.0,440.0,440.0,110.0,2,Jun
+City hotel,2017-06-01,6,Other,91–180 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,4,Jun
+City hotel,2017-07-01,7,Corporate,0–7 days,No Deposit,47,6,6,1,5497.73,591.0,591.0,526.0,1,Jul
+City hotel,2017-07-01,7,Corporate,31–90 days,No Deposit,2,1,0,0,422.0,80.0,0.0,80.0,3,Jul
+City hotel,2017-07-01,7,Corporate,8–30 days,No Deposit,26,4,4,1,3064.66,331.0,331.0,331.0,2,Jul
+City hotel,2017-07-01,7,Corporate,91–180 days,No Deposit,2,0,0,0,946.8,0.0,0.0,0.0,4,Jul
+City hotel,2017-07-01,7,Direct,0–7 days,No Deposit,59,4,4,3,11919.25,705.0,705.0,625.0,1,Jul
+City hotel,2017-07-01,7,Direct,181+ days,No Deposit,63,11,0,0,29059.19,5995.64,0.0,1595.85,5,Jul
+City hotel,2017-07-01,7,Direct,31–90 days,No Deposit,73,6,3,1,28683.13,2437.99,936.0,837.58,3,Jul
+City hotel,2017-07-01,7,Direct,31–90 days,Refundable,1,1,1,0,279.0,279.0,279.0,139.5,3,Jul
+City hotel,2017-07-01,7,Direct,8–30 days,No Deposit,58,4,2,0,23097.57,1315.0,775.0,601.48,2,Jul
+City hotel,2017-07-01,7,Direct,91–180 days,No Deposit,106,15,1,0,56413.08,10744.96,492.0,2130.23,4,Jul
+City hotel,2017-07-01,7,Group,0–7 days,No Deposit,1,1,1,0,160.0,160.0,160.0,80.0,1,Jul
+City hotel,2017-07-01,7,Group,181+ days,No Deposit,116,11,0,0,31416.73,3008.01,0.0,1002.67,5,Jul
+City hotel,2017-07-01,7,Group,181+ days,Non Refund,120,120,0,0,44850.0,44850.0,0.0,12800.0,5,Jul
+City hotel,2017-07-01,7,Group,91–180 days,No Deposit,1,0,0,0,240.3,0.0,0.0,0.0,4,Jul
+City hotel,2017-07-01,7,Group,91–180 days,Non Refund,3,3,0,0,420.0,420.0,0.0,420.0,4,Jul
+City hotel,2017-07-01,7,Offline agent / tour operator,0–7 days,No Deposit,3,0,0,0,455.1,0.0,0.0,0.0,1,Jul
+City hotel,2017-07-01,7,Offline agent / tour operator,181+ days,No Deposit,283,71,5,1,77383.84,16963.23,914.19,6600.71,5,Jul
+City hotel,2017-07-01,7,Offline agent / tour operator,181+ days,Non Refund,39,39,10,0,5100.0,5100.0,900.0,3500.0,5,Jul
+City hotel,2017-07-01,7,Offline agent / tour operator,31–90 days,No Deposit,44,11,0,0,10591.96,1502.3,0.0,914.9,3,Jul
+City hotel,2017-07-01,7,Offline agent / tour operator,8–30 days,No Deposit,8,1,0,0,3524.58,659.2,0.0,164.8,2,Jul
+City hotel,2017-07-01,7,Offline agent / tour operator,91–180 days,No Deposit,112,24,1,1,43329.0,10403.7,80.1,2078.26,4,Jul
+City hotel,2017-07-01,7,Online travel agent,0–7 days,No Deposit,115,12,12,1,29822.94,4175.0,4175.0,1861.26,1,Jul
+City hotel,2017-07-01,7,Online travel agent,0–7 days,Non Refund,1,1,1,0,135.0,135.0,135.0,135.0,1,Jul
+City hotel,2017-07-01,7,Online travel agent,0–7 days,Refundable,1,1,1,0,260.0,260.0,260.0,130.0,1,Jul
+City hotel,2017-07-01,7,Online travel agent,181+ days,No Deposit,680,356,5,2,321393.35,174880.48,3033.48,43193.56,5,Jul
+City hotel,2017-07-01,7,Online travel agent,181+ days,Refundable,3,3,3,0,5859.0,5859.0,5859.0,418.5,5,Jul
+City hotel,2017-07-01,7,Online travel agent,31–90 days,No Deposit,436,174,12,3,199861.84,84201.75,5125.8,26558.42,3,Jul
+City hotel,2017-07-01,7,Online travel agent,8–30 days,No Deposit,322,110,27,3,116693.83,43608.78,8294.4,16334.56,2,Jul
+City hotel,2017-07-01,7,Online travel agent,8–30 days,Refundable,1,1,1,0,488.01,488.01,488.01,162.67,2,Jul
+City hotel,2017-07-01,7,Online travel agent,91–180 days,No Deposit,809,329,6,3,401866.87,173340.96,3904.89,44672.9,4,Jul
+City hotel,2017-07-01,7,Online travel agent,91–180 days,Refundable,2,2,2,0,800.0,800.0,800.0,200.0,4,Jul
+City hotel,2017-07-01,7,Other,0–7 days,No Deposit,10,2,2,1,635.0,190.0,190.0,95.0,1,Jul
+City hotel,2017-07-01,7,Other,31–90 days,No Deposit,3,0,0,0,0.0,0.0,0.0,0.0,3,Jul
+City hotel,2017-07-01,7,Other,8–30 days,No Deposit,4,0,0,0,1045.0,0.0,0.0,0.0,2,Jul
+City hotel,2017-08-01,8,Corporate,0–7 days,No Deposit,24,1,1,1,2787.0,130.0,130.0,65.0,1,Aug
+City hotel,2017-08-01,8,Corporate,31–90 days,No Deposit,8,0,0,0,1157.0,0.0,0.0,0.0,3,Aug
+City hotel,2017-08-01,8,Corporate,8–30 days,No Deposit,14,0,0,0,1661.0,0.0,0.0,0.0,2,Aug
+City hotel,2017-08-01,8,Direct,0–7 days,No Deposit,82,15,15,1,21350.45,4124.6,4124.6,2050.6,1,Aug
+City hotel,2017-08-01,8,Direct,181+ days,No Deposit,46,10,0,0,22293.19,4128.92,0.0,1272.38,5,Aug
+City hotel,2017-08-01,8,Direct,31–90 days,No Deposit,61,16,1,0,30479.12,8427.57,148.5,2194.19,3,Aug
+City hotel,2017-08-01,8,Direct,8–30 days,No Deposit,49,11,6,0,19131.66,4581.8,2008.0,1536.8,2,Aug
+City hotel,2017-08-01,8,Direct,91–180 days,No Deposit,117,22,5,1,74563.38,13233.38,1809.68,3137.16,4,Aug
+City hotel,2017-08-01,8,Group,0–7 days,No Deposit,23,3,3,1,3430.1,323.6,323.6,323.6,1,Aug
+City hotel,2017-08-01,8,Group,181+ days,No Deposit,111,3,2,1,37693.21,902.0,777.0,319.25,5,Aug
+City hotel,2017-08-01,8,Group,181+ days,Non Refund,10,10,0,0,900.0,900.0,0.0,900.0,5,Aug
+City hotel,2017-08-01,8,Group,31–90 days,No Deposit,3,0,0,0,805.0,0.0,0.0,0.0,3,Aug
+City hotel,2017-08-01,8,Group,8–30 days,No Deposit,2,0,0,0,651.0,0.0,0.0,0.0,2,Aug
+City hotel,2017-08-01,8,Group,91–180 days,No Deposit,5,2,0,0,1477.5,229.5,0.0,229.5,4,Aug
+City hotel,2017-08-01,8,Group,91–180 days,Non Refund,17,17,0,0,4760.0,4760.0,0.0,2380.0,4,Aug
+City hotel,2017-08-01,8,Offline agent / tour operator,0–7 days,No Deposit,14,2,2,0,4527.4,289.0,289.0,289.0,1,Aug
+City hotel,2017-08-01,8,Offline agent / tour operator,181+ days,No Deposit,191,32,5,3,62065.7,10502.16,2007.63,2980.5,5,Aug
+City hotel,2017-08-01,8,Offline agent / tour operator,181+ days,Non Refund,31,31,0,0,3060.0,3060.0,0.0,2790.0,5,Aug
+City hotel,2017-08-01,8,Offline agent / tour operator,31–90 days,No Deposit,18,5,1,1,6947.93,1891.41,812.7,488.87,3,Aug
+City hotel,2017-08-01,8,Offline agent / tour operator,8–30 days,No Deposit,11,1,1,0,4139.12,130.0,130.0,130.0,2,Aug
+City hotel,2017-08-01,8,Offline agent / tour operator,91–180 days,No Deposit,178,25,5,4,76217.26,9275.08,2025.0,2341.34,4,Aug
+City hotel,2017-08-01,8,Online travel agent,0–7 days,No Deposit,142,6,6,1,41620.21,1199.0,1199.0,1009.0,1,Aug
+City hotel,2017-08-01,8,Online travel agent,181+ days,No Deposit,632,316,5,2,341242.8,177820.03,3187.54,41504.16,5,Aug
+City hotel,2017-08-01,8,Online travel agent,31–90 days,No Deposit,389,176,4,1,187043.78,91976.27,449.1,28777.0,3,Aug
+City hotel,2017-08-01,8,Online travel agent,8–30 days,No Deposit,206,72,6,0,87105.05,35909.87,2891.99,12839.37,2,Aug
+City hotel,2017-08-01,8,Online travel agent,91–180 days,No Deposit,725,342,13,3,432358.95,210243.29,6092.85,52390.25,4,Aug
+City hotel,2017-08-01,8,Online travel agent,91–180 days,Refundable,1,1,1,0,838.8,838.8,838.8,209.7,4,Aug
+City hotel,2017-08-01,8,Other,0–7 days,No Deposit,9,2,2,1,160.0,160.0,160.0,80.0,1,Aug
+Resort hotel,2015-07-01,7,Corporate,0–7 days,No Deposit,18,4,4,0,3177.3,551.44,551.44,437.44,1,Jul
+Resort hotel,2015-07-01,7,Corporate,31–90 days,No Deposit,2,0,0,0,960.0,0.0,0.0,0.0,3,Jul
+Resort hotel,2015-07-01,7,Corporate,8–30 days,No Deposit,3,0,0,0,289.0,0.0,0.0,0.0,2,Jul
+Resort hotel,2015-07-01,7,Direct,0–7 days,No Deposit,57,3,3,0,12855.8,398.5,398.5,271.25,1,Jul
+Resort hotel,2015-07-01,7,Direct,181+ days,No Deposit,9,2,0,0,8456.54,2484.0,0.0,262.8,5,Jul
+Resort hotel,2015-07-01,7,Direct,31–90 days,No Deposit,80,13,3,2,67405.6,8585.96,988.49,1727.28,3,Jul
+Resort hotel,2015-07-01,7,Direct,8–30 days,No Deposit,64,8,3,0,46331.3,6359.28,2354.48,1225.19,2,Jul
+Resort hotel,2015-07-01,7,Direct,91–180 days,No Deposit,49,5,1,0,43042.94,2774.6,805.0,397.42,4,Jul
+Resort hotel,2015-07-01,7,Group,31–90 days,No Deposit,20,1,1,0,3931.92,0.0,0.0,0.0,3,Jul
+Resort hotel,2015-07-01,7,Group,91–180 days,Non Refund,25,25,0,0,6075.0,6075.0,0.0,3037.5,4,Jul
+Resort hotel,2015-07-01,7,Offline agent / tour operator,0–7 days,No Deposit,7,3,3,1,5468.01,4615.2,4615.2,507.6,1,Jul
+Resort hotel,2015-07-01,7,Offline agent / tour operator,181+ days,No Deposit,42,9,1,0,34011.24,8289.47,1707.72,954.7,5,Jul
+Resort hotel,2015-07-01,7,Offline agent / tour operator,31–90 days,No Deposit,156,27,3,1,123330.19,22496.76,3194.24,3126.65,3,Jul
+Resort hotel,2015-07-01,7,Offline agent / tour operator,8–30 days,No Deposit,16,0,0,0,12475.4,0.0,0.0,0.0,2,Jul
+Resort hotel,2015-07-01,7,Offline agent / tour operator,91–180 days,No Deposit,141,17,0,0,106433.66,13806.34,0.0,1767.12,4,Jul
+Resort hotel,2015-07-01,7,Online travel agent,0–7 days,No Deposit,68,6,6,1,19241.48,1256.79,1256.79,718.83,1,Jul
+Resort hotel,2015-07-01,7,Online travel agent,181+ days,No Deposit,26,13,1,0,20817.38,8209.0,554.4,1458.09,5,Jul
+Resort hotel,2015-07-01,7,Online travel agent,31–90 days,No Deposit,332,104,5,1,227880.06,63885.1,3430.4,14234.68,3,Jul
+Resort hotel,2015-07-01,7,Online travel agent,8–30 days,No Deposit,129,31,2,0,61063.93,14967.53,672.0,4805.75,2,Jul
+Resort hotel,2015-07-01,7,Online travel agent,91–180 days,No Deposit,116,49,1,0,82016.92,41814.6,246.0,6564.89,4,Jul
+Resort hotel,2015-07-01,7,Other,31–90 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,3,Jul
+Resort hotel,2015-08-01,8,Corporate,0–7 days,No Deposit,9,3,3,0,1509.25,495.25,495.25,495.25,1,Aug
+Resort hotel,2015-08-01,8,Corporate,31–90 days,No Deposit,1,0,0,0,99.5,0.0,0.0,0.0,3,Aug
+Resort hotel,2015-08-01,8,Corporate,8–30 days,No Deposit,8,5,5,0,1969.65,922.8,922.8,922.8,2,Aug
+Resort hotel,2015-08-01,8,Direct,0–7 days,No Deposit,54,6,6,0,21479.14,2400.0,2400.0,929.6,1,Aug
+Resort hotel,2015-08-01,8,Direct,181+ days,No Deposit,9,2,0,0,9262.17,1860.0,0.0,372.0,5,Aug
+Resort hotel,2015-08-01,8,Direct,31–90 days,No Deposit,136,30,6,1,149833.5,30862.39,5614.96,5184.66,3,Aug
+Resort hotel,2015-08-01,8,Direct,8–30 days,No Deposit,59,14,9,0,53414.28,10600.98,4628.98,2788.16,2,Aug
+Resort hotel,2015-08-01,8,Direct,91–180 days,No Deposit,63,8,1,0,74502.55,8227.4,755.4,1383.45,4,Aug
+Resort hotel,2015-08-01,8,Group,31–90 days,No Deposit,16,1,1,1,2889.0,191.0,191.0,191.0,3,Aug
+Resort hotel,2015-08-01,8,Offline agent / tour operator,0–7 days,No Deposit,7,0,0,0,4821.8,0.0,0.0,0.0,1,Aug
+Resort hotel,2015-08-01,8,Offline agent / tour operator,181+ days,No Deposit,40,8,2,1,35858.01,8532.8,1806.7,897.25,5,Aug
+Resort hotel,2015-08-01,8,Offline agent / tour operator,31–90 days,No Deposit,158,23,1,0,139860.76,18688.71,750.4,3239.32,3,Aug
+Resort hotel,2015-08-01,8,Offline agent / tour operator,8–30 days,No Deposit,24,2,0,0,18178.55,1847.75,0.0,369.55,2,Aug
+Resort hotel,2015-08-01,8,Offline agent / tour operator,91–180 days,No Deposit,101,27,2,0,86077.99,23936.65,2178.9,3489.5,4,Aug
+Resort hotel,2015-08-01,8,Online travel agent,0–7 days,No Deposit,97,4,4,2,41207.07,2498.98,2498.98,794.66,1,Aug
+Resort hotel,2015-08-01,8,Online travel agent,181+ days,No Deposit,51,27,4,0,49801.19,26026.06,4333.2,4012.95,5,Aug
+Resort hotel,2015-08-01,8,Online travel agent,31–90 days,No Deposit,325,115,1,0,282970.07,106756.71,1388.0,19187.48,3,Aug
+Resort hotel,2015-08-01,8,Online travel agent,8–30 days,No Deposit,98,31,4,0,80020.03,26850.26,1988.24,6360.52,2,Aug
+Resort hotel,2015-08-01,8,Online travel agent,91–180 days,No Deposit,136,60,1,0,122424.97,53026.52,804.0,8720.21,4,Aug
+Resort hotel,2015-09-01,9,Corporate,0–7 days,No Deposit,19,2,2,0,2600.8,209.0,209.0,209.0,1,Sep
+Resort hotel,2015-09-01,9,Corporate,8–30 days,No Deposit,13,3,3,1,1591.59,419.3,419.3,285.3,2,Sep
+Resort hotel,2015-09-01,9,Corporate,91–180 days,No Deposit,8,0,0,0,2092.2,0.0,0.0,0.0,4,Sep
+Resort hotel,2015-09-01,9,Direct,0–7 days,No Deposit,54,6,6,0,17023.17,2654.0,2654.0,827.4,1,Sep
+Resort hotel,2015-09-01,9,Direct,181+ days,No Deposit,32,13,0,0,14075.21,3815.61,0.0,714.53,5,Sep
+Resort hotel,2015-09-01,9,Direct,31–90 days,No Deposit,60,10,4,2,39413.54,7219.62,3305.6,1124.63,3,Sep
+Resort hotel,2015-09-01,9,Direct,8–30 days,No Deposit,29,5,2,1,14631.84,3262.64,1625.84,679.22,2,Sep
+Resort hotel,2015-09-01,9,Direct,91–180 days,No Deposit,22,4,1,1,16444.65,3728.96,1071.0,513.28,4,Sep
+Resort hotel,2015-09-01,9,Group,0–7 days,No Deposit,1,1,1,0,399.0,399.0,399.0,57.0,1,Sep
+Resort hotel,2015-09-01,9,Group,181+ days,No Deposit,146,47,2,0,23858.24,3410.0,594.0,795.0,5,Sep
+Resort hotel,2015-09-01,9,Group,181+ days,Non Refund,158,158,0,0,25236.0,25236.0,0.0,8119.25,5,Sep
+Resort hotel,2015-09-01,9,Group,31–90 days,No Deposit,6,3,0,0,796.0,488.0,0.0,244.0,3,Sep
+Resort hotel,2015-09-01,9,Group,8–30 days,No Deposit,1,1,1,0,128.0,128.0,128.0,64.0,2,Sep
+Resort hotel,2015-09-01,9,Group,8–30 days,Refundable,1,0,0,0,256.0,0.0,0.0,0.0,2,Sep
+Resort hotel,2015-09-01,9,Group,91–180 days,No Deposit,2,2,0,0,144.0,144.0,0.0,36.0,4,Sep
+Resort hotel,2015-09-01,9,Offline agent / tour operator,0–7 days,No Deposit,15,4,4,0,4470.76,1071.2,1071.2,116.22,1,Sep
+Resort hotel,2015-09-01,9,Offline agent / tour operator,181+ days,No Deposit,213,57,6,0,77255.04,14697.72,1541.8,2613.74,5,Sep
+Resort hotel,2015-09-01,9,Offline agent / tour operator,181+ days,Non Refund,59,59,0,0,17532.63,17532.63,0.0,2916.09,5,Sep
+Resort hotel,2015-09-01,9,Offline agent / tour operator,31–90 days,No Deposit,92,6,1,0,48237.45,1559.5,202.5,473.9,3,Sep
+Resort hotel,2015-09-01,9,Offline agent / tour operator,8–30 days,No Deposit,19,5,0,0,7794.95,1606.0,0.0,589.4,2,Sep
+Resort hotel,2015-09-01,9,Offline agent / tour operator,91–180 days,No Deposit,146,5,0,0,86716.41,3168.49,0.0,406.97,4,Sep
+Resort hotel,2015-09-01,9,Online travel agent,0–7 days,No Deposit,52,2,2,0,13447.41,409.9,409.9,263.9,1,Sep
+Resort hotel,2015-09-01,9,Online travel agent,181+ days,No Deposit,59,26,10,2,30486.2,11777.69,4925.0,2616.94,5,Sep
+Resort hotel,2015-09-01,9,Online travel agent,31–90 days,No Deposit,194,67,1,0,104178.8,34047.3,456.0,6558.93,3,Sep
+Resort hotel,2015-09-01,9,Online travel agent,8–30 days,No Deposit,49,10,1,0,22546.96,6480.04,443.0,1394.63,2,Sep
+Resort hotel,2015-09-01,9,Online travel agent,91–180 days,No Deposit,131,55,5,1,66691.37,28507.92,2910.6,5299.99,4,Sep
+Resort hotel,2015-09-01,9,Other,0–7 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,1,Sep
+Resort hotel,2015-10-01,10,Corporate,0–7 days,No Deposit,62,8,8,1,5997.55,363.95,363.95,363.95,1,Oct
+Resort hotel,2015-10-01,10,Corporate,0–7 days,Non Refund,6,0,0,0,2484.0,0.0,0.0,0.0,1,Oct
+Resort hotel,2015-10-01,10,Corporate,31–90 days,No Deposit,15,2,1,1,2600.5,167.5,67.5,117.5,3,Oct
+Resort hotel,2015-10-01,10,Corporate,8–30 days,No Deposit,27,2,2,0,7721.8,732.0,732.0,84.0,2,Oct
+Resort hotel,2015-10-01,10,Direct,0–7 days,No Deposit,102,7,7,3,10554.42,1085.0,1085.0,471.0,1,Oct
+Resort hotel,2015-10-01,10,Direct,181+ days,No Deposit,11,8,0,0,1032.21,333.2,0.0,47.6,5,Oct
+Resort hotel,2015-10-01,10,Direct,31–90 days,No Deposit,37,4,2,1,14524.88,973.62,298.0,231.42,3,Oct
+Resort hotel,2015-10-01,10,Direct,8–30 days,No Deposit,40,5,3,0,9345.99,1095.02,445.0,335.86,2,Oct
+Resort hotel,2015-10-01,10,Direct,91–180 days,No Deposit,8,1,0,0,2841.91,475.0,0.0,95.0,4,Oct
+Resort hotel,2015-10-01,10,Group,0–7 days,No Deposit,29,3,3,1,2186.0,108.0,108.0,108.0,1,Oct
+Resort hotel,2015-10-01,10,Group,181+ days,No Deposit,162,31,2,0,47151.52,13689.54,709.02,1974.72,5,Oct
+Resort hotel,2015-10-01,10,Group,181+ days,Non Refund,57,57,17,0,26738.55,26738.55,17269.0,3765.15,5,Oct
+Resort hotel,2015-10-01,10,Group,31–90 days,No Deposit,27,0,0,0,9762.0,0.0,0.0,0.0,3,Oct
+Resort hotel,2015-10-01,10,Group,31–90 days,Non Refund,34,34,0,0,7944.3,7944.3,0.0,2792.3,3,Oct
+Resort hotel,2015-10-01,10,Group,8–30 days,No Deposit,3,0,0,0,205.5,0.0,0.0,0.0,2,Oct
+Resort hotel,2015-10-01,10,Group,91–180 days,No Deposit,34,5,5,0,2288.0,236.0,236.0,200.0,4,Oct
+Resort hotel,2015-10-01,10,Group,91–180 days,Non Refund,87,87,17,0,16160.55,16160.55,612.0,3514.65,4,Oct
+Resort hotel,2015-10-01,10,Offline agent / tour operator,0–7 days,No Deposit,36,3,3,0,3805.62,269.0,269.0,153.0,1,Oct
+Resort hotel,2015-10-01,10,Offline agent / tour operator,181+ days,No Deposit,107,41,0,0,18059.55,3522.2,0.0,1391.1,5,Oct
+Resort hotel,2015-10-01,10,Offline agent / tour operator,181+ days,Non Refund,27,27,0,0,2700.0,2700.0,0.0,1350.0,5,Oct
+Resort hotel,2015-10-01,10,Offline agent / tour operator,31–90 days,No Deposit,78,1,0,0,29415.01,145.8,0.0,48.6,3,Oct
+Resort hotel,2015-10-01,10,Offline agent / tour operator,8–30 days,No Deposit,62,9,1,0,12914.97,952.1,162.0,313.5,2,Oct
+Resort hotel,2015-10-01,10,Offline agent / tour operator,91–180 days,No Deposit,42,3,0,0,18190.66,1354.5,0.0,215.5,4,Oct
+Resort hotel,2015-10-01,10,Online travel agent,0–7 days,No Deposit,141,4,4,0,18956.54,232.0,232.0,232.0,1,Oct
+Resort hotel,2015-10-01,10,Online travel agent,181+ days,No Deposit,11,3,0,0,2413.28,1211.58,0.0,179.37,5,Oct
+Resort hotel,2015-10-01,10,Online travel agent,31–90 days,No Deposit,124,31,1,0,43159.19,11025.0,325.0,2086.64,3,Oct
+Resort hotel,2015-10-01,10,Online travel agent,8–30 days,No Deposit,88,9,2,1,23340.83,2721.2,361.0,692.3,2,Oct
+Resort hotel,2015-10-01,10,Online travel agent,91–180 days,No Deposit,79,26,2,0,22818.63,7775.12,334.0,1580.09,4,Oct
+Resort hotel,2015-10-01,10,Other,0–7 days,No Deposit,4,0,0,0,0.0,0.0,0.0,0.0,1,Oct
+Resort hotel,2015-10-01,10,Other,31–90 days,No Deposit,1,0,0,0,30.0,0.0,0.0,0.0,3,Oct
+Resort hotel,2015-10-01,10,Other,8–30 days,No Deposit,7,0,0,0,12.0,0.0,0.0,0.0,2,Oct
+Resort hotel,2015-11-01,11,Corporate,0–7 days,No Deposit,100,6,6,0,6339.2,262.0,262.0,182.0,1,Nov
+Resort hotel,2015-11-01,11,Corporate,31–90 days,No Deposit,159,61,15,7,38636.06,13598.4,1925.8,2400.6,3,Nov
+Resort hotel,2015-11-01,11,Corporate,8–30 days,No Deposit,79,8,6,1,20222.59,1904.0,936.0,436.0,2,Nov
+Resort hotel,2015-11-01,11,Corporate,8–30 days,Non Refund,1,0,0,0,48.0,0.0,0.0,0.0,2,Nov
+Resort hotel,2015-11-01,11,Direct,0–7 days,No Deposit,117,2,2,1,11843.17,116.0,116.0,116.0,1,Nov
+Resort hotel,2015-11-01,11,Direct,31–90 days,No Deposit,11,4,1,0,2782.9,668.2,93.0,273.2,3,Nov
+Resort hotel,2015-11-01,11,Direct,8–30 days,No Deposit,9,0,0,0,2646.1,0.0,0.0,0.0,2,Nov
+Resort hotel,2015-11-01,11,Direct,91–180 days,No Deposit,2,0,0,0,155.6,0.0,0.0,0.0,4,Nov
+Resort hotel,2015-11-01,11,Group,0–7 days,No Deposit,2,0,0,0,36.0,0.0,0.0,0.0,1,Nov
+Resort hotel,2015-11-01,11,Group,181+ days,No Deposit,27,14,1,0,4959.0,2862.0,171.0,954.0,5,Nov
+Resort hotel,2015-11-01,11,Group,31–90 days,No Deposit,24,9,9,0,2880.0,1152.0,1152.0,576.0,3,Nov
+Resort hotel,2015-11-01,11,Group,8–30 days,No Deposit,16,0,0,0,2448.0,0.0,0.0,0.0,2,Nov
+Resort hotel,2015-11-01,11,Offline agent / tour operator,0–7 days,No Deposit,69,1,1,1,6153.45,26.0,26.0,26.0,1,Nov
+Resort hotel,2015-11-01,11,Offline agent / tour operator,181+ days,No Deposit,3,1,0,0,477.9,324.0,0.0,54.0,5,Nov
+Resort hotel,2015-11-01,11,Offline agent / tour operator,31–90 days,No Deposit,37,4,1,1,11436.51,1214.29,130.5,228.27,3,Nov
+Resort hotel,2015-11-01,11,Offline agent / tour operator,8–30 days,No Deposit,67,9,3,0,11754.13,1022.64,570.62,328.84,2,Nov
+Resort hotel,2015-11-01,11,Offline agent / tour operator,91–180 days,No Deposit,37,2,0,0,15311.71,995.98,0.0,88.82,4,Nov
+Resort hotel,2015-11-01,11,Online travel agent,0–7 days,No Deposit,134,2,2,1,14070.26,178.6,178.6,92.2,1,Nov
+Resort hotel,2015-11-01,11,Online travel agent,181+ days,No Deposit,14,12,0,0,4262.32,4030.32,0.0,658.32,5,Nov
+Resort hotel,2015-11-01,11,Online travel agent,31–90 days,No Deposit,69,14,2,1,14449.4,3155.85,498.13,651.46,3,Nov
+Resort hotel,2015-11-01,11,Online travel agent,8–30 days,No Deposit,57,10,1,1,14014.09,2846.84,406.0,617.32,2,Nov
+Resort hotel,2015-11-01,11,Online travel agent,91–180 days,No Deposit,42,26,1,1,9673.03,4889.15,129.6,1002.21,4,Nov
+Resort hotel,2015-11-01,11,Other,0–7 days,No Deposit,5,0,0,0,68.0,0.0,0.0,0.0,1,Nov
+Resort hotel,2015-11-01,11,Other,8–30 days,No Deposit,7,0,0,0,60.0,0.0,0.0,0.0,2,Nov
+Resort hotel,2015-12-01,12,Corporate,0–7 days,No Deposit,59,0,0,0,2754.78,0.0,0.0,0.0,1,Dec
+Resort hotel,2015-12-01,12,Corporate,8–30 days,No Deposit,9,1,1,0,353.0,35.0,35.0,35.0,2,Dec
+Resort hotel,2015-12-01,12,Direct,0–7 days,No Deposit,106,3,3,2,9841.39,418.0,418.0,114.0,1,Dec
+Resort hotel,2015-12-01,12,Direct,181+ days,No Deposit,1,0,0,0,116.0,0.0,0.0,0.0,5,Dec
+Resort hotel,2015-12-01,12,Direct,31–90 days,No Deposit,52,8,4,1,22125.42,2493.2,675.0,958.9,3,Dec
+Resort hotel,2015-12-01,12,Direct,8–30 days,No Deposit,48,9,5,2,9844.59,2053.0,557.0,690.4,2,Dec
+Resort hotel,2015-12-01,12,Direct,91–180 days,No Deposit,13,4,1,1,5070.04,1871.84,382.08,294.02,4,Dec
+Resort hotel,2015-12-01,12,Group,0–7 days,No Deposit,4,0,0,0,326.0,0.0,0.0,0.0,1,Dec
+Resort hotel,2015-12-01,12,Group,31–90 days,No Deposit,81,53,38,0,14256.2,9820.0,6760.0,3560.0,3,Dec
+Resort hotel,2015-12-01,12,Group,8–30 days,No Deposit,46,8,8,0,7840.8,1632.0,1632.0,544.0,2,Dec
+Resort hotel,2015-12-01,12,Group,91–180 days,No Deposit,82,2,0,0,42341.07,0.0,0.0,0.0,4,Dec
+Resort hotel,2015-12-01,12,Group,91–180 days,Non Refund,50,50,0,0,7100.0,7100.0,0.0,3700.0,4,Dec
+Resort hotel,2015-12-01,12,Offline agent / tour operator,0–7 days,No Deposit,65,1,1,0,5827.94,357.0,357.0,51.0,1,Dec
+Resort hotel,2015-12-01,12,Offline agent / tour operator,181+ days,No Deposit,5,1,1,0,1479.49,378.0,378.0,54.0,5,Dec
+Resort hotel,2015-12-01,12,Offline agent / tour operator,31–90 days,No Deposit,71,8,1,1,20497.78,2209.54,78.3,483.6,3,Dec
+Resort hotel,2015-12-01,12,Offline agent / tour operator,8–30 days,No Deposit,80,18,7,0,12690.04,2614.0,1428.0,1111.0,2,Dec
+Resort hotel,2015-12-01,12,Offline agent / tour operator,91–180 days,No Deposit,40,9,0,0,16941.45,3465.0,0.0,495.0,4,Dec
+Resort hotel,2015-12-01,12,Online travel agent,0–7 days,No Deposit,132,5,5,0,14751.97,1017.8,1017.8,364.15,1,Dec
+Resort hotel,2015-12-01,12,Online travel agent,0–7 days,Non Refund,17,17,17,17,1075.0,1075.0,1075.0,1075.0,1,Dec
+Resort hotel,2015-12-01,12,Online travel agent,181+ days,No Deposit,11,7,0,0,4909.79,3084.78,0.0,329.1,5,Dec
+Resort hotel,2015-12-01,12,Online travel agent,31–90 days,No Deposit,101,54,3,0,25977.84,13171.42,778.03,3298.4,3,Dec
+Resort hotel,2015-12-01,12,Online travel agent,8–30 days,No Deposit,94,20,0,0,19276.21,4442.63,0.0,1292.39,2,Dec
+Resort hotel,2015-12-01,12,Online travel agent,91–180 days,No Deposit,65,25,1,1,21430.96,8411.38,294.3,1296.79,4,Dec
+Resort hotel,2015-12-01,12,Other,0–7 days,No Deposit,4,1,1,1,0.0,0.0,0.0,0.0,1,Dec
+Resort hotel,2015-12-01,12,Other,8–30 days,No Deposit,3,0,0,0,6.0,0.0,0.0,0.0,2,Dec
+Resort hotel,2016-01-01,1,Corporate,0–7 days,No Deposit,71,4,4,0,3915.5,137.0,137.0,137.0,1,Jan
+Resort hotel,2016-01-01,1,Corporate,8–30 days,No Deposit,11,0,0,0,535.0,0.0,0.0,0.0,2,Jan
+Resort hotel,2016-01-01,1,Direct,0–7 days,No Deposit,190,3,3,0,14971.79,202.6,202.6,149.8,1,Jan
+Resort hotel,2016-01-01,1,Direct,31–90 days,No Deposit,11,0,0,0,2052.1,0.0,0.0,0.0,3,Jan
+Resort hotel,2016-01-01,1,Direct,8–30 days,No Deposit,21,2,2,1,4223.6,269.0,269.0,104.0,2,Jan
+Resort hotel,2016-01-01,1,Direct,91–180 days,No Deposit,2,2,0,0,965.6,965.6,0.0,120.7,4,Jan
+Resort hotel,2016-01-01,1,Group,0–7 days,No Deposit,19,5,5,0,4783.0,1332.0,1332.0,333.0,1,Jan
+Resort hotel,2016-01-01,1,Group,91–180 days,Non Refund,25,25,0,0,1800.0,1800.0,0.0,1800.0,4,Jan
+Resort hotel,2016-01-01,1,Offline agent / tour operator,0–7 days,No Deposit,84,2,2,0,6360.26,81.0,81.0,81.0,1,Jan
+Resort hotel,2016-01-01,1,Offline agent / tour operator,181+ days,No Deposit,3,2,0,0,2800.7,1479.8,0.0,133.1,5,Jan
+Resort hotel,2016-01-01,1,Offline agent / tour operator,31–90 days,No Deposit,30,1,0,0,4839.08,110.0,0.0,55.0,3,Jan
+Resort hotel,2016-01-01,1,Offline agent / tour operator,8–30 days,No Deposit,29,2,2,1,7639.38,1907.0,1907.0,94.0,2,Jan
+Resort hotel,2016-01-01,1,Offline agent / tour operator,91–180 days,No Deposit,9,2,0,0,5164.97,1160.18,0.0,55.19,4,Jan
+Resort hotel,2016-01-01,1,Online travel agent,0–7 days,No Deposit,182,13,13,4,16924.03,1563.2,1563.2,743.7,1,Jan
+Resort hotel,2016-01-01,1,Online travel agent,181+ days,No Deposit,4,3,0,0,1864.35,1698.75,0.0,107.91,5,Jan
+Resort hotel,2016-01-01,1,Online travel agent,31–90 days,No Deposit,35,13,0,0,6980.84,2659.7,0.0,778.2,3,Jan
+Resort hotel,2016-01-01,1,Online travel agent,8–30 days,No Deposit,102,26,9,2,20294.06,5445.43,1213.6,1534.68,2,Jan
+Resort hotel,2016-01-01,1,Online travel agent,91–180 days,No Deposit,31,12,2,1,7667.73,3681.42,730.08,561.93,4,Jan
+Resort hotel,2016-01-01,1,Other,0–7 days,No Deposit,5,0,0,0,0.0,0.0,0.0,0.0,1,Jan
+Resort hotel,2016-01-01,1,Other,8–30 days,No Deposit,2,1,0,0,0.0,0.0,0.0,0.0,2,Jan
+Resort hotel,2016-02-01,2,Corporate,0–7 days,No Deposit,95,5,5,0,5723.51,217.0,217.0,217.0,1,Feb
+Resort hotel,2016-02-01,2,Corporate,31–90 days,No Deposit,2,0,0,0,137.0,0.0,0.0,0.0,3,Feb
+Resort hotel,2016-02-01,2,Corporate,8–30 days,No Deposit,18,2,1,0,1198.0,146.0,108.0,65.0,2,Feb
+Resort hotel,2016-02-01,2,Direct,0–7 days,No Deposit,214,9,9,3,20653.4,753.0,753.0,555.0,1,Feb
+Resort hotel,2016-02-01,2,Direct,181+ days,No Deposit,1,0,0,0,1904.0,0.0,0.0,0.0,5,Feb
+Resort hotel,2016-02-01,2,Direct,31–90 days,No Deposit,17,6,4,1,5503.21,2720.0,952.0,406.0,3,Feb
+Resort hotel,2016-02-01,2,Direct,8–30 days,No Deposit,47,2,2,0,8412.35,203.0,203.0,135.0,2,Feb
+Resort hotel,2016-02-01,2,Direct,91–180 days,No Deposit,4,2,0,0,678.72,339.36,0.0,94.42,4,Feb
+Resort hotel,2016-02-01,2,Group,0–7 days,No Deposit,7,0,0,0,592.0,0.0,0.0,0.0,1,Feb
+Resort hotel,2016-02-01,2,Group,31–90 days,No Deposit,86,57,6,0,15301.69,10111.77,808.0,4212.59,3,Feb
+Resort hotel,2016-02-01,2,Group,31–90 days,Non Refund,46,46,0,0,7998.0,7998.0,0.0,2557.0,3,Feb
+Resort hotel,2016-02-01,2,Group,91–180 days,No Deposit,104,49,40,0,13247.0,6400.0,5500.0,3050.0,4,Feb
+Resort hotel,2016-02-01,2,Group,91–180 days,Non Refund,110,110,0,0,19535.0,19535.0,0.0,7595.0,4,Feb
+Resort hotel,2016-02-01,2,Offline agent / tour operator,0–7 days,No Deposit,111,5,5,1,13064.01,524.05,524.05,241.52,1,Feb
+Resort hotel,2016-02-01,2,Offline agent / tour operator,181+ days,No Deposit,4,1,0,0,1509.3,365.4,0.0,26.1,5,Feb
+Resort hotel,2016-02-01,2,Offline agent / tour operator,31–90 days,No Deposit,48,5,0,0,16265.03,1492.0,0.0,257.0,3,Feb
+Resort hotel,2016-02-01,2,Offline agent / tour operator,8–30 days,No Deposit,91,4,2,0,19022.43,524.0,379.0,112.0,2,Feb
+Resort hotel,2016-02-01,2,Offline agent / tour operator,91–180 days,No Deposit,20,2,0,0,5631.57,733.7,0.0,51.04,4,Feb
+Resort hotel,2016-02-01,2,Online travel agent,0–7 days,No Deposit,189,7,7,4,22119.82,1111.36,1111.36,505.36,1,Feb
+Resort hotel,2016-02-01,2,Online travel agent,181+ days,No Deposit,10,3,0,0,1852.21,415.26,0.0,107.46,5,Feb
+Resort hotel,2016-02-01,2,Online travel agent,31–90 days,No Deposit,90,49,5,1,20633.95,11561.54,1025.6,3017.98,3,Feb
+Resort hotel,2016-02-01,2,Online travel agent,8–30 days,No Deposit,157,29,6,1,33186.26,6564.44,1037.01,1940.0,2,Feb
+Resort hotel,2016-02-01,2,Online travel agent,91–180 days,No Deposit,26,13,0,0,7123.67,4659.13,0.0,592.52,4,Feb
+Resort hotel,2016-02-01,2,Other,0–7 days,No Deposit,9,0,0,0,108.0,0.0,0.0,0.0,1,Feb
+Resort hotel,2016-02-01,2,Other,31–90 days,No Deposit,1,0,0,0,56.0,0.0,0.0,0.0,3,Feb
+Resort hotel,2016-02-01,2,Other,8–30 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,2,Feb
+Resort hotel,2016-03-01,3,Corporate,0–7 days,No Deposit,91,8,8,5,5133.0,422.0,422.0,296.0,1,Mar
+Resort hotel,2016-03-01,3,Corporate,31–90 days,No Deposit,3,0,0,0,182.0,0.0,0.0,0.0,3,Mar
+Resort hotel,2016-03-01,3,Corporate,8–30 days,No Deposit,15,2,1,1,767.0,100.0,70.0,65.0,2,Mar
+Resort hotel,2016-03-01,3,Direct,0–7 days,No Deposit,176,9,9,2,16356.51,1622.74,1622.74,473.82,1,Mar
+Resort hotel,2016-03-01,3,Direct,181+ days,No Deposit,2,1,1,1,785.44,117.3,117.3,39.1,5,Mar
+Resort hotel,2016-03-01,3,Direct,31–90 days,No Deposit,33,3,1,0,10873.47,1015.0,390.0,261.75,3,Mar
+Resort hotel,2016-03-01,3,Direct,8–30 days,No Deposit,48,6,6,0,9480.27,565.0,565.0,273.0,2,Mar
+Resort hotel,2016-03-01,3,Direct,91–180 days,No Deposit,8,2,0,0,3828.24,1030.0,0.0,119.0,4,Mar
+Resort hotel,2016-03-01,3,Group,0–7 days,No Deposit,5,0,0,0,1783.4,0.0,0.0,0.0,1,Mar
+Resort hotel,2016-03-01,3,Group,31–90 days,No Deposit,74,25,3,1,17728.75,7345.0,1184.0,1693.0,3,Mar
+Resort hotel,2016-03-01,3,Group,8–30 days,No Deposit,39,7,6,0,12380.12,2639.4,2462.4,469.4,2,Mar
+Resort hotel,2016-03-01,3,Group,91–180 days,No Deposit,48,3,0,0,13272.9,390.0,0.0,130.0,4,Mar
+Resort hotel,2016-03-01,3,Group,91–180 days,Non Refund,55,55,0,0,39270.0,39270.0,0.0,4590.0,4,Mar
+Resort hotel,2016-03-01,3,Group,91–180 days,Refundable,81,8,8,0,19016.5,1552.0,1552.0,388.0,4,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,0–7 days,No Deposit,87,2,2,0,7882.1,302.0,302.0,109.0,1,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,181+ days,No Deposit,4,0,0,0,1122.93,0.0,0.0,0.0,5,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,181+ days,Non Refund,20,20,0,0,7280.0,7280.0,0.0,1040.0,5,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,31–90 days,No Deposit,115,24,8,1,21442.47,4448.53,1146.8,1068.93,3,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,31–90 days,Non Refund,3,3,0,0,150.0,150.0,0.0,75.0,3,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,8–30 days,No Deposit,100,17,3,0,19967.32,4812.0,873.0,858.0,2,Mar
+Resort hotel,2016-03-01,3,Offline agent / tour operator,91–180 days,No Deposit,74,3,1,0,20747.9,1085.0,63.0,167.0,4,Mar
+Resort hotel,2016-03-01,3,Online travel agent,0–7 days,No Deposit,202,8,8,2,25697.67,1052.0,1052.0,473.0,1,Mar
+Resort hotel,2016-03-01,3,Online travel agent,181+ days,No Deposit,32,22,0,0,7456.87,5448.05,0.0,1048.49,5,Mar
+Resort hotel,2016-03-01,3,Online travel agent,31–90 days,No Deposit,200,75,12,3,63005.82,24453.62,4351.45,5314.69,3,Mar
+Resort hotel,2016-03-01,3,Online travel agent,8–30 days,No Deposit,176,36,6,2,35357.47,6668.29,795.4,2216.2,2,Mar
+Resort hotel,2016-03-01,3,Online travel agent,91–180 days,No Deposit,56,26,1,0,15410.27,7850.92,96.0,1679.67,4,Mar
+Resort hotel,2016-03-01,3,Other,0–7 days,No Deposit,6,2,2,0,0.0,0.0,0.0,0.0,1,Mar
+Resort hotel,2016-03-01,3,Other,31–90 days,No Deposit,1,1,1,0,40.0,40.0,40.0,20.0,3,Mar
+Resort hotel,2016-04-01,4,Corporate,0–7 days,No Deposit,82,4,4,0,6142.2,365.5,365.5,207.5,1,Apr
+Resort hotel,2016-04-01,4,Corporate,31–90 days,No Deposit,24,3,3,0,1730.0,193.0,193.0,151.0,3,Apr
+Resort hotel,2016-04-01,4,Corporate,8–30 days,No Deposit,17,5,5,0,4504.0,3347.0,3347.0,331.0,2,Apr
+Resort hotel,2016-04-01,4,Direct,0–7 days,No Deposit,139,9,9,2,18996.31,749.8,749.8,619.4,1,Apr
+Resort hotel,2016-04-01,4,Direct,181+ days,No Deposit,8,0,0,0,3318.0,0.0,0.0,0.0,5,Apr
+Resort hotel,2016-04-01,4,Direct,31–90 days,No Deposit,55,7,2,1,20100.13,2531.77,310.06,570.96,3,Apr
+Resort hotel,2016-04-01,4,Direct,8–30 days,No Deposit,55,12,8,1,15895.45,2335.5,1648.5,903.1,2,Apr
+Resort hotel,2016-04-01,4,Direct,91–180 days,No Deposit,12,0,0,0,5908.24,0.0,0.0,0.0,4,Apr
+Resort hotel,2016-04-01,4,Group,0–7 days,No Deposit,15,1,1,0,1080.0,45.0,45.0,45.0,1,Apr
+Resort hotel,2016-04-01,4,Group,0–7 days,Non Refund,2,0,0,0,229.0,0.0,0.0,0.0,1,Apr
+Resort hotel,2016-04-01,4,Group,181+ days,No Deposit,154,32,0,0,28290.39,5612.48,0.0,2119.64,5,Apr
+Resort hotel,2016-04-01,4,Group,181+ days,Non Refund,52,51,0,0,20153.76,19948.76,0.0,3624.58,5,Apr
+Resort hotel,2016-04-01,4,Group,31–90 days,No Deposit,108,37,2,0,29242.6,12067.2,408.0,2497.6,3,Apr
+Resort hotel,2016-04-01,4,Group,31–90 days,Non Refund,36,36,0,0,13342.0,13342.0,0.0,1906.0,3,Apr
+Resort hotel,2016-04-01,4,Group,8–30 days,No Deposit,29,6,2,0,6751.77,1375.98,511.98,458.66,2,Apr
+Resort hotel,2016-04-01,4,Group,8–30 days,Non Refund,8,0,0,0,1393.45,0.0,0.0,0.0,2,Apr
+Resort hotel,2016-04-01,4,Group,91–180 days,No Deposit,31,9,0,0,10194.01,3822.0,0.0,397.0,4,Apr
+Resort hotel,2016-04-01,4,Group,91–180 days,Non Refund,170,132,2,0,46166.95,40767.95,340.0,10342.85,4,Apr
+Resort hotel,2016-04-01,4,Offline agent / tour operator,0–7 days,No Deposit,34,1,1,0,5250.06,57.0,57.0,19.0,1,Apr
+Resort hotel,2016-04-01,4,Offline agent / tour operator,181+ days,No Deposit,40,3,3,0,11102.29,865.2,865.2,236.2,5,Apr
+Resort hotel,2016-04-01,4,Offline agent / tour operator,31–90 days,No Deposit,107,11,2,0,36777.25,3359.8,376.0,563.94,3,Apr
+Resort hotel,2016-04-01,4,Offline agent / tour operator,8–30 days,No Deposit,42,3,1,0,12535.16,635.9,288.0,209.3,2,Apr
+Resort hotel,2016-04-01,4,Offline agent / tour operator,91–180 days,No Deposit,79,4,1,1,30188.6,1259.1,585.9,225.0,4,Apr
+Resort hotel,2016-04-01,4,Online travel agent,0–7 days,No Deposit,127,3,3,1,22102.97,314.0,314.0,229.0,1,Apr
+Resort hotel,2016-04-01,4,Online travel agent,181+ days,No Deposit,21,10,1,0,6948.86,3044.52,554.4,571.86,5,Apr
+Resort hotel,2016-04-01,4,Online travel agent,31–90 days,No Deposit,174,64,6,0,60771.45,23689.82,1582.33,5504.81,3,Apr
+Resort hotel,2016-04-01,4,Online travel agent,8–30 days,No Deposit,127,35,5,0,33313.48,10090.25,1235.0,3077.79,2,Apr
+Resort hotel,2016-04-01,4,Online travel agent,91–180 days,No Deposit,92,42,4,0,30467.8,15610.89,938.4,3156.43,4,Apr
+Resort hotel,2016-04-01,4,Other,0–7 days,No Deposit,5,0,0,0,0.0,0.0,0.0,0.0,1,Apr
+Resort hotel,2016-04-01,4,Other,31–90 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,3,Apr
+Resort hotel,2016-04-01,4,Other,8–30 days,No Deposit,1,0,0,0,70.5,0.0,0.0,0.0,2,Apr
+Resort hotel,2016-05-01,5,Corporate,0–7 days,No Deposit,63,4,4,1,9424.6,2577.0,2577.0,311.0,1,May
+Resort hotel,2016-05-01,5,Corporate,31–90 days,No Deposit,3,1,0,0,360.0,160.0,0.0,80.0,3,May
+Resort hotel,2016-05-01,5,Corporate,8–30 days,No Deposit,22,4,2,0,1949.32,493.4,139.4,257.4,2,May
+Resort hotel,2016-05-01,5,Direct,0–7 days,No Deposit,80,8,8,2,10174.6,632.0,632.0,560.0,1,May
+Resort hotel,2016-05-01,5,Direct,0–7 days,Refundable,3,0,0,0,210.0,0.0,0.0,0.0,1,May
+Resort hotel,2016-05-01,5,Direct,181+ days,No Deposit,6,1,0,0,3305.75,639.2,0.0,63.92,5,May
+Resort hotel,2016-05-01,5,Direct,31–90 days,No Deposit,41,2,1,0,16705.99,593.0,498.0,219.5,3,May
+Resort hotel,2016-05-01,5,Direct,8–30 days,No Deposit,37,8,2,1,11390.32,2698.5,1045.0,953.7,2,May
+Resort hotel,2016-05-01,5,Direct,8–30 days,Refundable,1,0,0,0,70.0,0.0,0.0,0.0,2,May
+Resort hotel,2016-05-01,5,Direct,91–180 days,No Deposit,29,9,1,0,14513.85,3548.15,702.1,774.4,4,May
+Resort hotel,2016-05-01,5,Group,0–7 days,No Deposit,2,0,0,0,350.0,0.0,0.0,0.0,1,May
+Resort hotel,2016-05-01,5,Group,0–7 days,Non Refund,8,8,8,0,464.0,464.0,464.0,464.0,1,May
+Resort hotel,2016-05-01,5,Group,181+ days,No Deposit,352,110,2,0,62425.53,16853.0,301.0,7178.5,5,May
+Resort hotel,2016-05-01,5,Group,181+ days,Non Refund,3,1,1,1,210.0,60.0,60.0,60.0,5,May
+Resort hotel,2016-05-01,5,Group,181+ days,Refundable,3,0,0,0,1390.01,0.0,0.0,0.0,5,May
+Resort hotel,2016-05-01,5,Group,31–90 days,No Deposit,11,2,0,0,934.0,134.0,0.0,67.0,3,May
+Resort hotel,2016-05-01,5,Group,31–90 days,Non Refund,20,20,0,0,2200.0,2200.0,0.0,1100.0,3,May
+Resort hotel,2016-05-01,5,Group,8–30 days,No Deposit,50,28,0,0,11786.0,2485.0,0.0,1975.0,2,May
+Resort hotel,2016-05-01,5,Group,8–30 days,Non Refund,3,3,1,0,110.5,110.5,94.5,110.5,2,May
+Resort hotel,2016-05-01,5,Group,8–30 days,Refundable,21,0,0,0,1542.0,0.0,0.0,0.0,2,May
+Resort hotel,2016-05-01,5,Group,91–180 days,No Deposit,3,0,0,0,1115.0,0.0,0.0,0.0,4,May
+Resort hotel,2016-05-01,5,Group,91–180 days,Non Refund,10,10,0,0,1840.0,1840.0,0.0,460.0,4,May
+Resort hotel,2016-05-01,5,Offline agent / tour operator,0–7 days,No Deposit,24,4,4,1,2404.5,590.4,590.4,232.4,1,May
+Resort hotel,2016-05-01,5,Offline agent / tour operator,181+ days,No Deposit,78,9,1,1,36596.19,3553.49,443.52,561.19,5,May
+Resort hotel,2016-05-01,5,Offline agent / tour operator,31–90 days,No Deposit,66,8,2,1,20936.53,2190.2,445.92,425.25,3,May
+Resort hotel,2016-05-01,5,Offline agent / tour operator,8–30 days,No Deposit,12,0,0,0,2033.5,0.0,0.0,0.0,2,May
+Resort hotel,2016-05-01,5,Offline agent / tour operator,91–180 days,No Deposit,170,28,6,1,74310.72,13144.32,2466.12,1733.08,4,May
+Resort hotel,2016-05-01,5,Online travel agent,0–7 days,No Deposit,108,6,6,1,20694.79,1203.0,1203.0,646.0,1,May
+Resort hotel,2016-05-01,5,Online travel agent,181+ days,No Deposit,75,34,3,0,34399.75,15682.26,1684.8,2401.83,5,May
+Resort hotel,2016-05-01,5,Online travel agent,31–90 days,No Deposit,176,68,4,0,64101.95,25594.96,1594.05,5862.88,3,May
+Resort hotel,2016-05-01,5,Online travel agent,8–30 days,No Deposit,73,19,0,0,25968.05,7660.57,0.0,2059.19,2,May
+Resort hotel,2016-05-01,5,Online travel agent,91–180 days,No Deposit,212,80,5,2,85589.45,33733.68,1679.02,6139.75,4,May
+Resort hotel,2016-05-01,5,Other,0–7 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,1,May
+Resort hotel,2016-05-01,5,Other,31–90 days,No Deposit,1,1,1,0,35.0,35.0,35.0,17.5,3,May
+Resort hotel,2016-05-01,5,Other,8–30 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,2,May
+Resort hotel,2016-05-01,5,Other,91–180 days,No Deposit,4,2,2,2,26.0,0.0,0.0,0.0,4,May
+Resort hotel,2016-06-01,6,Corporate,0–7 days,No Deposit,31,5,5,0,2857.0,309.0,309.0,309.0,1,Jun
+Resort hotel,2016-06-01,6,Corporate,31–90 days,No Deposit,4,0,0,0,458.0,0.0,0.0,0.0,3,Jun
+Resort hotel,2016-06-01,6,Corporate,8–30 days,No Deposit,14,3,3,0,2112.4,497.0,497.0,223.0,2,Jun
+Resort hotel,2016-06-01,6,Direct,0–7 days,No Deposit,63,5,5,0,14171.69,1102.0,1102.0,595.0,1,Jun
+Resort hotel,2016-06-01,6,Direct,181+ days,No Deposit,21,3,0,0,13858.72,1865.75,0.0,293.25,5,Jun
+Resort hotel,2016-06-01,6,Direct,31–90 days,No Deposit,25,10,3,0,12349.14,5676.15,756.0,1224.69,3,Jun
+Resort hotel,2016-06-01,6,Direct,8–30 days,No Deposit,17,3,2,0,9647.3,1177.0,274.0,403.0,2,Jun
+Resort hotel,2016-06-01,6,Direct,91–180 days,No Deposit,63,9,2,2,50528.0,7908.67,828.0,1168.53,4,Jun
+Resort hotel,2016-06-01,6,Group,0–7 days,No Deposit,1,1,1,0,32.0,32.0,32.0,8.0,1,Jun
+Resort hotel,2016-06-01,6,Group,181+ days,No Deposit,27,1,0,0,7080.0,276.0,0.0,92.0,5,Jun
+Resort hotel,2016-06-01,6,Group,181+ days,Non Refund,49,49,0,0,18907.1,18907.1,0.0,5275.7,5,Jun
+Resort hotel,2016-06-01,6,Group,8–30 days,No Deposit,1,1,0,0,276.0,276.0,0.0,92.0,2,Jun
+Resort hotel,2016-06-01,6,Offline agent / tour operator,0–7 days,No Deposit,8,0,0,0,2087.32,0.0,0.0,0.0,1,Jun
+Resort hotel,2016-06-01,6,Offline agent / tour operator,181+ days,No Deposit,131,16,3,1,90224.24,9868.65,2010.75,1030.45,5,Jun
+Resort hotel,2016-06-01,6,Offline agent / tour operator,31–90 days,No Deposit,20,0,0,0,11556.16,0.0,0.0,0.0,3,Jun
+Resort hotel,2016-06-01,6,Offline agent / tour operator,8–30 days,No Deposit,8,0,0,0,1721.6,0.0,0.0,0.0,2,Jun
+Resort hotel,2016-06-01,6,Offline agent / tour operator,91–180 days,No Deposit,224,13,2,0,137137.66,6700.04,1411.2,926.82,4,Jun
+Resort hotel,2016-06-01,6,Online travel agent,0–7 days,No Deposit,59,9,9,2,15383.55,2528.99,2528.99,1359.33,1,Jun
+Resort hotel,2016-06-01,6,Online travel agent,181+ days,No Deposit,146,68,2,1,89848.42,41872.08,980.55,6154.58,5,Jun
+Resort hotel,2016-06-01,6,Online travel agent,31–90 days,No Deposit,113,49,0,0,61057.4,30211.49,0.0,7127.87,3,Jun
+Resort hotel,2016-06-01,6,Online travel agent,8–30 days,No Deposit,101,26,5,1,40392.97,11145.8,1404.8,3670.33,2,Jun
+Resort hotel,2016-06-01,6,Online travel agent,91–180 days,No Deposit,207,94,5,2,134121.13,64935.65,2691.2,10645.86,4,Jun
+Resort hotel,2016-06-01,6,Online travel agent,91–180 days,Non Refund,10,10,0,0,4806.0,4806.0,0.0,801.0,4,Jun
+Resort hotel,2016-06-01,6,Other,0–7 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,1,Jun
+Resort hotel,2016-06-01,6,Other,31–90 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,3,Jun
+Resort hotel,2016-07-01,7,Corporate,0–7 days,No Deposit,19,2,2,0,2455.2,199.0,199.0,199.0,1,Jul
+Resort hotel,2016-07-01,7,Corporate,31–90 days,No Deposit,2,0,0,0,283.0,0.0,0.0,0.0,3,Jul
+Resort hotel,2016-07-01,7,Corporate,8–30 days,No Deposit,9,6,2,0,1174.0,857.0,199.0,573.0,2,Jul
+Resort hotel,2016-07-01,7,Direct,0–7 days,No Deposit,72,9,9,0,23372.61,2873.4,2873.4,1258.7,1,Jul
+Resort hotel,2016-07-01,7,Direct,181+ days,No Deposit,34,7,0,0,35675.89,8748.24,0.0,1068.23,5,Jul
+Resort hotel,2016-07-01,7,Direct,31–90 days,No Deposit,33,7,2,0,34683.33,6047.58,1548.6,1199.43,3,Jul
+Resort hotel,2016-07-01,7,Direct,8–30 days,No Deposit,48,17,2,1,38803.14,11222.57,1623.0,2917.91,2,Jul
+Resort hotel,2016-07-01,7,Direct,91–180 days,No Deposit,74,15,3,1,96125.11,19999.01,2056.0,2846.88,4,Jul
+Resort hotel,2016-07-01,7,Group,31–90 days,No Deposit,6,0,0,0,7224.0,0.0,0.0,0.0,3,Jul
+Resort hotel,2016-07-01,7,Group,91–180 days,No Deposit,7,7,0,0,5789.0,5789.0,0.0,993.0,4,Jul
+Resort hotel,2016-07-01,7,Offline agent / tour operator,0–7 days,No Deposit,6,0,0,0,1701.2,0.0,0.0,0.0,1,Jul
+Resort hotel,2016-07-01,7,Offline agent / tour operator,181+ days,No Deposit,99,10,0,0,90374.38,8693.76,0.0,1147.23,5,Jul
+Resort hotel,2016-07-01,7,Offline agent / tour operator,31–90 days,No Deposit,8,0,0,0,4924.2,0.0,0.0,0.0,3,Jul
+Resort hotel,2016-07-01,7,Offline agent / tour operator,8–30 days,No Deposit,6,3,1,0,4004.53,2288.15,65.0,429.95,2,Jul
+Resort hotel,2016-07-01,7,Offline agent / tour operator,91–180 days,No Deposit,220,37,5,0,190569.97,30699.82,3763.2,4587.76,4,Jul
+Resort hotel,2016-07-01,7,Offline agent / tour operator,91–180 days,Non Refund,1,0,0,0,403.2,0.0,0.0,0.0,4,Jul
+Resort hotel,2016-07-01,7,Online travel agent,0–7 days,No Deposit,88,3,3,0,38281.98,1794.17,1794.17,535.91,1,Jul
+Resort hotel,2016-07-01,7,Online travel agent,181+ days,No Deposit,165,94,1,1,156312.89,87765.4,1070.02,11857.68,5,Jul
+Resort hotel,2016-07-01,7,Online travel agent,31–90 days,No Deposit,157,70,2,0,123098.6,52217.76,2542.96,13768.06,3,Jul
+Resort hotel,2016-07-01,7,Online travel agent,8–30 days,No Deposit,145,45,1,1,95308.54,31399.46,338.0,8440.19,2,Jul
+Resort hotel,2016-07-01,7,Online travel agent,91–180 days,No Deposit,223,122,3,0,228503.21,127549.13,2126.0,21224.84,4,Jul
+Resort hotel,2016-07-01,7,Other,0–7 days,No Deposit,2,1,1,0,0.0,0.0,0.0,0.0,1,Jul
+Resort hotel,2016-07-01,7,Other,31–90 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,3,Jul
+Resort hotel,2016-07-01,7,Other,8–30 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,2,Jul
+Resort hotel,2016-08-01,8,Corporate,0–7 days,No Deposit,3,0,0,0,424.0,0.0,0.0,0.0,1,Aug
+Resort hotel,2016-08-01,8,Corporate,31–90 days,No Deposit,3,0,0,0,431.0,0.0,0.0,0.0,3,Aug
+Resort hotel,2016-08-01,8,Corporate,8–30 days,No Deposit,2,1,0,0,312.1,197.1,0.0,197.1,2,Aug
+Resort hotel,2016-08-01,8,Direct,0–7 days,No Deposit,89,8,8,0,33313.35,1676.2,1676.2,1461.6,1,Aug
+Resort hotel,2016-08-01,8,Direct,181+ days,No Deposit,40,15,2,1,38919.72,11105.22,1037.0,2147.88,5,Aug
+Resort hotel,2016-08-01,8,Direct,31–90 days,No Deposit,79,19,2,0,104032.67,24670.42,1916.4,4005.38,3,Aug
+Resort hotel,2016-08-01,8,Direct,8–30 days,No Deposit,43,5,2,0,41676.18,3667.33,1217.31,1002.63,2,Aug
+Resort hotel,2016-08-01,8,Direct,91–180 days,No Deposit,75,15,2,0,101134.72,20275.85,2056.99,3350.63,4,Aug
+Resort hotel,2016-08-01,8,Group,181+ days,Non Refund,6,6,0,0,3840.0,3840.0,0.0,768.0,5,Aug
+Resort hotel,2016-08-01,8,Offline agent / tour operator,0–7 days,No Deposit,3,0,0,0,1980.4,0.0,0.0,0.0,1,Aug
+Resort hotel,2016-08-01,8,Offline agent / tour operator,181+ days,No Deposit,185,29,4,2,173842.89,28537.52,3715.78,3487.51,5,Aug
+Resort hotel,2016-08-01,8,Offline agent / tour operator,181+ days,Non Refund,1,0,0,0,265.2,0.0,0.0,0.0,5,Aug
+Resort hotel,2016-08-01,8,Offline agent / tour operator,31–90 days,No Deposit,19,2,0,0,17377.7,1536.0,0.0,288.0,3,Aug
+Resort hotel,2016-08-01,8,Offline agent / tour operator,8–30 days,No Deposit,7,1,0,0,4103.96,1459.36,0.0,208.48,2,Aug
+Resort hotel,2016-08-01,8,Offline agent / tour operator,91–180 days,No Deposit,70,17,1,0,75421.65,19825.55,1027.6,2594.6,4,Aug
+Resort hotel,2016-08-01,8,Online travel agent,0–7 days,No Deposit,107,10,10,1,41336.06,2503.1,2503.1,1866.1,1,Aug
+Resort hotel,2016-08-01,8,Online travel agent,181+ days,No Deposit,153,81,2,0,159813.33,84065.02,2842.98,12634.71,5,Aug
+Resort hotel,2016-08-01,8,Online travel agent,31–90 days,No Deposit,270,124,3,0,267286.68,125702.7,4603.04,26860.44,3,Aug
+Resort hotel,2016-08-01,8,Online travel agent,8–30 days,No Deposit,190,64,9,2,160241.92,53277.63,6373.16,15020.56,2,Aug
+Resort hotel,2016-08-01,8,Online travel agent,91–180 days,No Deposit,326,181,2,0,372969.92,214538.33,2311.0,38776.31,4,Aug
+Resort hotel,2016-08-01,8,Other,8–30 days,No Deposit,1,0,0,0,4.0,0.0,0.0,0.0,2,Aug
+Resort hotel,2016-09-01,9,Corporate,0–7 days,No Deposit,18,1,1,0,1572.0,59.0,59.0,59.0,1,Sep
+Resort hotel,2016-09-01,9,Corporate,181+ days,No Deposit,15,0,0,0,5130.0,0.0,0.0,0.0,5,Sep
+Resort hotel,2016-09-01,9,Corporate,8–30 days,No Deposit,14,4,1,0,1426.1,468.1,126.0,468.1,2,Sep
+Resort hotel,2016-09-01,9,Corporate,91–180 days,No Deposit,2,0,0,0,124.0,0.0,0.0,0.0,4,Sep
+Resort hotel,2016-09-01,9,Direct,0–7 days,No Deposit,67,4,4,0,16589.39,116.0,116.0,116.0,1,Sep
+Resort hotel,2016-09-01,9,Direct,181+ days,No Deposit,39,8,1,0,27271.47,3012.3,273.4,928.05,5,Sep
+Resort hotel,2016-09-01,9,Direct,31–90 days,No Deposit,30,6,1,1,18318.36,3569.2,306.0,911.25,3,Sep
+Resort hotel,2016-09-01,9,Direct,8–30 days,No Deposit,58,13,4,1,32479.01,7982.58,3159.9,2144.19,2,Sep
+Resort hotel,2016-09-01,9,Direct,91–180 days,No Deposit,22,6,0,0,19713.54,5790.18,0.0,963.06,4,Sep
+Resort hotel,2016-09-01,9,Group,0–7 days,No Deposit,3,0,0,0,180.0,0.0,0.0,0.0,1,Sep
+Resort hotel,2016-09-01,9,Group,181+ days,No Deposit,169,11,1,0,62649.77,2450.0,240.0,706.0,5,Sep
+Resort hotel,2016-09-01,9,Group,181+ days,Non Refund,91,91,0,0,32227.2,32227.2,0.0,7369.6,5,Sep
+Resort hotel,2016-09-01,9,Group,181+ days,Refundable,5,0,0,0,2387.0,0.0,0.0,0.0,5,Sep
+Resort hotel,2016-09-01,9,Group,31–90 days,No Deposit,2,0,0,0,451.98,0.0,0.0,0.0,3,Sep
+Resort hotel,2016-09-01,9,Group,8–30 days,No Deposit,16,0,0,0,1761.0,0.0,0.0,0.0,2,Sep
+Resort hotel,2016-09-01,9,Group,91–180 days,No Deposit,9,1,0,0,6597.5,810.0,0.0,81.0,4,Sep
+Resort hotel,2016-09-01,9,Offline agent / tour operator,0–7 days,No Deposit,3,0,0,0,1515.4,0.0,0.0,0.0,1,Sep
+Resort hotel,2016-09-01,9,Offline agent / tour operator,181+ days,No Deposit,257,32,4,0,161566.87,20554.12,2718.07,2490.2,5,Sep
+Resort hotel,2016-09-01,9,Offline agent / tour operator,181+ days,Non Refund,14,14,0,0,2419.2,2419.2,0.0,806.4,5,Sep
+Resort hotel,2016-09-01,9,Offline agent / tour operator,31–90 days,No Deposit,13,4,0,0,5563.23,1216.0,0.0,304.0,3,Sep
+Resort hotel,2016-09-01,9,Offline agent / tour operator,8–30 days,No Deposit,5,2,0,0,1470.9,708.0,0.0,168.0,2,Sep
+Resort hotel,2016-09-01,9,Offline agent / tour operator,91–180 days,No Deposit,46,12,1,1,17354.52,7250.2,453.6,1143.6,4,Sep
+Resort hotel,2016-09-01,9,Online travel agent,0–7 days,No Deposit,72,6,6,0,20799.42,2194.0,2194.0,892.0,1,Sep
+Resort hotel,2016-09-01,9,Online travel agent,181+ days,No Deposit,176,84,0,0,116752.14,58247.61,0.0,8703.02,5,Sep
+Resort hotel,2016-09-01,9,Online travel agent,31–90 days,No Deposit,139,74,1,0,64015.69,37717.06,160.0,10975.35,3,Sep
+Resort hotel,2016-09-01,9,Online travel agent,8–30 days,No Deposit,89,25,2,0,38321.41,8907.59,1266.0,3685.98,2,Sep
+Resort hotel,2016-09-01,9,Online travel agent,91–180 days,No Deposit,141,56,2,0,91446.24,35538.65,789.0,7324.95,4,Sep
+Resort hotel,2016-09-01,9,Other,31–90 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,3,Sep
+Resort hotel,2016-09-01,9,Other,8–30 days,No Deposit,2,1,1,0,0.0,0.0,0.0,0.0,2,Sep
+Resort hotel,2016-10-01,10,Corporate,0–7 days,No Deposit,50,5,5,0,3184.5,325.0,325.0,249.0,1,Oct
+Resort hotel,2016-10-01,10,Corporate,31–90 days,No Deposit,8,0,0,0,707.0,0.0,0.0,0.0,3,Oct
+Resort hotel,2016-10-01,10,Corporate,8–30 days,No Deposit,23,4,3,0,2175.2,192.8,132.8,192.8,2,Oct
+Resort hotel,2016-10-01,10,Direct,0–7 days,No Deposit,115,7,7,1,14768.95,491.6,491.6,383.6,1,Oct
+Resort hotel,2016-10-01,10,Direct,181+ days,No Deposit,17,4,1,0,7901.5,1666.8,288.89,230.68,5,Oct
+Resort hotel,2016-10-01,10,Direct,31–90 days,No Deposit,40,6,0,0,18514.69,3694.38,0.0,487.14,3,Oct
+Resort hotel,2016-10-01,10,Direct,8–30 days,No Deposit,69,9,5,1,8736.41,1128.1,569.6,700.9,2,Oct
+Resort hotel,2016-10-01,10,Direct,8–30 days,Non Refund,1,0,0,0,38.0,0.0,0.0,0.0,2,Oct
+Resort hotel,2016-10-01,10,Direct,91–180 days,No Deposit,15,1,0,0,5922.88,652.05,0.0,93.15,4,Oct
+Resort hotel,2016-10-01,10,Group,0–7 days,No Deposit,27,8,8,0,5458.01,934.0,934.0,190.0,1,Oct
+Resort hotel,2016-10-01,10,Group,181+ days,No Deposit,338,47,2,0,97842.54,11581.89,851.67,2437.32,5,Oct
+Resort hotel,2016-10-01,10,Group,181+ days,Non Refund,44,44,0,0,9840.0,9840.0,0.0,2608.0,5,Oct
+Resort hotel,2016-10-01,10,Group,181+ days,Refundable,13,1,1,1,4823.95,48.0,48.0,48.0,5,Oct
+Resort hotel,2016-10-01,10,Group,31–90 days,No Deposit,32,4,0,0,3776.0,1008.0,0.0,291.0,3,Oct
+Resort hotel,2016-10-01,10,Group,8–30 days,No Deposit,83,17,6,1,10780.0,2271.0,468.0,963.0,2,Oct
+Resort hotel,2016-10-01,10,Group,91–180 days,No Deposit,83,41,1,0,19716.85,8810.85,360.0,2472.85,4,Oct
+Resort hotel,2016-10-01,10,Offline agent / tour operator,0–7 days,No Deposit,24,1,1,1,3262.9,92.0,92.0,46.0,1,Oct
+Resort hotel,2016-10-01,10,Offline agent / tour operator,181+ days,No Deposit,54,14,1,1,23348.27,6725.32,558.6,874.76,5,Oct
+Resort hotel,2016-10-01,10,Offline agent / tour operator,31–90 days,No Deposit,64,4,0,0,14208.88,718.52,0.0,223.88,3,Oct
+Resort hotel,2016-10-01,10,Offline agent / tour operator,8–30 days,No Deposit,32,3,2,2,5010.57,218.0,80.0,126.0,2,Oct
+Resort hotel,2016-10-01,10,Offline agent / tour operator,91–180 days,No Deposit,51,2,0,0,15990.01,368.0,0.0,92.0,4,Oct
+Resort hotel,2016-10-01,10,Offline agent / tour operator,91–180 days,Non Refund,16,16,0,0,3328.0,3328.0,0.0,832.0,4,Oct
+Resort hotel,2016-10-01,10,Online travel agent,0–7 days,No Deposit,117,9,9,1,15158.44,865.4,865.4,695.4,1,Oct
+Resort hotel,2016-10-01,10,Online travel agent,181+ days,No Deposit,95,62,1,1,45790.33,32626.82,991.9,4712.74,5,Oct
+Resort hotel,2016-10-01,10,Online travel agent,31–90 days,No Deposit,211,93,4,2,73365.01,32446.32,1137.36,7377.53,3,Oct
+Resort hotel,2016-10-01,10,Online travel agent,8–30 days,No Deposit,121,38,2,0,33656.89,12161.34,390.0,3598.27,2,Oct
+Resort hotel,2016-10-01,10,Online travel agent,91–180 days,No Deposit,207,121,1,1,75519.01,38184.24,184.8,9415.98,4,Oct
+Resort hotel,2016-10-01,10,Other,0–7 days,No Deposit,4,0,0,0,12.0,0.0,0.0,0.0,1,Oct
+Resort hotel,2016-10-01,10,Other,31–90 days,No Deposit,1,1,1,0,0.0,0.0,0.0,0.0,3,Oct
+Resort hotel,2016-10-01,10,Other,8–30 days,No Deposit,4,2,1,0,0.0,0.0,0.0,0.0,2,Oct
+Resort hotel,2016-10-01,10,Other,91–180 days,No Deposit,3,2,0,0,0.0,0.0,0.0,0.0,4,Oct
+Resort hotel,2016-11-01,11,Corporate,0–7 days,No Deposit,77,5,5,0,3603.0,305.0,305.0,170.0,1,Nov
+Resort hotel,2016-11-01,11,Corporate,31–90 days,No Deposit,8,1,0,0,666.0,16.0,0.0,8.0,3,Nov
+Resort hotel,2016-11-01,11,Corporate,8–30 days,No Deposit,14,1,1,0,1148.5,35.0,35.0,35.0,2,Nov
+Resort hotel,2016-11-01,11,Direct,0–7 days,No Deposit,105,5,5,0,11458.88,299.0,299.0,291.0,1,Nov
+Resort hotel,2016-11-01,11,Direct,181+ days,No Deposit,1,0,0,0,365.0,0.0,0.0,0.0,5,Nov
+Resort hotel,2016-11-01,11,Direct,31–90 days,No Deposit,37,7,0,0,9753.69,1798.18,0.0,384.26,3,Nov
+Resort hotel,2016-11-01,11,Direct,8–30 days,No Deposit,33,3,2,0,8936.82,656.55,454.05,158.31,2,Nov
+Resort hotel,2016-11-01,11,Direct,91–180 days,No Deposit,4,0,0,0,1107.12,0.0,0.0,0.0,4,Nov
+Resort hotel,2016-11-01,11,Group,0–7 days,No Deposit,2,0,0,0,184.0,0.0,0.0,0.0,1,Nov
+Resort hotel,2016-11-01,11,Group,0–7 days,Refundable,1,0,0,0,68.0,0.0,0.0,0.0,1,Nov
+Resort hotel,2016-11-01,11,Group,181+ days,No Deposit,21,12,0,0,916.0,456.0,0.0,456.0,5,Nov
+Resort hotel,2016-11-01,11,Group,181+ days,Non Refund,50,50,0,0,4536.0,4536.0,0.0,1788.0,5,Nov
+Resort hotel,2016-11-01,11,Group,31–90 days,No Deposit,18,5,0,0,2679.5,592.0,0.0,264.0,3,Nov
+Resort hotel,2016-11-01,11,Group,8–30 days,No Deposit,28,4,0,0,2193.4,152.0,0.0,152.0,2,Nov
+Resort hotel,2016-11-01,11,Group,91–180 days,No Deposit,12,3,0,0,1648.0,408.0,0.0,102.0,4,Nov
+Resort hotel,2016-11-01,11,Offline agent / tour operator,0–7 days,No Deposit,33,0,0,0,3063.88,0.0,0.0,0.0,1,Nov
+Resort hotel,2016-11-01,11,Offline agent / tour operator,181+ days,No Deposit,4,1,0,0,977.01,188.51,0.0,26.93,5,Nov
+Resort hotel,2016-11-01,11,Offline agent / tour operator,31–90 days,No Deposit,85,0,0,0,22434.43,0.0,0.0,0.0,3,Nov
+Resort hotel,2016-11-01,11,Offline agent / tour operator,8–30 days,No Deposit,71,3,1,1,20838.07,718.0,462.0,130.0,2,Nov
+Resort hotel,2016-11-01,11,Offline agent / tour operator,91–180 days,No Deposit,10,0,0,0,5080.85,0.0,0.0,0.0,4,Nov
+Resort hotel,2016-11-01,11,Online travel agent,0–7 days,No Deposit,150,7,7,2,17750.2,941.98,941.98,464.83,1,Nov
+Resort hotel,2016-11-01,11,Online travel agent,181+ days,No Deposit,23,12,1,1,4855.84,2798.1,592.2,645.3,5,Nov
+Resort hotel,2016-11-01,11,Online travel agent,31–90 days,No Deposit,283,90,2,0,64170.85,18445.13,131.6,4582.01,3,Nov
+Resort hotel,2016-11-01,11,Online travel agent,8–30 days,No Deposit,142,25,4,1,26009.01,4012.72,268.0,1299.36,2,Nov
+Resort hotel,2016-11-01,11,Online travel agent,91–180 days,No Deposit,90,39,0,0,22553.68,8240.84,0.0,1806.56,4,Nov
+Resort hotel,2016-11-01,11,Other,0–7 days,No Deposit,6,0,0,0,125.0,0.0,0.0,0.0,1,Nov
+Resort hotel,2016-11-01,11,Other,31–90 days,No Deposit,4,1,0,0,105.0,0.0,0.0,0.0,3,Nov
+Resort hotel,2016-11-01,11,Other,8–30 days,No Deposit,3,1,1,0,0.0,0.0,0.0,0.0,2,Nov
+Resort hotel,2016-12-01,12,Corporate,0–7 days,No Deposit,56,3,3,0,2736.4,87.0,87.0,87.0,1,Dec
+Resort hotel,2016-12-01,12,Corporate,31–90 days,No Deposit,1,0,0,0,65.0,0.0,0.0,0.0,3,Dec
+Resort hotel,2016-12-01,12,Corporate,8–30 days,No Deposit,11,2,2,1,545.0,120.0,120.0,75.0,2,Dec
+Resort hotel,2016-12-01,12,Direct,0–7 days,No Deposit,97,4,4,0,9204.93,170.0,170.0,126.0,1,Dec
+Resort hotel,2016-12-01,12,Direct,181+ days,No Deposit,15,5,1,0,6276.36,2580.51,294.0,448.07,5,Dec
+Resort hotel,2016-12-01,12,Direct,31–90 days,No Deposit,49,10,1,0,19504.66,3966.98,300.0,1585.06,3,Dec
+Resort hotel,2016-12-01,12,Direct,8–30 days,No Deposit,38,10,4,1,6112.45,1559.96,426.96,727.48,2,Dec
+Resort hotel,2016-12-01,12,Direct,91–180 days,No Deposit,32,4,1,0,17316.29,2480.4,750.0,369.32,4,Dec
+Resort hotel,2016-12-01,12,Group,0–7 days,No Deposit,10,1,1,0,1904.1,126.0,126.0,42.0,1,Dec
+Resort hotel,2016-12-01,12,Group,181+ days,No Deposit,26,9,0,0,9416.25,4068.0,0.0,1356.0,5,Dec
+Resort hotel,2016-12-01,12,Group,181+ days,Non Refund,30,30,0,0,6480.0,6480.0,0.0,2160.0,5,Dec
+Resort hotel,2016-12-01,12,Group,31–90 days,No Deposit,52,2,1,0,19893.2,813.2,680.0,373.3,3,Dec
+Resort hotel,2016-12-01,12,Group,8–30 days,No Deposit,74,19,16,0,16516.35,4884.75,3900.0,1628.25,2,Dec
+Resort hotel,2016-12-01,12,Group,91–180 days,No Deposit,31,11,0,0,3732.0,704.0,0.0,704.0,4,Dec
+Resort hotel,2016-12-01,12,Offline agent / tour operator,0–7 days,No Deposit,29,3,3,0,4397.04,835.6,835.6,131.8,1,Dec
+Resort hotel,2016-12-01,12,Offline agent / tour operator,181+ days,No Deposit,10,4,0,0,2567.01,963.07,0.0,279.01,5,Dec
+Resort hotel,2016-12-01,12,Offline agent / tour operator,31–90 days,No Deposit,70,7,2,2,27373.51,1497.6,108.0,543.6,3,Dec
+Resort hotel,2016-12-01,12,Offline agent / tour operator,8–30 days,No Deposit,20,1,1,1,5277.5,384.0,384.0,96.0,2,Dec
+Resort hotel,2016-12-01,12,Offline agent / tour operator,91–180 days,No Deposit,17,2,1,0,8378.42,160.2,122.4,68.4,4,Dec
+Resort hotel,2016-12-01,12,Online travel agent,0–7 days,No Deposit,140,7,7,1,16319.91,993.0,993.0,413.25,1,Dec
+Resort hotel,2016-12-01,12,Online travel agent,181+ days,No Deposit,71,49,1,0,33629.99,23855.32,152.0,3869.43,5,Dec
+Resort hotel,2016-12-01,12,Online travel agent,31–90 days,No Deposit,202,63,4,2,50696.64,14179.9,685.28,4532.48,3,Dec
+Resort hotel,2016-12-01,12,Online travel agent,8–30 days,No Deposit,116,22,5,2,21347.32,4502.49,804.2,1450.58,2,Dec
+Resort hotel,2016-12-01,12,Online travel agent,91–180 days,No Deposit,131,56,0,0,48040.03,18072.49,0.0,4051.51,4,Dec
+Resort hotel,2016-12-01,12,Other,0–7 days,No Deposit,9,0,0,0,215.5,0.0,0.0,0.0,1,Dec
+Resort hotel,2016-12-01,12,Other,31–90 days,No Deposit,6,1,0,0,14.0,0.0,0.0,0.0,3,Dec
+Resort hotel,2016-12-01,12,Other,8–30 days,No Deposit,9,1,1,0,12.0,0.0,0.0,0.0,2,Dec
+Resort hotel,2016-12-01,12,Other,91–180 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,4,Dec
+Resort hotel,2017-01-01,1,Corporate,0–7 days,No Deposit,92,9,9,2,4740.6,494.0,494.0,319.0,1,Jan
+Resort hotel,2017-01-01,1,Corporate,31–90 days,No Deposit,1,0,0,0,42.0,0.0,0.0,0.0,3,Jan
+Resort hotel,2017-01-01,1,Corporate,8–30 days,No Deposit,15,1,1,0,898.0,35.0,35.0,35.0,2,Jan
+Resort hotel,2017-01-01,1,Direct,0–7 days,No Deposit,233,8,8,1,22663.19,398.0,398.0,275.0,1,Jan
+Resort hotel,2017-01-01,1,Direct,181+ days,No Deposit,3,1,0,0,472.86,200.88,0.0,50.22,5,Jan
+Resort hotel,2017-01-01,1,Direct,31–90 days,No Deposit,29,5,1,0,7674.21,1358.54,108.54,311.47,3,Jan
+Resort hotel,2017-01-01,1,Direct,8–30 days,No Deposit,20,3,1,0,3393.84,804.84,172.8,140.46,2,Jan
+Resort hotel,2017-01-01,1,Direct,91–180 days,No Deposit,9,2,0,0,2238.98,307.04,0.0,81.82,4,Jan
+Resort hotel,2017-01-01,1,Group,0–7 days,No Deposit,37,4,4,0,2783.0,335.0,335.0,170.0,1,Jan
+Resort hotel,2017-01-01,1,Group,0–7 days,Non Refund,2,0,0,0,72.0,0.0,0.0,0.0,1,Jan
+Resort hotel,2017-01-01,1,Group,181+ days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,5,Jan
+Resort hotel,2017-01-01,1,Group,31–90 days,No Deposit,105,12,6,1,16805.59,1925.0,935.0,660.0,3,Jan
+Resort hotel,2017-01-01,1,Group,8–30 days,No Deposit,14,4,2,0,1617.0,600.0,270.0,200.0,2,Jan
+Resort hotel,2017-01-01,1,Group,8–30 days,Non Refund,7,2,1,0,263.0,68.0,32.0,68.0,2,Jan
+Resort hotel,2017-01-01,1,Group,91–180 days,No Deposit,8,0,0,0,3114.4,0.0,0.0,0.0,4,Jan
+Resort hotel,2017-01-01,1,Offline agent / tour operator,0–7 days,No Deposit,53,1,1,0,4980.25,41.0,41.0,41.0,1,Jan
+Resort hotel,2017-01-01,1,Offline agent / tour operator,181+ days,No Deposit,3,1,0,0,2888.0,1428.0,0.0,25.5,5,Jan
+Resort hotel,2017-01-01,1,Offline agent / tour operator,31–90 days,No Deposit,13,0,0,0,4036.21,0.0,0.0,0.0,3,Jan
+Resort hotel,2017-01-01,1,Offline agent / tour operator,8–30 days,No Deposit,27,3,0,0,6697.38,819.6,0.0,161.4,2,Jan
+Resort hotel,2017-01-01,1,Offline agent / tour operator,91–180 days,No Deposit,8,0,0,0,3106.3,0.0,0.0,0.0,4,Jan
+Resort hotel,2017-01-01,1,Online travel agent,0–7 days,No Deposit,222,7,7,2,23987.84,791.0,791.0,393.0,1,Jan
+Resort hotel,2017-01-01,1,Online travel agent,181+ days,No Deposit,19,9,0,0,4729.0,2263.8,0.0,434.4,5,Jan
+Resort hotel,2017-01-01,1,Online travel agent,31–90 days,No Deposit,153,64,4,2,37843.93,16174.66,955.16,3331.33,3,Jan
+Resort hotel,2017-01-01,1,Online travel agent,8–30 days,No Deposit,137,32,8,0,25604.23,5228.53,986.1,2104.48,2,Jan
+Resort hotel,2017-01-01,1,Online travel agent,91–180 days,No Deposit,73,35,2,1,22984.17,10908.54,614.4,1890.36,4,Jan
+Resort hotel,2017-01-01,1,Other,0–7 days,No Deposit,8,2,2,0,0.0,0.0,0.0,0.0,1,Jan
+Resort hotel,2017-01-01,1,Other,8–30 days,No Deposit,1,1,1,0,0.0,0.0,0.0,0.0,2,Jan
+Resort hotel,2017-02-01,2,Corporate,0–7 days,No Deposit,72,7,7,3,4244.49,355.0,355.0,250.0,1,Feb
+Resort hotel,2017-02-01,2,Corporate,31–90 days,No Deposit,63,25,1,0,9311.02,3247.0,35.0,1049.0,3,Feb
+Resort hotel,2017-02-01,2,Corporate,8–30 days,No Deposit,52,7,6,2,5417.21,728.0,608.0,317.0,2,Feb
+Resort hotel,2017-02-01,2,Direct,0–7 days,No Deposit,229,11,11,3,21904.84,891.0,891.0,541.0,1,Feb
+Resort hotel,2017-02-01,2,Direct,181+ days,No Deposit,4,1,0,0,2136.2,279.0,0.0,55.8,5,Feb
+Resort hotel,2017-02-01,2,Direct,31–90 days,No Deposit,34,15,5,2,7251.71,2934.07,1052.0,934.39,3,Feb
+Resort hotel,2017-02-01,2,Direct,8–30 days,No Deposit,60,8,3,0,11616.68,1566.0,582.0,486.52,2,Feb
+Resort hotel,2017-02-01,2,Direct,91–180 days,No Deposit,6,1,0,0,1819.72,305.1,0.0,101.7,4,Feb
+Resort hotel,2017-02-01,2,Group,0–7 days,No Deposit,15,8,8,0,2000.0,1128.0,1128.0,276.0,1,Feb
+Resort hotel,2017-02-01,2,Group,181+ days,No Deposit,5,0,0,0,1188.0,0.0,0.0,0.0,5,Feb
+Resort hotel,2017-02-01,2,Group,181+ days,Non Refund,29,29,0,0,3104.0,3104.0,0.0,1552.0,5,Feb
+Resort hotel,2017-02-01,2,Group,31–90 days,No Deposit,1,0,0,0,120.0,0.0,0.0,0.0,3,Feb
+Resort hotel,2017-02-01,2,Group,31–90 days,Non Refund,25,25,0,0,1750.0,1750.0,0.0,875.0,3,Feb
+Resort hotel,2017-02-01,2,Group,8–30 days,No Deposit,50,13,13,0,7256.0,1196.0,1196.0,598.0,2,Feb
+Resort hotel,2017-02-01,2,Group,91–180 days,No Deposit,32,0,0,0,8048.0,0.0,0.0,0.0,4,Feb
+Resort hotel,2017-02-01,2,Offline agent / tour operator,0–7 days,No Deposit,45,2,2,1,5427.68,398.95,398.95,93.85,1,Feb
+Resort hotel,2017-02-01,2,Offline agent / tour operator,181+ days,No Deposit,12,3,1,1,8076.87,677.97,238.77,120.51,5,Feb
+Resort hotel,2017-02-01,2,Offline agent / tour operator,31–90 days,No Deposit,29,6,2,2,9950.89,1247.0,504.0,281.0,3,Feb
+Resort hotel,2017-02-01,2,Offline agent / tour operator,8–30 days,No Deposit,62,6,0,0,17074.52,1518.5,0.0,302.0,2,Feb
+Resort hotel,2017-02-01,2,Offline agent / tour operator,91–180 days,No Deposit,25,3,1,0,14493.55,1787.8,630.0,108.8,4,Feb
+Resort hotel,2017-02-01,2,Online travel agent,0–7 days,No Deposit,181,14,14,2,18444.25,1398.0,1398.0,734.2,1,Feb
+Resort hotel,2017-02-01,2,Online travel agent,181+ days,No Deposit,28,16,2,1,11620.15,8047.88,814.4,948.44,5,Feb
+Resort hotel,2017-02-01,2,Online travel agent,31–90 days,No Deposit,203,82,5,3,46058.98,17709.9,852.0,4670.4,3,Feb
+Resort hotel,2017-02-01,2,Online travel agent,8–30 days,No Deposit,212,61,9,3,38044.68,11959.22,2539.04,3951.6,2,Feb
+Resort hotel,2017-02-01,2,Online travel agent,91–180 days,No Deposit,92,42,4,4,30723.48,11535.91,572.4,2240.92,4,Feb
+Resort hotel,2017-02-01,2,Other,0–7 days,No Deposit,2,1,1,1,0.0,0.0,0.0,0.0,1,Feb
+Resort hotel,2017-02-01,2,Other,31–90 days,No Deposit,1,1,0,0,0.0,0.0,0.0,0.0,3,Feb
+Resort hotel,2017-02-01,2,Other,8–30 days,No Deposit,2,0,0,0,254.0,0.0,0.0,0.0,2,Feb
+Resort hotel,2017-02-01,2,Other,91–180 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,4,Feb
+Resort hotel,2017-03-01,3,Corporate,0–7 days,No Deposit,90,5,5,0,5456.0,205.0,205.0,205.0,1,Mar
+Resort hotel,2017-03-01,3,Corporate,31–90 days,No Deposit,6,0,0,0,487.0,0.0,0.0,0.0,3,Mar
+Resort hotel,2017-03-01,3,Corporate,8–30 days,No Deposit,39,1,1,0,13135.5,48.0,48.0,48.0,2,Mar
+Resort hotel,2017-03-01,3,Corporate,91–180 days,No Deposit,21,5,0,0,2535.0,600.0,0.0,200.0,4,Mar
+Resort hotel,2017-03-01,3,Direct,0–7 days,No Deposit,125,8,8,1,13681.09,338.0,338.0,338.0,1,Mar
+Resort hotel,2017-03-01,3,Direct,181+ days,No Deposit,4,3,2,1,978.2,335.6,272.3,144.4,5,Mar
+Resort hotel,2017-03-01,3,Direct,31–90 days,No Deposit,35,4,0,0,11237.31,1550.81,0.0,367.37,3,Mar
+Resort hotel,2017-03-01,3,Direct,8–30 days,No Deposit,67,13,4,1,19627.37,4983.1,715.1,1085.7,2,Mar
+Resort hotel,2017-03-01,3,Direct,91–180 days,No Deposit,21,4,0,0,5262.97,1095.6,0.0,240.6,4,Mar
+Resort hotel,2017-03-01,3,Group,0–7 days,No Deposit,91,0,0,0,13799.78,0.0,0.0,0.0,1,Mar
+Resort hotel,2017-03-01,3,Group,181+ days,No Deposit,121,52,0,0,67533.53,36633.4,0.0,2544.14,5,Mar
+Resort hotel,2017-03-01,3,Group,181+ days,Non Refund,16,16,0,0,960.0,960.0,0.0,480.0,5,Mar
+Resort hotel,2017-03-01,3,Group,31–90 days,No Deposit,50,14,2,0,32250.85,8835.0,476.0,688.2,3,Mar
+Resort hotel,2017-03-01,3,Group,31–90 days,Non Refund,27,27,0,0,3726.0,3726.0,0.0,1242.0,3,Mar
+Resort hotel,2017-03-01,3,Group,8–30 days,No Deposit,19,12,8,5,7155.0,4155.0,927.0,585.0,2,Mar
+Resort hotel,2017-03-01,3,Group,91–180 days,No Deposit,104,25,0,0,42989.95,17501.0,0.0,1177.8,4,Mar
+Resort hotel,2017-03-01,3,Group,91–180 days,Non Refund,51,51,0,0,6729.95,6729.95,0.0,3243.65,4,Mar
+Resort hotel,2017-03-01,3,Offline agent / tour operator,0–7 days,No Deposit,25,2,2,2,2069.0,158.0,158.0,62.0,1,Mar
+Resort hotel,2017-03-01,3,Offline agent / tour operator,181+ days,No Deposit,16,2,0,0,5495.1,446.4,0.0,111.6,5,Mar
+Resort hotel,2017-03-01,3,Offline agent / tour operator,31–90 days,No Deposit,47,1,0,0,18101.21,265.65,0.0,37.95,3,Mar
+Resort hotel,2017-03-01,3,Offline agent / tour operator,8–30 days,No Deposit,28,5,3,1,7022.61,655.0,501.0,217.0,2,Mar
+Resort hotel,2017-03-01,3,Offline agent / tour operator,91–180 days,No Deposit,35,2,0,0,25193.65,1586.4,0.0,105.9,4,Mar
+Resort hotel,2017-03-01,3,Online travel agent,0–7 days,No Deposit,95,4,4,1,13951.6,423.2,423.2,273.2,1,Mar
+Resort hotel,2017-03-01,3,Online travel agent,181+ days,No Deposit,78,32,4,1,26430.7,16328.34,1908.0,1662.28,5,Mar
+Resort hotel,2017-03-01,3,Online travel agent,31–90 days,No Deposit,116,33,1,0,38605.52,12011.99,481.0,2629.29,3,Mar
+Resort hotel,2017-03-01,3,Online travel agent,8–30 days,No Deposit,113,34,6,2,25346.26,6886.84,1095.84,2521.64,2,Mar
+Resort hotel,2017-03-01,3,Online travel agent,91–180 days,No Deposit,100,38,3,1,26230.09,10732.3,659.79,2115.31,4,Mar
+Resort hotel,2017-03-01,3,Other,0–7 days,No Deposit,4,1,1,0,0.0,0.0,0.0,0.0,1,Mar
+Resort hotel,2017-03-01,3,Other,31–90 days,No Deposit,2,0,0,0,0.0,0.0,0.0,0.0,3,Mar
+Resort hotel,2017-03-01,3,Other,8–30 days,No Deposit,4,0,0,0,0.0,0.0,0.0,0.0,2,Mar
+Resort hotel,2017-04-01,4,Corporate,0–7 days,No Deposit,50,2,2,1,3782.98,150.0,150.0,97.5,1,Apr
+Resort hotel,2017-04-01,4,Corporate,0–7 days,Non Refund,5,5,5,0,900.0,900.0,900.0,500.0,1,Apr
+Resort hotel,2017-04-01,4,Corporate,31–90 days,No Deposit,7,0,0,0,3130.0,0.0,0.0,0.0,3,Apr
+Resort hotel,2017-04-01,4,Corporate,8–30 days,No Deposit,27,4,3,0,2254.5,335.0,245.0,190.0,2,Apr
+Resort hotel,2017-04-01,4,Corporate,8–30 days,Non Refund,13,13,13,0,1170.0,1170.0,1170.0,585.0,2,Apr
+Resort hotel,2017-04-01,4,Direct,0–7 days,No Deposit,89,4,4,0,19086.49,1097.0,1097.0,550.0,1,Apr
+Resort hotel,2017-04-01,4,Direct,181+ days,No Deposit,18,7,0,0,8981.05,3177.28,0.0,541.52,5,Apr
+Resort hotel,2017-04-01,4,Direct,31–90 days,No Deposit,67,7,1,0,36095.43,4858.57,1445.5,900.91,3,Apr
+Resort hotel,2017-04-01,4,Direct,8–30 days,No Deposit,27,3,2,0,10834.65,1753.5,1267.5,391.5,2,Apr
+Resort hotel,2017-04-01,4,Direct,8–30 days,Refundable,1,1,1,0,1039.5,1039.5,1039.5,115.5,2,Apr
+Resort hotel,2017-04-01,4,Direct,91–180 days,No Deposit,22,2,0,0,11167.42,778.8,0.0,141.6,4,Apr
+Resort hotel,2017-04-01,4,Group,0–7 days,No Deposit,3,1,1,0,922.0,78.0,78.0,26.0,1,Apr
+Resort hotel,2017-04-01,4,Group,181+ days,No Deposit,159,48,2,0,80104.61,24900.11,465.0,4067.73,5,Apr
+Resort hotel,2017-04-01,4,Group,31–90 days,No Deposit,41,2,1,1,21035.0,414.0,74.0,159.0,3,Apr
+Resort hotel,2017-04-01,4,Group,8–30 days,No Deposit,15,3,0,0,8631.94,2436.0,0.0,348.0,2,Apr
+Resort hotel,2017-04-01,4,Group,91–180 days,No Deposit,137,18,1,1,45271.21,6069.0,60.0,1407.0,4,Apr
+Resort hotel,2017-04-01,4,Group,91–180 days,Non Refund,28,28,0,0,16135.0,16135.0,0.0,2305.0,4,Apr
+Resort hotel,2017-04-01,4,Offline agent / tour operator,0–7 days,No Deposit,20,0,0,0,4366.35,0.0,0.0,0.0,1,Apr
+Resort hotel,2017-04-01,4,Offline agent / tour operator,181+ days,No Deposit,16,3,0,0,5909.65,1301.55,0.0,158.25,5,Apr
+Resort hotel,2017-04-01,4,Offline agent / tour operator,31–90 days,No Deposit,68,18,1,0,22399.13,6749.77,286.65,1247.11,3,Apr
+Resort hotel,2017-04-01,4,Offline agent / tour operator,8–30 days,No Deposit,28,2,1,1,8720.21,672.0,252.0,123.0,2,Apr
+Resort hotel,2017-04-01,4,Offline agent / tour operator,91–180 days,No Deposit,49,6,1,0,16080.51,2319.69,503.04,452.39,4,Apr
+Resort hotel,2017-04-01,4,Online travel agent,0–7 days,No Deposit,110,7,7,1,22539.16,2451.99,2451.99,847.33,1,Apr
+Resort hotel,2017-04-01,4,Online travel agent,181+ days,No Deposit,135,88,2,0,56010.56,37932.27,1408.47,7031.25,5,Apr
+Resort hotel,2017-04-01,4,Online travel agent,31–90 days,No Deposit,266,119,5,1,104405.66,53337.98,2555.77,12776.21,3,Apr
+Resort hotel,2017-04-01,4,Online travel agent,8–30 days,No Deposit,151,39,5,1,57217.94,14945.01,1121.0,4949.42,2,Apr
+Resort hotel,2017-04-01,4,Online travel agent,91–180 days,No Deposit,174,103,1,0,81532.82,52298.1,919.03,9508.7,4,Apr
+Resort hotel,2017-04-01,4,Online travel agent,91–180 days,Refundable,1,1,1,0,433.44,433.44,433.44,108.36,4,Apr
+Resort hotel,2017-04-01,4,Other,0–7 days,No Deposit,6,0,0,0,0.0,0.0,0.0,0.0,1,Apr
+Resort hotel,2017-04-01,4,Other,181+ days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,5,Apr
+Resort hotel,2017-04-01,4,Other,8–30 days,No Deposit,5,3,1,0,0.0,0.0,0.0,0.0,2,Apr
+Resort hotel,2017-05-01,5,Corporate,0–7 days,No Deposit,32,1,1,0,2269.0,95.0,95.0,95.0,1,May
+Resort hotel,2017-05-01,5,Corporate,31–90 days,No Deposit,15,9,9,1,1301.0,920.0,920.0,460.0,3,May
+Resort hotel,2017-05-01,5,Corporate,8–30 days,No Deposit,18,3,2,1,1579.0,159.0,90.0,159.0,2,May
+Resort hotel,2017-05-01,5,Direct,0–7 days,No Deposit,86,4,4,2,16293.59,1225.0,1225.0,445.0,1,May
+Resort hotel,2017-05-01,5,Direct,181+ days,No Deposit,15,8,0,0,10007.46,5720.71,0.0,726.13,5,May
+Resort hotel,2017-05-01,5,Direct,31–90 days,No Deposit,34,5,1,0,24334.45,2823.51,418.0,739.17,3,May
+Resort hotel,2017-05-01,5,Direct,8–30 days,No Deposit,27,4,3,1,16888.65,2403.76,1833.76,566.77,2,May
+Resort hotel,2017-05-01,5,Direct,91–180 days,No Deposit,33,8,2,0,23516.95,5663.99,1578.0,783.57,4,May
+Resort hotel,2017-05-01,5,Group,181+ days,No Deposit,137,25,1,0,36377.85,6689.0,560.0,2051.0,5,May
+Resort hotel,2017-05-01,5,Group,181+ days,Non Refund,51,51,0,0,17319.0,17319.0,0.0,3619.5,5,May
+Resort hotel,2017-05-01,5,Group,181+ days,Refundable,1,1,0,0,180.0,180.0,0.0,60.0,5,May
+Resort hotel,2017-05-01,5,Group,31–90 days,No Deposit,2,0,0,0,372.0,0.0,0.0,0.0,3,May
+Resort hotel,2017-05-01,5,Group,31–90 days,Non Refund,8,8,0,0,10560.0,10560.0,0.0,880.0,3,May
+Resort hotel,2017-05-01,5,Group,8–30 days,No Deposit,1,0,0,0,434.0,0.0,0.0,0.0,2,May
+Resort hotel,2017-05-01,5,Group,91–180 days,No Deposit,40,8,0,0,19373.99,2500.0,0.0,356.0,4,May
+Resort hotel,2017-05-01,5,Group,91–180 days,Refundable,3,3,0,0,819.0,819.0,0.0,117.0,4,May
+Resort hotel,2017-05-01,5,Offline agent / tour operator,0–7 days,No Deposit,24,6,6,1,2201.65,340.0,340.0,340.0,1,May
+Resort hotel,2017-05-01,5,Offline agent / tour operator,181+ days,No Deposit,156,34,1,1,81086.95,13625.21,413.7,2043.25,5,May
+Resort hotel,2017-05-01,5,Offline agent / tour operator,181+ days,Refundable,1,1,1,0,1004.64,1004.64,1004.64,71.76,5,May
+Resort hotel,2017-05-01,5,Offline agent / tour operator,31–90 days,No Deposit,36,2,0,0,12813.43,476.0,0.0,87.5,3,May
+Resort hotel,2017-05-01,5,Offline agent / tour operator,8–30 days,No Deposit,24,3,2,2,3839.5,1184.0,669.5,178.0,2,May
+Resort hotel,2017-05-01,5,Offline agent / tour operator,91–180 days,No Deposit,153,13,1,1,55293.94,2588.3,551.95,600.85,4,May
+Resort hotel,2017-05-01,5,Online travel agent,0–7 days,No Deposit,157,11,11,2,30368.61,3219.0,3219.0,1217.5,1,May
+Resort hotel,2017-05-01,5,Online travel agent,181+ days,No Deposit,202,124,4,4,92912.25,61865.35,2719.8,10656.34,5,May
+Resort hotel,2017-05-01,5,Online travel agent,181+ days,Non Refund,1,1,0,0,400.5,400.5,0.0,80.1,5,May
+Resort hotel,2017-05-01,5,Online travel agent,181+ days,Refundable,1,1,1,0,304.0,304.0,304.0,76.0,5,May
+Resort hotel,2017-05-01,5,Online travel agent,31–90 days,No Deposit,183,84,3,1,90589.35,48176.0,1612.8,10941.41,3,May
+Resort hotel,2017-05-01,5,Online travel agent,31–90 days,Refundable,1,1,1,0,1424.97,1424.97,1424.97,158.33,3,May
+Resort hotel,2017-05-01,5,Online travel agent,8–30 days,No Deposit,131,42,8,0,50850.91,18539.44,1735.61,4549.03,2,May
+Resort hotel,2017-05-01,5,Online travel agent,91–180 days,No Deposit,166,82,0,0,91719.14,41312.8,0.0,9201.09,4,May
+Resort hotel,2017-05-01,5,Other,0–7 days,No Deposit,3,0,0,0,0.0,0.0,0.0,0.0,1,May
+Resort hotel,2017-05-01,5,Other,31–90 days,No Deposit,1,1,1,0,0.0,0.0,0.0,0.0,3,May
+Resort hotel,2017-05-01,5,Other,8–30 days,No Deposit,4,1,1,0,0.0,0.0,0.0,0.0,2,May
+Resort hotel,2017-06-01,6,Corporate,0–7 days,No Deposit,37,1,1,0,4540.75,75.0,75.0,75.0,1,Jun
+Resort hotel,2017-06-01,6,Corporate,31–90 days,No Deposit,31,20,0,0,12118.29,10277.3,0.0,1659.3,3,Jun
+Resort hotel,2017-06-01,6,Corporate,8–30 days,No Deposit,17,6,2,1,2964.01,1820.01,835.0,532.67,2,Jun
+Resort hotel,2017-06-01,6,Corporate,91–180 days,No Deposit,1,0,0,0,217.0,0.0,0.0,0.0,4,Jun
+Resort hotel,2017-06-01,6,Direct,0–7 days,No Deposit,88,6,6,1,22667.24,1598.7,1598.7,605.7,1,Jun
+Resort hotel,2017-06-01,6,Direct,181+ days,No Deposit,49,12,0,0,42763.91,9411.68,0.0,1505.58,5,Jun
+Resort hotel,2017-06-01,6,Direct,31–90 days,No Deposit,22,1,0,0,18576.94,2177.0,0.0,311.0,3,Jun
+Resort hotel,2017-06-01,6,Direct,8–30 days,No Deposit,42,11,1,0,20827.01,5370.0,60.0,1392.0,2,Jun
+Resort hotel,2017-06-01,6,Direct,91–180 days,No Deposit,54,11,4,0,59048.28,10582.7,3110.8,1743.1,4,Jun
+Resort hotel,2017-06-01,6,Group,181+ days,No Deposit,25,0,0,0,10584.0,0.0,0.0,0.0,5,Jun
+Resort hotel,2017-06-01,6,Group,181+ days,Non Refund,39,39,0,0,17260.0,17260.0,0.0,2876.0,5,Jun
+Resort hotel,2017-06-01,6,Offline agent / tour operator,0–7 days,No Deposit,9,1,1,0,2391.35,107.95,107.95,107.95,1,Jun
+Resort hotel,2017-06-01,6,Offline agent / tour operator,181+ days,No Deposit,218,58,3,0,155390.33,38613.22,1712.4,4650.02,5,Jun
+Resort hotel,2017-06-01,6,Offline agent / tour operator,181+ days,Refundable,1,1,1,0,423.5,423.5,423.5,84.7,5,Jun
+Resort hotel,2017-06-01,6,Offline agent / tour operator,31–90 days,No Deposit,33,7,2,0,27062.65,5869.29,1479.99,827.17,3,Jun
+Resort hotel,2017-06-01,6,Offline agent / tour operator,8–30 days,No Deposit,27,3,2,1,7528.07,297.0,161.0,297.0,2,Jun
+Resort hotel,2017-06-01,6,Offline agent / tour operator,91–180 days,No Deposit,77,27,2,0,34490.86,7574.1,793.8,1689.25,4,Jun
+Resort hotel,2017-06-01,6,Online travel agent,0–7 days,No Deposit,86,17,17,2,21682.75,3448.0,3448.0,2134.0,1,Jun
+Resort hotel,2017-06-01,6,Online travel agent,181+ days,No Deposit,313,185,7,2,226216.24,138941.06,4262.4,19790.75,5,Jun
+Resort hotel,2017-06-01,6,Online travel agent,31–90 days,No Deposit,124,59,3,2,85979.75,42482.2,1218.0,10614.21,3,Jun
+Resort hotel,2017-06-01,6,Online travel agent,8–30 days,No Deposit,107,41,5,1,47873.11,18092.81,1749.6,6011.89,2,Jun
+Resort hotel,2017-06-01,6,Online travel agent,91–180 days,No Deposit,262,124,4,0,187371.01,88683.71,3483.4,18051.79,4,Jun
+Resort hotel,2017-06-01,6,Other,0–7 days,No Deposit,9,1,1,0,32.0,0.0,0.0,0.0,1,Jun
+Resort hotel,2017-06-01,6,Other,8–30 days,No Deposit,1,0,0,0,0.0,0.0,0.0,0.0,2,Jun
+Resort hotel,2017-07-01,7,Corporate,0–7 days,No Deposit,11,2,2,0,1757.4,239.4,239.4,239.4,1,Jul
+Resort hotel,2017-07-01,7,Corporate,31–90 days,No Deposit,26,24,0,0,20686.0,19876.0,0.0,2750.0,3,Jul
+Resort hotel,2017-07-01,7,Corporate,8–30 days,No Deposit,16,8,7,1,5080.6,3527.6,3257.6,1121.2,2,Jul
+Resort hotel,2017-07-01,7,Direct,0–7 days,No Deposit,80,13,13,0,27260.12,3345.65,3345.65,2050.65,1,Jul
+Resort hotel,2017-07-01,7,Direct,181+ days,No Deposit,63,17,0,0,76078.25,21105.78,0.0,3222.29,5,Jul
+Resort hotel,2017-07-01,7,Direct,31–90 days,No Deposit,47,17,1,0,61824.07,19995.0,909.0,3961.5,3,Jul
+Resort hotel,2017-07-01,7,Direct,8–30 days,No Deposit,41,13,5,0,41015.31,8887.04,2642.14,2774.18,2,Jul
+Resort hotel,2017-07-01,7,Direct,91–180 days,No Deposit,108,30,4,1,126850.51,33113.66,3812.99,5770.24,4,Jul
+Resort hotel,2017-07-01,7,Group,181+ days,No Deposit,5,0,0,0,1001.16,0.0,0.0,0.0,5,Jul
+Resort hotel,2017-07-01,7,Offline agent / tour operator,0–7 days,No Deposit,1,0,0,0,129.0,0.0,0.0,0.0,1,Jul
+Resort hotel,2017-07-01,7,Offline agent / tour operator,181+ days,No Deposit,89,14,2,1,86696.97,13794.52,1217.45,1695.67,5,Jul
+Resort hotel,2017-07-01,7,Offline agent / tour operator,31–90 days,No Deposit,18,2,0,0,23480.47,1165.0,0.0,233.0,3,Jul
+Resort hotel,2017-07-01,7,Offline agent / tour operator,8–30 days,No Deposit,11,2,1,0,9176.22,1579.35,1456.35,331.05,2,Jul
+Resort hotel,2017-07-01,7,Offline agent / tour operator,91–180 days,No Deposit,112,20,1,1,107704.14,17311.08,943.25,2891.94,4,Jul
+Resort hotel,2017-07-01,7,Online travel agent,0–7 days,No Deposit,134,13,13,1,55528.13,4807.39,4807.39,2201.53,1,Jul
+Resort hotel,2017-07-01,7,Online travel agent,0–7 days,Non Refund,1,0,0,0,245.0,0.0,0.0,0.0,1,Jul
+Resort hotel,2017-07-01,7,Online travel agent,181+ days,No Deposit,321,190,2,1,389122.01,251047.41,2724.01,33878.49,5,Jul
+Resort hotel,2017-07-01,7,Online travel agent,31–90 days,No Deposit,147,72,2,1,144940.9,78667.52,3143.98,16228.87,3,Jul
+Resort hotel,2017-07-01,7,Online travel agent,31–90 days,Refundable,1,1,1,0,540.0,540.0,540.0,180.0,3,Jul
+Resort hotel,2017-07-01,7,Online travel agent,8–30 days,No Deposit,133,44,5,3,109575.42,44938.83,3531.0,10116.65,2,Jul
+Resort hotel,2017-07-01,7,Online travel agent,91–180 days,No Deposit,373,176,0,0,387385.48,198494.6,0.0,34518.09,4,Jul
+Resort hotel,2017-07-01,7,Other,0–7 days,No Deposit,1,1,1,0,0.0,0.0,0.0,0.0,1,Jul
+Resort hotel,2017-07-01,7,Other,31–90 days,No Deposit,3,1,1,0,831.53,0.0,0.0,0.0,3,Jul
+Resort hotel,2017-07-01,7,Other,8–30 days,No Deposit,2,0,0,0,28.0,0.0,0.0,0.0,2,Jul
+Resort hotel,2017-08-01,8,Corporate,0–7 days,No Deposit,7,0,0,0,817.0,0.0,0.0,0.0,1,Aug
+Resort hotel,2017-08-01,8,Corporate,31–90 days,No Deposit,5,1,1,0,1406.99,135.0,135.0,135.0,3,Aug
+Resort hotel,2017-08-01,8,Corporate,8–30 days,No Deposit,2,1,1,0,1248.0,1113.0,1113.0,159.0,2,Aug
+Resort hotel,2017-08-01,8,Direct,0–7 days,No Deposit,74,9,9,0,27656.87,2839.24,2839.24,1738.58,1,Aug
+Resort hotel,2017-08-01,8,Direct,181+ days,No Deposit,84,17,0,0,122244.42,24408.07,0.0,3258.31,5,Aug
+Resort hotel,2017-08-01,8,Direct,31–90 days,No Deposit,46,11,1,1,67765.99,12830.78,555.0,3003.53,3,Aug
+Resort hotel,2017-08-01,8,Direct,8–30 days,No Deposit,44,10,6,2,41297.53,8456.78,4055.5,2396.38,2,Aug
+Resort hotel,2017-08-01,8,Direct,91–180 days,No Deposit,59,13,0,0,83379.46,16640.4,0.0,3256.46,4,Aug
+Resort hotel,2017-08-01,8,Offline agent / tour operator,0–7 days,No Deposit,9,1,1,0,5674.76,1281.91,1281.91,183.13,1,Aug
+Resort hotel,2017-08-01,8,Offline agent / tour operator,181+ days,No Deposit,133,22,3,2,131508.48,23270.4,3919.25,2911.5,5,Aug
+Resort hotel,2017-08-01,8,Offline agent / tour operator,31–90 days,No Deposit,30,7,0,0,29124.15,7124.4,0.0,1184.34,3,Aug
+Resort hotel,2017-08-01,8,Offline agent / tour operator,31–90 days,Non Refund,10,10,0,0,5940.0,5940.0,0.0,1980.0,3,Aug
+Resort hotel,2017-08-01,8,Offline agent / tour operator,8–30 days,No Deposit,41,7,1,0,41410.14,8622.0,1022.0,1108.5,2,Aug
+Resort hotel,2017-08-01,8,Offline agent / tour operator,91–180 days,No Deposit,94,19,2,2,107924.44,23469.82,1932.0,3409.86,4,Aug
+Resort hotel,2017-08-01,8,Online travel agent,0–7 days,No Deposit,121,11,11,1,54272.38,2669.46,2669.46,2209.46,1,Aug
+Resort hotel,2017-08-01,8,Online travel agent,181+ days,No Deposit,360,219,3,1,419549.71,267840.95,4072.23,42520.68,5,Aug
+Resort hotel,2017-08-01,8,Online travel agent,31–90 days,No Deposit,261,122,3,0,286414.23,140385.99,2160.0,29237.03,3,Aug
+Resort hotel,2017-08-01,8,Online travel agent,8–30 days,No Deposit,167,57,11,2,135403.0,48960.92,6351.0,13478.66,2,Aug
+Resort hotel,2017-08-01,8,Online travel agent,8–30 days,Non Refund,1,1,1,0,330.0,330.0,330.0,330.0,2,Aug
+Resort hotel,2017-08-01,8,Online travel agent,8–30 days,Refundable,1,1,1,0,458.0,458.0,458.0,229.0,2,Aug
+Resort hotel,2017-08-01,8,Online travel agent,91–180 days,No Deposit,242,153,5,1,313184.37,195481.53,6835.0,36997.77,4,Aug
+Resort hotel,2017-08-01,8,Online travel agent,91–180 days,Refundable,1,1,1,0,1150.0,1150.0,1150.0,230.0,4,Aug
+Resort hotel,2017-08-01,8,Other,0–7 days,No Deposit,4,0,0,0,0.0,0.0,0.0,0.0,1,Aug

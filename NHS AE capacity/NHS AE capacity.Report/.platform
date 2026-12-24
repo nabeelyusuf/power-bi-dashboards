@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "NHS AE capacity"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7cb87aff-84a5-508d-bda3-3ba6195773fc"
+  }
+}

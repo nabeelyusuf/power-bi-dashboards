@@ -1,0 +1,7 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "p1_ship_the_new_checkou"
+  ],
+  "activePageName": "p1_ship_the_new_checkou"
+}

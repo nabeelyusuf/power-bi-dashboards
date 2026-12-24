@@ -1,0 +1,16 @@
+relationship f82d8d59-0929-54df-af19-72c4f194ea57
+	fromColumn: Transactions.Date
+	toColumn: Date.Date
+
+relationship 819f42eb-7c2a-52ba-8975-1751e79d1ddc
+	fromColumn: Savings.Date
+	toColumn: Date.Date
+
+relationship cb96e25d-2ad2-542b-8d64-ad8ab8430216
+	fromColumn: Transactions.'Category Key'
+	toColumn: Category.Category
+
+relationship 3f37d07a-1b36-518c-a5bb-ea4e9821827c
+	fromColumn: Transactions.'Period Key'
+	toColumn: Period.Period
+

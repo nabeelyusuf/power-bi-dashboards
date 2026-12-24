@@ -1,0 +1,251 @@
+/// One row per current-account transaction (synthetic). Money out is negative. Fact table.
+table Transactions
+	lineageTag: a5ffb3f3-433a-5b3b-9cb2-d3692e9ea4e7
+
+	/// Money out, not counting transfers to savings.
+	measure Spend = SUMX(FILTER(Transactions, Transactions[Amount] < 0 && Transactions[Category Key] <> "Savings"), -Transactions[Amount])
+		formatString: \£#,##0;-\£#,##0
+		displayFolder: Spending
+		lineageTag: 0ae5c973-9f57-57a7-a50a-abb12245c9af
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Spend on coffee, eating out and drinks out.
+	measure 'Habit Spend' = CALCULATE([Spend], KEEPFILTERS(Category[Category] IN {"Coffee", "Eating out", "Drinks out"}))
+		formatString: \£#,##0.00;-\£#,##0.00
+		displayFolder: Habits
+		lineageTag: d231d55e-9430-5a56-bffe-48311293292d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Calendar months with transactions in the period in view, whatever else is filtered.
+	measure 'Months in Period' =
+			CALCULATE(
+			    COUNTROWS(SUMMARIZE(Transactions, 'Date'[Month Start])),
+			    ALL(Transactions), ALL('Date'), ALL(Category),
+			    VALUES(Period[Period])
+			)
+		formatString: 0
+		displayFolder: Periods
+		lineageTag: cdce6f87-7da2-588d-8945-f2ee26a392b0
+
+	/// Days with transactions in the period in view, divided by 7.
+	measure 'Weeks in Period' =
+			DIVIDE(
+			    CALCULATE(DISTINCTCOUNT(Transactions[Date]), ALL(Transactions), ALL('Date'), ALL(Category), VALUES(Period[Period])),
+			    7
+			)
+		formatString: 0.0
+		displayFolder: Periods
+		lineageTag: 41a222ae-dd97-5b28-be54-4ce0494514c9
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Spend per calendar month of the period.
+	measure 'Avg Monthly Spend' = DIVIDE([Spend], [Months in Period])
+		formatString: \£#,##0;-\£#,##0
+		displayFolder: Spending
+		lineageTag: 1525fd9d-817d-5fae-b200-a9993636c423
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Avg Weekly Habit Spend' = DIVIDE([Habit Spend], [Weeks in Period])
+		formatString: \£#,##0.00;-\£#,##0.00
+		displayFolder: Habits
+		lineageTag: 0c9b3094-594b-5826-9b42-1548361a40dc
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Habit spend divided by the days with any transaction.
+	measure 'Avg Daily Habit Spend' = DIVIDE([Habit Spend], DISTINCTCOUNT(Transactions[Date]))
+		formatString: \£#,##0.00;-\£#,##0.00
+		displayFolder: Habits
+		lineageTag: bfbaa5fd-98ae-5d11-8a63-57126c8cde7a
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Coffees Bought' = COUNTROWS(FILTER(Transactions, Transactions[Subcategory] = "Coffee out"))
+		formatString: #,##0
+		displayFolder: Habits
+		lineageTag: 38c7efdb-60a9-529a-96d3-c8e59ed79cd7
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Coffees per Month' = DIVIDE([Coffees Bought], [Months in Period])
+		formatString: #,##0
+		displayFolder: Habits
+		lineageTag: 79635210-4b39-5da2-8333-0e5fe1909984
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Money moved from the current account to savings.
+	measure 'Savings Moved' = CALCULATE(-SUM(Transactions[Amount]), Category[Category] = "Savings")
+		formatString: \£#,##0;-\£#,##0
+		displayFolder: Saving
+		lineageTag: 0faa37aa-d589-5056-9fe2-a38a3bd47eaa
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of salary moved to savings.
+	measure 'Savings Rate' = DIVIDE([Savings Moved], CALCULATE(SUM(Transactions[Amount]), Transactions[Subcategory] = "Salary"))
+		formatString: 0%
+		displayFolder: Saving
+		lineageTag: 955ada5b-48e3-5ec1-8f8c-446855373b27
+
+	/// Lowest current-account balance in the days in view.
+	measure 'Lowest Balance' = MIN(Transactions[Balance])
+		formatString: \£#,##0;-\£#,##0
+		displayFolder: Balances
+		lineageTag: b154f028-b585-594f-a618-3566ee274c0d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// The category's share of all spending in view.
+	measure 'Share of Spend' = DIVIDE([Spend], CALCULATE([Spend], ALL(Category)))
+		formatString: 0%
+		displayFolder: Spending
+		lineageTag: 24a38e38-ae69-5e06-96b6-43f59dc29edc
+
+	column 'Transaction ID'
+		dataType: string
+		lineageTag: a971f019-7f75-52e2-afd8-afafa891981f
+		summarizeBy: none
+		sourceColumn: txn_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: d2227a5f-153f-50de-952d-80ed4f1118ac
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Time
+		dataType: string
+		lineageTag: a4a802f0-ebd1-5b61-adf2-2e25d19b0f6c
+		summarizeBy: none
+		sourceColumn: time
+
+		annotation SummarizationSetBy = Automatic
+
+	column Merchant
+		dataType: string
+		lineageTag: e23410ab-a37e-5922-9b72-09db5744ea03
+		summarizeBy: none
+		sourceColumn: merchant
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Category Key'
+		dataType: string
+		isHidden
+		lineageTag: bd95dba2-1bc4-5c48-aae8-f58b2eae596a
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Subcategory
+		dataType: string
+		lineageTag: 9d0321de-40ae-5df8-bf16-61f164bf9d31
+		summarizeBy: none
+		sourceColumn: subcategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		formatString: \£#,##0.00;-\£#,##0.00
+		lineageTag: 6300b8b0-c4bc-5d19-a9ed-56e68561351a
+		summarizeBy: none
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Payment Method'
+		dataType: string
+		lineageTag: 0cc34c28-3270-5635-b53b-568a75105ffb
+		summarizeBy: none
+		sourceColumn: method
+
+		annotation SummarizationSetBy = Automatic
+
+	column Balance
+		dataType: double
+		formatString: \£#,##0.00;-\£#,##0.00
+		lineageTag: a6230942-e476-560c-9a2d-41141970adda
+		summarizeBy: none
+		sourceColumn: balance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Period Key'
+		dataType: string
+		isHidden
+		lineageTag: b99cb58e-7e78-5d39-8e53-a5c0b6db6818
+		summarizeBy: none
+		sourceColumn: period
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hour = INT(LEFT(Transactions[Time], 2))
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d121be5-efcc-52f9-9e1d-273099c5c812
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// From the date of the last charge for the same subscription.
+	column 'Subscription Status' =
+			VAR last_charged = CALCULATE(MAX(Transactions[Date]), ALLEXCEPT(Transactions, Transactions[Subcategory]))
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        last_charged < DATE(2026, 2, 1), "Cancelled at audit",
+			        last_charged < DATE(2026, 10, 1), "Cancelled later",
+			        "Still active"
+			    )
+		dataType: string
+		lineageTag: 47366ed0-eb6a-5ca8-a9f7-7d9486818ac4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Transactions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "transactions.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"txn_id", type text},
+				            {"date", type date},
+				            {"time", type text},
+				            {"merchant", type text},
+				            {"category", type text},
+				            {"subcategory", type text},
+				            {"amount", type number},
+				            {"method", type text},
+				            {"balance", type number},
+				            {"period", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

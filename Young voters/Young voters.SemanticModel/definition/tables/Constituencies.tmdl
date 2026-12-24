@@ -1,0 +1,309 @@
+/// One row per 2024 constituency in England and Wales: ONS mid-2024 population by age + HoC 2024 electorate and valid votes. Fact table.
+table Constituencies
+	lineageTag: ddf71ce1-5142-5df6-b644-541bf12bd8a5
+
+	/// Valid votes divided by electorate (House of Commons Library definition).
+	measure 'Seat Turnout' = DIVIDE(SUM(Constituencies[Valid Votes]), SUM(Constituencies[Electorate]))
+		formatString: 0.0%
+		displayFolder: Seats
+		lineageTag: a94a1be1-cb9c-5d76-915c-431b6fec6d75
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Aged 18-24' = SUM(Constituencies[Aged 18-24 (residents)])
+		formatString: #,##0
+		displayFolder: Seats
+		lineageTag: 9e88be37-e3ef-5569-9e88-e3ba481998c7
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Young Adult Share' = DIVIDE([Aged 18-24], SUM(Constituencies[Adults 18+]))
+		formatString: 0.0%
+		displayFolder: Seats
+		lineageTag: 46ec7ba7-d540-5abe-b692-00d75e9a511e
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Register size per 100 adult residents. Low where people are unregistered OR ineligible (e.g. EU citizens): a pointer, not a registration rate.
+	measure 'Electors per 100 Adults' = 100 * DIVIDE(SUM(Constituencies[Electorate]), SUM(Constituencies[Adults 18+]))
+		formatString: 0
+		displayFolder: Seats
+		lineageTag: 8d231731-ca13-53ab-b1a5-da41c317bc4b
+
+	/// Share of all 18-24s in England and Wales (like the Tableau FIXED LOD).
+	measure 'Share of All 18-24s' = DIVIDE([Aged 18-24], CALCULATE([Aged 18-24], ALL(Constituencies), ALL(Region), ALL('Seat Group')))
+		formatString: 0.0%
+		displayFolder: Seats
+		lineageTag: f1dbe104-4fa7-5abd-9927-aa64c347cf9d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Aged 18-24 in Priority Seats' = CALCULATE([Aged 18-24], Constituencies[Priority Flag] = 1)
+		formatString: #,##0
+		displayFolder: Priority
+		lineageTag: 4c3cb790-a223-5359-9cde-de13fddcaf0f
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Aged 18-24 in Other Seats' = CALCULATE([Aged 18-24], Constituencies[Priority Flag] = 0)
+		formatString: #,##0
+		displayFolder: Priority
+		lineageTag: 4b471005-1b8f-5e78-b405-d466512bc149
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Priority Seats' = CALCULATE(COUNTROWS(Constituencies), Constituencies[Priority Flag] = 1)
+		formatString: #,##0
+		displayFolder: Priority
+		lineageTag: 04cdf4f7-0317-5a61-b5bb-f04efaf3a64a
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Rank among priority seats by number of 18-24s.
+	measure 'Priority Rank by 18-24s' = IF(HASONEVALUE(Constituencies[Constituency]), RANKX(FILTER(ALL(Constituencies), Constituencies[Priority Flag] = 1), [Aged 18-24], , DESC))
+		formatString: 0
+		displayFolder: Priority
+		lineageTag: fa635611-f910-5c9e-ab51-3fe5394bae9a
+
+	measure 'Avg Young Share (seat)' = AVERAGE(Constituencies[Young Share (%)])
+		formatString: 0.0
+		displayFolder: Seats
+		lineageTag: 637f4c1e-a510-51b1-b201-104ecd690940
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Avg Turnout (seat)' = AVERAGE(Constituencies[Turnout 2024 (%)])
+		formatString: 0.0
+		displayFolder: Seats
+		lineageTag: 64d5328d-bbab-5f6c-aff2-44b4fe7ba16f
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Code
+		dataType: string
+		lineageTag: e2c42a87-abc7-5ed1-8018-f71c0168e8cd
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Constituency
+		dataType: string
+		lineageTag: 7cf44616-ac80-50d0-add2-30eb98262f1e
+		summarizeBy: none
+		sourceColumn: constituency
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Key'
+		dataType: string
+		isHidden
+		lineageTag: fd9c5dfa-e67e-5607-9367-43120d841663
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: eb7bcc25-797d-52cc-aea1-7d3d1a3cf2bd
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		isHidden
+		lineageTag: 5d223925-fb1c-50fc-83b3-6cf094012085
+		summarizeBy: none
+		sourceColumn: lat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitude
+		dataType: double
+		isHidden
+		lineageTag: 2488f98e-3ea8-5fd3-a40b-4f01d98e3458
+		summarizeBy: none
+		sourceColumn: lon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Population
+		dataType: int64
+		formatString: 0
+		lineageTag: 010d062b-2063-5990-990d-51f272a6bdc9
+		summarizeBy: none
+		sourceColumn: population
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Adults 18+'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7b91bae2-6188-5b33-96a2-184fbdb309aa
+		summarizeBy: none
+		sourceColumn: adults_18plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aged 18-24 (residents)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f356163-a31f-5d4c-814b-1c2d3eb56c41
+		summarizeBy: none
+		sourceColumn: young_18_24
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aged 25-49'
+		dataType: int64
+		formatString: 0
+		lineageTag: 10100855-02e8-5b24-870d-62fdd8747d0c
+		summarizeBy: none
+		sourceColumn: age_25_49
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aged 50-64'
+		dataType: int64
+		formatString: 0
+		lineageTag: d6d9f42c-0d1d-578f-8aed-59c3038e8a0c
+		summarizeBy: none
+		sourceColumn: age_50_64
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Aged 65+'
+		dataType: int64
+		formatString: 0
+		lineageTag: c3aad13f-2e26-50b7-9a89-56feba7c4ba7
+		summarizeBy: none
+		sourceColumn: age_65plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Electorate
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f114511-8424-57f5-82a4-e9d441cb67f0
+		summarizeBy: none
+		sourceColumn: electorate
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valid Votes'
+		dataType: int64
+		formatString: 0
+		lineageTag: ba211818-8663-5887-a6f5-3b9a2924193d
+		summarizeBy: none
+		sourceColumn: valid_votes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Turnout 2024 (%)'
+		dataType: double
+		lineageTag: 7f9206dc-3ee5-51cb-ab4f-def92b07f644
+		summarizeBy: none
+		sourceColumn: turnout_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Young Share (%)'
+		dataType: double
+		lineageTag: 00e4d7f3-d8e8-56b4-896b-0356ccce7045
+		summarizeBy: none
+		sourceColumn: young_share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Electors per 100 Adults (seat)'
+		dataType: double
+		lineageTag: 54e2d1aa-84c9-5d8f-a556-c2660e8705ac
+		summarizeBy: none
+		sourceColumn: electors_per_100_adults
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Group Key'
+		dataType: string
+		isHidden
+		lineageTag: 64c98317-46e5-5e83-975b-767581d24ecf
+		summarizeBy: none
+		sourceColumn: group
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Priority Flag'
+		dataType: int64
+		formatString: 0
+		lineageTag: 72268c97-304f-538a-a00d-297894407819
+		summarizeBy: none
+		sourceColumn: priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Priority Rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: 49f39198-516c-54ec-bde0-23e5a57c9dd0
+		summarizeBy: none
+		sourceColumn: priority_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Top 10 Priority' = IF(NOT ISBLANK(Constituencies[Priority Rank]) && Constituencies[Priority Rank] <= 10, "Yes", "No")
+		dataType: string
+		lineageTag: d9bc56a1-b4e9-5d48-86fb-8786d8865118
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Constituencies = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "constituencies.csv"), [Delimiter = ",", Columns = 20, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"code", type text},
+				            {"constituency", type text},
+				            {"region", type text},
+				            {"country", type text},
+				            {"lat", type number},
+				            {"lon", type number},
+				            {"population", Int64.Type},
+				            {"adults_18plus", Int64.Type},
+				            {"young_18_24", Int64.Type},
+				            {"age_25_49", Int64.Type},
+				            {"age_50_64", Int64.Type},
+				            {"age_65plus", Int64.Type},
+				            {"electorate", Int64.Type},
+				            {"valid_votes", Int64.Type},
+				            {"turnout_pct", type number},
+				            {"young_share_pct", type number},
+				            {"electors_per_100_adults", type number},
+				            {"group", type text},
+				            {"priority", Int64.Type},
+				            {"priority_rank", Int64.Type}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

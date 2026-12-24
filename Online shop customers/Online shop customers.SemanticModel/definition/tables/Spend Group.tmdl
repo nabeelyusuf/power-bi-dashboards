@@ -1,0 +1,64 @@
+/// Customers ranked by spend, in tenths. Dimension.
+table 'Spend Group'
+	lineageTag: 6367f628-2901-51bc-8efa-7ed8c38afe69
+
+	column 'Revenue Decile'
+		dataType: string
+		lineageTag: 4271edad-7160-5b00-8b8f-51f45f6e876a
+		summarizeBy: none
+		sourceColumn: Revenue Decile
+		sortByColumn: 'Decile Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Spend Group'
+		dataType: string
+		lineageTag: b1db180b-8de8-5209-b224-43ee5cc6fbd1
+		summarizeBy: none
+		sourceColumn: Spend Group
+		sortByColumn: 'Decile Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Decile Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cf847114-db09-55ca-b77e-fa900903744f
+		summarizeBy: none
+		sourceColumn: Decile Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pareto Highlight'
+		dataType: string
+		lineageTag: 70a56704-d4bb-5290-80a8-db912d427bb9
+		summarizeBy: none
+		sourceColumn: Pareto Highlight
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Spend Group' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Revenue Decile" = text, #"Spend Group" = text, #"Decile Order" = Int64.Type, #"Pareto Highlight" = text],
+				        {
+				            {"Decile 01", "Top 10%", 1, "Top 20% of customers"},
+				            {"Decile 02", "10-20%", 2, "Top 20% of customers"},
+				            {"Decile 03", "20-30%", 3, "Everyone else"},
+				            {"Decile 04", "30-40%", 4, "Everyone else"},
+				            {"Decile 05", "40-50%", 5, "Everyone else"},
+				            {"Decile 06", "50-60%", 6, "Everyone else"},
+				            {"Decile 07", "60-70%", 7, "Everyone else"},
+				            {"Decile 08", "70-80%", 8, "Everyone else"},
+				            {"Decile 09", "80-90%", 9, "Everyone else"},
+				            {"Decile 10", "90-100%", 10, "Everyone else"}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,126 @@
+/// One row per month: revenue, orders, customers, new customers. Fact table.
+table Monthly
+	lineageTag: bd76904d-4e4a-563a-a044-03232d6c5db0
+
+	measure 'New Customers' = SUM(Monthly[Month New Customers])
+		formatString: #,##0
+		displayFolder: Monthly
+		lineageTag: a16ca157-6ad5-578a-befa-f42efa779e18
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Monthly revenue in millions of pounds.
+	measure 'Revenue (£M)' = DIVIDE(SUM(Monthly[Month Revenue]), 1000000)
+		formatString: \£0.0\M
+		displayFolder: Monthly
+		lineageTag: 3ddbe9bf-eb1c-57f7-9dc5-d22a77c47f68
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Change in new customers against the same period a year earlier.
+	measure 'New Customers YoY %' =
+			VAR previous = CALCULATE([New Customers], SAMEPERIODLASTYEAR('Date'[Date]))
+			RETURN
+			    DIVIDE([New Customers] - previous, previous)
+		formatString: +0%;-0%
+		displayFolder: Monthly
+		lineageTag: 2781004d-3edc-5f22-9604-d5482d47b63c
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Month
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 48182337-01f5-570f-9666-5c6ac8f0d381
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Month Revenue'
+		dataType: double
+		lineageTag: fbc89f73-bc79-531c-990d-3ff3311ac124
+		summarizeBy: none
+		sourceColumn: revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Month Orders'
+		dataType: int64
+		formatString: 0
+		lineageTag: c5ec3eb8-5547-5f3d-b25b-6dd0331b7540
+		summarizeBy: none
+		sourceColumn: orders
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Customers'
+		dataType: int64
+		formatString: 0
+		lineageTag: a39db94f-53d1-5503-a4b2-b5927ebeaef3
+		summarizeBy: none
+		sourceColumn: customers
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month New Customers'
+		dataType: int64
+		formatString: 0
+		lineageTag: e5bd3dd4-4262-58dc-b19b-b9494ac3835b
+		summarizeBy: none
+		sourceColumn: new_customers
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Partial Month'
+		dataType: string
+		lineageTag: 79c7ad76-b9e2-5e06-8c49-71552a66cbee
+		summarizeBy: none
+		sourceColumn: partial
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season = SWITCH(TRUE(), Monthly[Partial Month] = "True", "Partial month", MONTH(Monthly[Month]) >= 9 && MONTH(Monthly[Month]) <= 11, "Sep-Nov peak", MONTH(Monthly[Month]) = 8, "August: call window", "Rest of year")
+		dataType: string
+		lineageTag: e2a9b5c6-f57c-5c2b-ab41-72ab16cd35d8
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Comparison Window' = SWITCH(TRUE(), Monthly[Month] >= DATE(2010, 6, 1) && Monthly[Month] <= DATE(2010, 11, 1), "Jun-Nov 2010", Monthly[Month] >= DATE(2011, 6, 1) && Monthly[Month] <= DATE(2011, 11, 1), "Jun-Nov 2011", "Other months")
+		dataType: string
+		lineageTag: 4d3a8933-dcd8-5308-80b6-49653f3c3f78
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "monthly.csv"), [Delimiter = ",", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"month", type date},
+				            {"revenue", type number},
+				            {"orders", Int64.Type},
+				            {"customers", Int64.Type},
+				            {"new_customers", Int64.Type},
+				            {"partial", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

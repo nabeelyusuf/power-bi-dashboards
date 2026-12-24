@@ -1,0 +1,221 @@
+/// One row per visitor in the simulated test. Fact table.
+table Visitors
+	lineageTag: f6b08fa5-03a3-5de0-bc56-bba178ee5783
+
+	measure 'Visitor Count' = COUNTROWS(Visitors)
+		formatString: #,##0
+		displayFolder: Volume
+		lineageTag: 697edcf9-9838-54a2-aeba-0205cec36d9a
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Purchases = SUM(Visitors[Purchased])
+		formatString: #,##0
+		displayFolder: Volume
+		lineageTag: 61f536e8-7a28-508d-b0c7-3e316250c90b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of visitors who bought.
+	measure 'Conversion Rate' = DIVIDE([Purchases], [Visitor Count])
+		formatString: 0.00%
+		displayFolder: Rates
+		lineageTag: 8c92f044-081e-52a9-aeb0-a12320ed43cd
+
+	measure 'Revenue per Visitor' = DIVIDE(SUM(Visitors[Order Value]), [Visitor Count])
+		formatString: \£#,##0.00
+		displayFolder: Rates
+		lineageTag: de4658fc-f2fd-539c-90b8-9c33225d93bf
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of visitors who reached the checkout.
+	measure 'Checkout Reach Rate' = DIVIDE(SUM(Visitors[Reached Checkout]), [Visitor Count])
+		formatString: 0.0%
+		displayFolder: Rates
+		lineageTag: 7ea8f34f-bad6-5a88-be6d-afc68aca45ee
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of visitors at the checkout who finished it.
+	measure 'Checkout Completion Rate' = DIVIDE([Purchases], SUM(Visitors[Reached Checkout]))
+		formatString: 0.0%
+		displayFolder: Rates
+		lineageTag: 42224b61-6573-57ca-b0e9-9248301b9858
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// The current checkout's conversion rate over the whole test, whatever is in view.
+	measure 'Control Rate (whole test)' = CALCULATE([Conversion Rate], ALL(Visitors), ALL('Date'), Checkout[Variant] = "A")
+		formatString: 0.00%
+		displayFolder: Lift
+		lineageTag: a07b9e34-01d8-59f2-9150-8a78ac8c8df4
+
+	measure 'Lift vs Control' = DIVIDE([Conversion Rate], [Control Rate (whole test)]) - 1
+		formatString: +0.0%;-0.0%
+		displayFolder: Lift
+		lineageTag: 9f50076c-c8e8-5e5d-a8b1-f1ec6d693203
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Lift of the one-page checkout inside whatever slice is in view (segment, week).
+	measure 'Lift (B vs A)' =
+			VAR a = CALCULATE([Conversion Rate], Checkout[Variant] = "A")
+			VAR b = CALCULATE([Conversion Rate], Checkout[Variant] = "B")
+			RETURN
+			    DIVIDE(b, a) - 1
+		formatString: +0.0%;-0.0%
+		displayFolder: Lift
+		lineageTag: 0d47bdb0-703e-5a19-aaf1-1aac30c5dbd3
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Conversion rate from the first day of the test up to this day.
+	measure 'Cumulative Conversion' =
+			VAR lastDay = MAX('Date'[Date])
+			RETURN
+			    IF(
+			        NOT ISBLANK([Visitor Count]),
+			        CALCULATE([Conversion Rate], FILTER(ALL('Date'), 'Date'[Date] <= lastDay))
+			    )
+		formatString: 0.00%
+		displayFolder: Running totals
+		lineageTag: 3d1116cc-021d-5d66-83ca-009b87125cb7
+
+	/// Lift measured on all visitors up to this day: what a daily check would have shown.
+	measure 'Cumulative Lift' =
+			VAR lastDay = MAX('Date'[Date])
+			RETURN
+			    IF(
+			        NOT ISBLANK([Visitor Count]),
+			        CALCULATE([Lift (B vs A)], FILTER(ALL('Date'), 'Date'[Date] <= lastDay))
+			    )
+		formatString: +0.0%;-0.0%
+		displayFolder: Running totals
+		lineageTag: abd3938f-6782-5e86-a2b4-4863eea91a90
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// The lift built into the simulation. Known only because the data is simulated.
+	measure 'True Lift (simulation)' = IF(NOT ISBLANK([Visitor Count]), 0.0597)
+		formatString: +0.0%;-0.0%
+		displayFolder: Lift
+		lineageTag: d48504a2-2c89-5cd4-b6b0-dd7922160fbe
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Visitor ID'
+		dataType: string
+		lineageTag: 9d4f14f8-46fb-5d8a-81a8-53ea639b4afd
+		summarizeBy: none
+		sourceColumn: visitor_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Visit Date'
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: f414ed8b-2fa5-5f6b-a2dd-9552b39780cc
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Variant
+		dataType: string
+		isHidden
+		lineageTag: ca7a9bf6-bfd5-5942-b1c8-eb14be966904
+		summarizeBy: none
+		sourceColumn: variant
+
+		annotation SummarizationSetBy = Automatic
+
+	column Device
+		dataType: string
+		lineageTag: e08f1f98-07b5-5442-9d3c-c75c0264168f
+		summarizeBy: none
+		sourceColumn: device
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Visitor Type'
+		dataType: string
+		lineageTag: 095243f9-f994-5856-8602-7119a18d1ad2
+		summarizeBy: none
+		sourceColumn: visitor_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Traffic Source'
+		dataType: string
+		lineageTag: 75588737-9ba8-5b85-a2db-e8485911cf5e
+		summarizeBy: none
+		sourceColumn: source
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reached Checkout'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6e941cb2-989c-57d7-8147-49cac3c08c80
+		summarizeBy: none
+		sourceColumn: reached_checkout
+
+		annotation SummarizationSetBy = Automatic
+
+	column Purchased
+		dataType: int64
+		formatString: 0
+		lineageTag: a3d869fb-410e-52a0-8ae5-bbc1cc7f8164
+		summarizeBy: none
+		sourceColumn: purchased
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Order Value'
+		dataType: double
+		formatString: \£#,##0.00
+		lineageTag: d8156615-49b2-5a54-8b1d-614dc16eb692
+		summarizeBy: none
+		sourceColumn: order_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Test Week' = "Week " & (INT(DATEDIFF(DATE(2026, 9, 7), Visitors[Visit Date], DAY) / 7) + 1)
+		dataType: string
+		lineageTag: e43aa3a4-429c-56ab-b8ce-11075597adca
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Visitors = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "visitors.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"visitor_id", type text},
+				            {"date", type date},
+				            {"variant", type text},
+				            {"device", type text},
+				            {"visitor_type", type text},
+				            {"source", type text},
+				            {"reached_checkout", Int64.Type},
+				            {"purchased", Int64.Type},
+				            {"order_value", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

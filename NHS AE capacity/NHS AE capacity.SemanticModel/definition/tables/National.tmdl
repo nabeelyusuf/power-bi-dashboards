@@ -1,0 +1,255 @@
+/// England, one row per month, Nov 2010 - Oct 2026 (NHS England Monthly A&E Time Series). Fact table.
+table National
+	lineageTag: 4e547687-d014-58e3-9c28-85eed86ee74b
+
+	/// Share of A&E attendances admitted, transferred or discharged within 4 hours (all types).
+	measure 'Seen within 4 hours' = DIVIDE(SUM(National[attendances]) - SUM(National[over_4h]), SUM(National[attendances]))
+		formatString: 0.0%
+		displayFolder: 4-hour
+		lineageTag: 8e9d5b93-9931-50de-aabd-3d18e6105b11
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Major (type 1) A&E only, as published. Read it per month.
+	measure 'Seen within 4 hours, type 1' = AVERAGE(National[pct_4h_type1])
+		formatString: 0.0%
+		displayFolder: 4-hour
+		lineageTag: 327991ca-e072-5d0d-ac10-b7b46d3f6eb2
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure '95% standard' = IF(NOT ISEMPTY(National), 0.95)
+		formatString: 0%
+		displayFolder: 4-hour
+		lineageTag: 20620782-2045-50b7-8c8e-f14f17f398b7
+
+	measure '78% interim target' = IF(NOT ISEMPTY(National), 0.78)
+		formatString: 0%
+		displayFolder: 4-hour
+		lineageTag: fa567dcf-a144-5fc0-8f35-9eebf7ac26d0
+
+	/// Percentage points above (+) or below (-) the interim target.
+	measure 'Gap to 78%' = [Seen within 4 hours] - [78% interim target]
+		formatString: +0.0%;-0.0%
+		displayFolder: 4-hour
+		lineageTag: f5754a18-7ee0-5506-ae28-a2fefed23663
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Patients waiting more than 12 hours from the decision to admit to admission.
+	measure '12-hour waits' = SUM(National[waits_12h])
+		formatString: #,##0
+		displayFolder: Waits
+		lineageTag: 3fbf0d2b-ff6d-599b-ba32-f1345c9cefcc
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Short text label for the heat map: thousands with one decimal (71.5), so it fits the cell. Colour uses [12-hour waits].
+	measure 'Waits label' =
+			VAR w = [12-hour waits]
+			RETURN
+			    IF(ISBLANK(w), BLANK(), FORMAT(w / 1000, "0.0"))
+		displayFolder: Waits
+		lineageTag: 9354dac5-46f4-5e5a-b0e3-30f3b6bd0df7
+
+	measure 'Emergency admissions' = SUM(National[emergency_admissions])
+		formatString: #,##0
+		displayFolder: Admissions
+		lineageTag: 4c87bb28-ce74-5e11-8514-e2039779e345
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Admissions per day' = DIVIDE([Emergency admissions], SUM(National[days]))
+		formatString: #,##0
+		displayFolder: Admissions
+		lineageTag: bfa25805-8567-529f-91f4-ba57a6e8248a
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure '12-hour waits per 1,000 admissions' = DIVIDE([12-hour waits], [Emergency admissions]) * 1000
+		formatString: #,##0.0
+		displayFolder: Waits
+		lineageTag: 1c131e12-b9b3-5937-9ae2-5be44224cc32
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Change on the same months a year earlier.
+	measure '12-hour waits YoY %' =
+			VAR previous = CALCULATE([12-hour waits], SAMEPERIODLASTYEAR('Date'[Date]))
+			RETURN
+			    DIVIDE([12-hour waits] - previous, previous)
+		formatString: 0%
+		displayFolder: Waits
+		lineageTag: 5e25f021-4df6-5d12-a5c0-221da6a943ba
+
+	column month
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 787a59cb-6511-5195-a699-4a085be4cbb6
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fy
+		dataType: string
+		lineageTag: 7e6423f5-03c5-52b6-90a6-247eeb70b111
+		summarizeBy: none
+		sourceColumn: fy
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_name
+		dataType: string
+		lineageTag: eb17a3ff-908a-54e0-9974-37ee63018d98
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: fy_month_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column fy_month_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9242cf27-39f7-5575-9143-60cf285c85f2
+		summarizeBy: none
+		sourceColumn: fy_month_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column attendances
+		dataType: int64
+		formatString: 0
+		lineageTag: 87c05177-f521-50e3-befb-a98c2058d74e
+		summarizeBy: none
+		sourceColumn: attendances
+
+		annotation SummarizationSetBy = Automatic
+
+	column over_4h
+		dataType: int64
+		formatString: 0
+		lineageTag: d566ffa3-110e-5e5a-94bb-d349a2fae1e8
+		summarizeBy: none
+		sourceColumn: over_4h
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_4h
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 59a99870-fd6f-537f-8ecd-a52bec808855
+		summarizeBy: none
+		sourceColumn: pct_4h
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column pct_4h_type1
+		dataType: double
+		formatString: 0.0%
+		lineageTag: c35f4c5e-5e31-53fd-8e92-78b5d6e206f9
+		summarizeBy: none
+		sourceColumn: pct_4h_type1
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column emergency_admissions
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a2b0f87-7f0a-5b67-aeeb-d30294bf8fe5
+		summarizeBy: none
+		sourceColumn: emergency_admissions
+
+		annotation SummarizationSetBy = Automatic
+
+	column admissions_via_ae
+		dataType: int64
+		formatString: 0
+		lineageTag: d36759a1-caa4-503d-8efc-3f2eeaef79a8
+		summarizeBy: none
+		sourceColumn: admissions_via_ae
+
+		annotation SummarizationSetBy = Automatic
+
+	column waits_4_12h
+		dataType: int64
+		formatString: 0
+		lineageTag: ae38b88d-a23c-520a-b01c-1d1461052c83
+		summarizeBy: none
+		sourceColumn: waits_4_12h
+
+		annotation SummarizationSetBy = Automatic
+
+	column waits_12h
+		dataType: int64
+		formatString: 0
+		lineageTag: d2c4e8b3-d6d9-5c7e-b59d-1afa686a404a
+		summarizeBy: none
+		sourceColumn: waits_12h
+
+		annotation SummarizationSetBy = Automatic
+
+	column days
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fcebc7ea-af54-5cd6-80fb-024ea7e9048e
+		summarizeBy: none
+		sourceColumn: days
+
+		annotation SummarizationSetBy = Automatic
+
+	column note
+		dataType: string
+		lineageTag: 9f0437dc-0f95-5029-ba40-5ea7a3e9d6d1
+		summarizeBy: none
+		sourceColumn: note
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Label only: before Covid, Covid, after.
+	column Period = IF(National[month] < DATE(2020, 3, 1), "Nov 2010 - Feb 2020", IF(National[month] < DATE(2021, 7, 1), "Covid, Mar 2020 - Jun 2021", "Jul 2021 - Oct 2026"))
+		dataType: string
+		lineageTag: 6f8dcef4-e8af-5569-9baa-b58cc8ab0a1d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition National = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "national.csv"), [Delimiter = ",", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"month", type date},
+				            {"fy", type text},
+				            {"month_name", type text},
+				            {"fy_month_order", Int64.Type},
+				            {"attendances", Int64.Type},
+				            {"over_4h", Int64.Type},
+				            {"pct_4h", type number},
+				            {"pct_4h_type1", type number},
+				            {"emergency_admissions", Int64.Type},
+				            {"admissions_via_ae", Int64.Type},
+				            {"waits_4_12h", Int64.Type},
+				            {"waits_12h", Int64.Type},
+				            {"days", Int64.Type},
+				            {"note", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

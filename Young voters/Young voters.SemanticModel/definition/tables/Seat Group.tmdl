@@ -1,0 +1,41 @@
+/// Median split of seats on young-adult share and turnout. The first group is the priority group.
+table 'Seat Group'
+	lineageTag: 4fdcd6f7-f901-5488-baec-fff370bb29f8
+
+	column Group
+		dataType: string
+		lineageTag: 00b488dc-4873-5b60-85a4-d0074c462d5a
+		summarizeBy: none
+		sourceColumn: Group
+		sortByColumn: 'Group Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Group Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a0998e58-3bfd-5664-bbf7-57e9df831de5
+		summarizeBy: none
+		sourceColumn: Group Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Seat Group' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Group = text, #"Group Order" = Int64.Type],
+				        {
+				            {"Many young adults, low turnout", 1},
+				            {"Many young adults, higher turnout", 2},
+				            {"Fewer young adults, low turnout", 3},
+				            {"Fewer young adults, higher turnout", 4}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

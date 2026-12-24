@@ -1,0 +1,284 @@
+/// One row per month, UK airport, airline brand and destination (2019 and 2025), from CAA punctuality returns. Fact table.
+table Flights
+	lineageTag: 6cb93fcc-89e2-56f8-b0a8-201f3a18350d
+
+	/// Flights that operated (arrivals and departures).
+	measure 'Flights Operated' = SUM(Flights[Operated Flights])
+		formatString: #,##0
+		displayFolder: Volume
+		lineageTag: 48b42fff-d88e-5486-9795-d0523662c24d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Early, or up to 15 minutes late.
+	measure 'On-time Flights' = SUM(Flights[On-time Flights Count])
+		formatString: #,##0
+		displayFolder: Punctuality
+		lineageTag: eb8a69a3-5712-58e1-8494-54e0bd3f2666
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of operated flights that were early or up to 15 minutes late (CAA definition).
+	measure 'On Time %' = DIVIDE([On-time Flights], [Flights Operated])
+		formatString: 0.0%
+		displayFolder: Punctuality
+		lineageTag: 6401c7f5-bcf9-5057-9ba1-1f5972673899
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// CAA average delay per operated flight, weighted by flights.
+	measure 'Average Delay (min)' = DIVIDE(SUM(Flights[Delay Minutes]), [Flights Operated])
+		formatString: 0.0
+		displayFolder: Punctuality
+		lineageTag: 5dbc38c8-5659-5baa-acaa-b8351b6be9c2
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Over 1 Hour Late %' = DIVIDE(SUM(Flights[Over 1 Hour Late Count]), [Flights Operated])
+		formatString: 0.0%
+		displayFolder: Punctuality
+		lineageTag: 31dda6ee-b656-5a61-9f39-e37522b1e2a4
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Cancelled %' = DIVIDE(SUM(Flights[Cancelled Flights]), SUM(Flights[Planned Flights]))
+		formatString: 0.0%
+		displayFolder: Punctuality
+		lineageTag: 7fa4013a-0e78-5c07-b76e-a9469de698e0
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'On Time % 2019' = CALCULATE([On Time %], 'Date'[Year] = 2019)
+		formatString: 0.0%
+		displayFolder: Year on year
+		lineageTag: 86feb41b-3d7c-544b-bc10-69a2ae1064b2
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'On Time % 2025' = CALCULATE([On Time %], 'Date'[Year] = 2025)
+		formatString: 0.0%
+		displayFolder: Year on year
+		lineageTag: 2f9738f7-6eca-5622-ab6c-09da18317e0e
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Percentage points of on-time share, 2025 minus 2019.
+	measure 'Change since 2019 (pts)' = ([On Time % 2025] - [On Time % 2019]) * 100
+		formatString: +0.0;-0.0
+		displayFolder: Year on year
+		lineageTag: 7cf6d28d-e103-5b66-afff-c3a2eb9a2a99
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// On-time share at Manchester for whatever airline and period is in view.
+	measure 'On Time at Manchester' = CALCULATE([On Time %], Airport[Airport] = "Manchester")
+		formatString: 0.0%
+		displayFolder: Manchester
+		lineageTag: 4cf473cb-6f4c-5aaa-b506-f5385898642f
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Same airline and period, every reporting UK airport except Manchester (replaces any airport filter).
+	measure 'On Time Elsewhere' = CALCULATE([On Time %], Airport[Airport] <> "Manchester")
+		formatString: 0.0%
+		displayFolder: Manchester
+		lineageTag: c3b27e06-a983-5c04-82d2-bb1fba9a1c0b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Points of on-time share: Manchester minus the same airline elsewhere. Negative = worse at Manchester.
+	measure 'Manchester Gap (pts)' = ([On Time at Manchester] - [On Time Elsewhere]) * 100
+		formatString: +0.0;-0.0
+		displayFolder: Manchester
+		lineageTag: fc628b1b-addb-5fe1-855e-cfeeb697d510
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// The whole year's on-time share, for comparing one month with its year.
+	measure 'Year Average On Time' = CALCULATE([On Time %], REMOVEFILTERS('Date'[Month], 'Date'[Month Number], 'Date'[Month Start], 'Date'[Date]))
+		formatString: 0.0%
+		displayFolder: Year on year
+		lineageTag: 54a41ac0-cf8f-5676-a7f9-795f76b07649
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Gap to Year Average (pts)' = ([On Time %] - [Year Average On Time]) * 100
+		formatString: +0.0;-0.0
+		displayFolder: Year on year
+		lineageTag: 981d6588-0448-509a-83d1-fc36c32cfc3d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Rank of the airport by on-time share among airports in view; 1 = least punctual.
+	measure 'Airport Rank (worst first)' = RANKX(ALLSELECTED(Airport[Airport]), [On Time %], , ASC, Dense)
+		formatString: 0
+		displayFolder: Punctuality
+		lineageTag: 6abf86e0-6c4d-53af-a028-454b67301391
+
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: ded4e4ad-f7ce-54ab-8a54-f13b916f46e8
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Year Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 947fed6b-723a-5809-8854-2eb0e2742ecc
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fce7eda0-ebcf-5b8d-bfda-ceea6d401ddf
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		lineageTag: 4a97f904-6ae5-56ae-88d7-1a26ee666ae8
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Airport Key'
+		dataType: string
+		isHidden
+		lineageTag: 74dc7133-08e6-59cd-9fb0-bdedd2541d25
+		summarizeBy: none
+		sourceColumn: airport
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Airline Key'
+		dataType: string
+		isHidden
+		lineageTag: 1919c2bf-e3e7-5eb1-bdcc-8feaca5cd000
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column Destination
+		dataType: string
+		lineageTag: 878ab318-aa5e-5052-bad4-7dad05b793c2
+		summarizeBy: none
+		sourceColumn: dest
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Destination Country'
+		dataType: string
+		lineageTag: cbd11dec-e481-556f-8928-5ee3288c33cf
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operated Flights'
+		dataType: int64
+		formatString: 0
+		lineageTag: 68ecd30d-6424-5873-8431-2ac97a425396
+		summarizeBy: none
+		sourceColumn: flights
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'On-time Flights Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 79d23117-9b97-5c4e-93d8-0da87fe2b423
+		summarizeBy: none
+		sourceColumn: ontime_flights
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Over 1 Hour Late Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: 37eed403-271e-50a9-a2f2-f5a7c6d95346
+		summarizeBy: none
+		sourceColumn: late60_flights
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cancelled Flights'
+		dataType: int64
+		formatString: 0
+		lineageTag: 752c45d7-7f7b-5c46-88c9-f1189c4a9082
+		summarizeBy: none
+		sourceColumn: cancelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Planned Flights'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7fc48034-058e-5f79-9028-2634994865fb
+		summarizeBy: none
+		sourceColumn: planned
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Delay Minutes'
+		dataType: int64
+		formatString: 0
+		lineageTag: aa5b53db-22ce-5405-8c0f-a657dbb8f590
+		summarizeBy: none
+		sourceColumn: delay_min_total
+
+		annotation SummarizationSetBy = Automatic
+
+	/// UK airport and destination, both directions.
+	column Route = Flights[Airport Key] & " – " & Flights[Destination]
+		dataType: string
+		lineageTag: e6b87cba-d885-521d-9454-5be0c1513b60
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Flights = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "flights_fact.csv"), [Delimiter = ",", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"month_start", type date},
+				            {"year", Int64.Type},
+				            {"month", Int64.Type},
+				            {"season", type text},
+				            {"airport", type text},
+				            {"brand", type text},
+				            {"dest", type text},
+				            {"country", type text},
+				            {"flights", Int64.Type},
+				            {"ontime_flights", Int64.Type},
+				            {"late60_flights", Int64.Type},
+				            {"cancelled", Int64.Type},
+				            {"planned", Int64.Type},
+				            {"delay_min_total", Int64.Type}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

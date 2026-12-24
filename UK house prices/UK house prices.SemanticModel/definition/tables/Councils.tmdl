@@ -1,0 +1,223 @@
+/// One row per council (England and Wales): median flat/terrace price and median full-time pay, 2015 and 2025. Dimension for Councils by Year.
+table Councils
+	lineageTag: 04c81dc6-aac9-5c3d-bbc6-1deda3e24309
+
+	measure 'Councils Count' = COUNTROWS(Councils)
+		formatString: #,##0
+		displayFolder: Councils
+		lineageTag: 34ce299d-3f05-5bb3-ab85-aca2b5ac3e5d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Median flat/terrace price divided by median full-time pay of residents, 2025.
+	measure 'Multiple 2025' = DIVIDE(SUM(Councils[Starter Price 2025]), SUM(Councils[Salary 2025]))
+		formatString: 0.0"×"
+		displayFolder: Affordability
+		lineageTag: 3a16ac55-ca8e-567a-a7d6-035053a88863
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Rank of the council by price-to-salary multiple; 1 is the most affordable.
+	measure 'Affordability Rank' = IF(HASONEVALUE(Councils[Council]), RANKX(ALL(Councils), [Multiple 2025], , ASC, Dense))
+		formatString: #,##0
+		displayFolder: Affordability
+		lineageTag: b3eb2951-34dd-53d6-ac65-bc4b2ae4ddef
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Change in the flat/terrace price, 2015 to 2025.
+	measure 'Price Change' = DIVIDE(SUM(Councils[Starter Price 2025]), SUM(Councils[Starter Price 2015])) - 1
+		formatString: +0%;-0%
+		displayFolder: Change
+		lineageTag: 0aaeb6b6-c319-58ba-9fa2-9d374e8a0abc
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Change in the local salary, 2015 to 2025.
+	measure 'Pay Change' = DIVIDE(SUM(Councils[Salary 2025]), SUM(Councils[Salary 2015])) - 1
+		formatString: +0%;-0%
+		displayFolder: Change
+		lineageTag: d69fa725-8435-5427-8f97-97d4948d03a5
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Council Code'
+		dataType: string
+		lineageTag: b8570069-840b-5920-91b8-b00fd4e585e9
+		summarizeBy: none
+		sourceColumn: la_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Council
+		dataType: string
+		lineageTag: 21b26c16-f88b-5e63-89af-2135495cf720
+		summarizeBy: none
+		sourceColumn: la_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Name'
+		dataType: string
+		isHidden
+		lineageTag: ced8d211-e0c8-5878-9305-2572dc373ae6
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		lineageTag: a923d686-1a8e-5462-ac59-484f51ffcbf4
+		summarizeBy: none
+		sourceColumn: lat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitude
+		dataType: double
+		lineageTag: 09690321-60f8-5a15-ab50-7eea5bc3677c
+		summarizeBy: none
+		sourceColumn: lon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Salary 2015'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 41754520-6dce-5050-b060-a52ce0d129c9
+		summarizeBy: none
+		sourceColumn: median_earnings_2015
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Salary 2025'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 06534828-2d1f-53cd-96c5-83dfc12c818b
+		summarizeBy: none
+		sourceColumn: median_earnings_2025
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Starter Price 2015'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 5ca25728-2f57-5998-a07f-230c65302422
+		summarizeBy: none
+		sourceColumn: starter_price_2015
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Starter Price 2025'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 582912e8-2f73-59c5-80e9-e2dc181b92b8
+		summarizeBy: none
+		sourceColumn: starter_price_2025
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Starter Sales 2015'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7e0beacb-92ed-504a-925a-0108b359645d
+		summarizeBy: none
+		sourceColumn: starter_sales_2015
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Starter Sales 2025'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d96d62d-6bbd-59be-a66a-efeb9dae6f93
+		summarizeBy: none
+		sourceColumn: starter_sales_2025
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ratio 2015'
+		dataType: double
+		lineageTag: a13cf833-3922-55fa-8f37-1fad33fd0ab0
+		summarizeBy: none
+		sourceColumn: ratio_2015
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ratio 2025'
+		dataType: double
+		lineageTag: b88dd6d0-5c21-5da6-93eb-00dff77b6354
+		summarizeBy: none
+		sourceColumn: ratio_2025
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Status
+		dataType: string
+		lineageTag: 03700b8e-f77a-58c8-87b6-8a7c9426ed42
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Map Status' = SWITCH(TRUE(), Councils[Status] IN {"Still within reach", "Newly within reach"}, "Within reach in 2025", Councils[Status] = "Lost since 2015", "Lost since 2015", "Out of reach")
+		dataType: string
+		lineageTag: c5492a62-1b4b-51ac-82ee-88f9cbc93687
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Dropped Out' = IF(Councils[Status] = "Lost since 2015", "Dropped out since 2015", "Other councils")
+		dataType: string
+		lineageTag: ea1bb5c4-6168-5ce5-949b-73d28028013d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Councils = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "starter_homes.csv"), [Delimiter = ",", Columns = 14, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"la_code", type text},
+				            {"la_name", type text},
+				            {"region", type text},
+				            {"lat", type number},
+				            {"lon", type number},
+				            {"median_earnings_2015", type number},
+				            {"median_earnings_2025", type number},
+				            {"starter_price_2015", type number},
+				            {"starter_price_2025", type number},
+				            {"starter_sales_2015", Int64.Type},
+				            {"starter_sales_2025", Int64.Type},
+				            {"ratio_2015", type number},
+				            {"ratio_2025", type number},
+				            {"status", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

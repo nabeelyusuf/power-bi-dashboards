@@ -1,0 +1,12 @@
+relationship 4829bca7-b1b5-5f98-87ce-b75e22e2c232
+	fromColumn: Flights.'Month Start'
+	toColumn: Date.Date
+
+relationship 2ba413a8-5e02-56d2-86e2-36a534767e3e
+	fromColumn: Flights.'Airport Key'
+	toColumn: Airport.Airport
+
+relationship 0dd3911a-19c9-53b6-87a0-1848628ecc81
+	fromColumn: Flights.'Airline Key'
+	toColumn: Airline.Airline
+

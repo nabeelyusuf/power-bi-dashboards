@@ -1,0 +1,12 @@
+relationship 4d0b9e0b-8f56-56e3-8590-924864326913
+	fromColumn: 'Price Lines'.Month
+	toColumn: Date.Date
+
+relationship 1fd63874-54fc-52a8-8bfb-e8e0161e74ed
+	fromColumn: 'Real Pay'.Month
+	toColumn: Date.Date
+
+relationship dbde23e4-630b-58ce-bab0-b80c88037e0d
+	fromColumn: Items.Basket
+	toColumn: Basket.Basket
+

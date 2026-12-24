@@ -1,0 +1,241 @@
+/// One row per day: hires, weather, and the forecast from the demand model. Fact table.
+table Daily
+	lineageTag: e473c780-5584-546f-a21b-afe4256addef
+
+	measure Hires = SUM(Daily[Daily Hires])
+		formatString: #,##0
+		displayFolder: Daily
+		lineageTag: dd4bd9f4-8822-5845-be4c-65fc773c34c5
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Hires forecast by the calendar-and-weather model.
+	measure Forecast = SUM(Daily[Model Forecast])
+		formatString: #,##0
+		displayFolder: Daily
+		lineageTag: e62c4e7f-fe85-5aee-bf46-02045d7f3713
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Absolute forecast error as a share of actual hires.
+	measure 'Forecast Miss' = DIVIDE(ABS([Hires] - [Forecast]), [Hires])
+		formatString: 0.0%
+		displayFolder: Daily
+		lineageTag: 870e64e0-2858-5d16-942a-df50ff044a82
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Average hires per day over the seven days ending on this day.
+	measure '7-day Average' =
+			VAR lastDay = MAX('Date'[Date])
+			RETURN
+			    IF(
+			        NOT ISBLANK([Hires]),
+			        AVERAGEX(DATESINPERIOD('Date'[Date], lastDay, -7, DAY), [Hires])
+			    )
+		formatString: #,##0
+		displayFolder: Daily
+		lineageTag: 6ea69dca-ab51-5c83-999e-033e9add78e2
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: c85556ce-1f20-53af-b937-32eda1bf1285
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Weekday
+		dataType: string
+		lineageTag: c9884ba8-776c-5692-9f13-ded84b0ffe0a
+		summarizeBy: none
+		sourceColumn: weekday
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Type'
+		dataType: string
+		lineageTag: 7eaa9196-3f42-5d59-beba-19bf9ca812e0
+		summarizeBy: none
+		sourceColumn: day_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bank Holiday'
+		dataType: string
+		lineageTag: b4933589-2675-588d-b85d-390f94e69865
+		summarizeBy: none
+		sourceColumn: bank_holiday
+
+		annotation SummarizationSetBy = Automatic
+
+	column Outage
+		dataType: string
+		lineageTag: 05f49f1e-34d5-5d37-869f-9c16717f2c99
+		summarizeBy: none
+		sourceColumn: outage
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Daily Hires'
+		dataType: int64
+		formatString: 0
+		lineageTag: f0d7d25b-892e-5b65-a781-a25ab32b25fb
+		summarizeBy: none
+		sourceColumn: hires
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'E-bike Hires'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c0cc861-5b78-5d71-8257-a37a55ed8de9
+		summarizeBy: none
+		sourceColumn: ebike
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Average Minutes'
+		dataType: double
+		lineageTag: 66387f01-c1a1-5546-ba3e-4c102acb9866
+		summarizeBy: none
+		sourceColumn: avg_mins
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Max Temperature'
+		dataType: double
+		lineageTag: e83dba6d-df8b-5a3e-af97-e9679a92166e
+		summarizeBy: none
+		sourceColumn: temp_max
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Mean Temperature'
+		dataType: double
+		lineageTag: aef1c508-1587-5a94-95c0-e1f109dad0c0
+		summarizeBy: none
+		sourceColumn: temp_mean
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rain (mm)'
+		dataType: double
+		lineageTag: fd56a986-5fcc-5f4d-82af-af903c982111
+		summarizeBy: none
+		sourceColumn: rain_mm
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Max Wind'
+		dataType: double
+		lineageTag: e6b788ac-59e2-5987-8707-0590e9622102
+		summarizeBy: none
+		sourceColumn: wind_max
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Wet Day'
+		dataType: string
+		lineageTag: e60ed64a-62f2-5498-8eb3-3ac3ae6baaab
+		summarizeBy: none
+		sourceColumn: wet
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Temperature Band'
+		dataType: string
+		lineageTag: b53dc3b1-6816-50e8-9056-83bca2e0cef5
+		summarizeBy: none
+		sourceColumn: temp_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Model Set'
+		dataType: string
+		lineageTag: 59a3f88d-878e-56ce-8ceb-281e6f58d668
+		summarizeBy: none
+		sourceColumn: set
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Model Forecast'
+		dataType: double
+		lineageTag: ab25b737-8e81-52e0-abdf-87a539d346f1
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Naive Forecast'
+		dataType: double
+		lineageTag: 6234800d-4c8f-50ea-8900-ca7d8d9853d3
+		summarizeBy: none
+		sourceColumn: naive
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Month Key'
+		dataType: string
+		isHidden
+		lineageTag: d1a028a7-4c45-5d77-9409-01806037fabc
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "daily.csv"), [Delimiter = ",", Columns = 18, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"date", type date},
+				            {"weekday", type text},
+				            {"day_type", type text},
+				            {"bank_holiday", type text},
+				            {"outage", type text},
+				            {"hires", Int64.Type},
+				            {"ebike", Int64.Type},
+				            {"avg_mins", type number},
+				            {"temp_max", type number},
+				            {"temp_mean", type number},
+				            {"rain_mm", type number},
+				            {"wind_max", type number},
+				            {"wet", type text},
+				            {"temp_band", type text},
+				            {"set", type text},
+				            {"model", type number},
+				            {"naive", type number},
+				            {"month", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,32 @@
+relationship fb69b502-28b4-5d4d-b4df-431373b68f42
+	fromColumn: Venues.'Year Number'
+	toColumn: Year.Year
+
+relationship 44a589e1-b6cd-595f-947d-d680201109bf
+	fromColumn: Travel.'Year Number'
+	toColumn: Year.Year
+
+relationship fcdcf7bc-f04a-5f08-b6e8-ea42e07d53e5
+	fromColumn: Venues.'Venue Type Name'
+	toColumn: 'Venue Type'.'Venue Type'
+
+relationship aa1eb8ec-5b6a-5bdd-b683-ff0134a4ad56
+	fromColumn: 'Spend Ratio'.'FYE Key'
+	toColumn: 'Survey Year'.FYE
+
+relationship 5b564bf1-e3d2-5a2f-96df-366a23adcd3b
+	fromColumn: Spending.'FYE Key'
+	toColumn: 'Survey Year'.FYE
+
+relationship f16af62b-5a3f-501e-9caf-49a43ca0a6cd
+	fromColumn: 'Spending by Age'.'FYE Key'
+	toColumn: 'Survey Year'.FYE
+
+relationship 6e006efc-66df-56f2-a65a-adff165eae77
+	fromColumn: 'Spending by Age'.'Age Group Name'
+	toColumn: 'Household Age'.'Household Age'
+
+relationship 83b06d8a-a37d-504f-8287-1d7bdf6412aa
+	fromColumn: Travel.'Age Band'
+	toColumn: 'Traveller Age'.'Traveller Age'
+

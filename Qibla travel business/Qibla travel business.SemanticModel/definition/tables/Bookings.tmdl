@@ -1,0 +1,243 @@
+/// One row per booking (synthetic). Fact table.
+table Bookings
+	lineageTag: b5b57831-1fae-5180-8f0d-8f9c41ea2c87
+
+	/// Number of bookings made.
+	measure Bookings = COUNTROWS(Bookings)
+		formatString: #,##0
+		displayFolder: Volume
+		lineageTag: 21ed9d76-8344-54bd-ab33-d7c12c84dcde
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Value of bookings that were not cancelled, in pounds.
+	measure 'Booking Value' = CALCULATE(SUM(Bookings[Booking Value (GBP)]), Bookings[Payment Status] <> "Cancelled")
+		formatString: \£#,##0
+		displayFolder: Value
+		lineageTag: b3608555-b468-56e9-9a85-2e8f870385c6
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Average Booking Value' = AVERAGE(Bookings[Booking Value (GBP)])
+		formatString: \£#,##0
+		displayFolder: Value
+		lineageTag: 2c52b20f-373b-58ee-9c47-8c54a6993252
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of the booking value shown in the visual (slicers still apply).
+	measure 'Share of Booking Value' = DIVIDE([Booking Value], CALCULATE([Booking Value], ALLSELECTED()))
+		formatString: 0%
+		displayFolder: Value
+		lineageTag: 6f732001-e8c4-575a-b260-8c75ae6b71ec
+
+	measure 'Share of Bookings' = DIVIDE([Bookings], CALCULATE([Bookings], ALLSELECTED()))
+		formatString: 0%
+		displayFolder: Volume
+		lineageTag: 5ec096d4-7d46-5683-804c-76e2cf972968
+
+	/// Cancelled share of bookings whose travel month had passed by December 2025.
+	measure 'Cancellation Rate' =
+			VAR departed = CALCULATE([Bookings], Bookings[Trip Departed] = "Yes")
+			VAR cancelled = CALCULATE([Bookings], Bookings[Trip Departed] = "Yes", Bookings[Payment Status] = "Cancelled")
+			RETURN
+			    DIVIDE(cancelled, departed)
+		formatString: 0.0%
+		displayFolder: Quality
+		lineageTag: ee3b84da-934a-516b-bb58-8b20a13f0126
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of bookings made on the website, not by phone or in the office.
+	measure 'Website Share' = DIVIDE(CALCULATE([Bookings], Bookings[Booked Via] = "Website"), [Bookings])
+		formatString: 0%
+		displayFolder: Quality
+		lineageTag: dc294468-e435-5edd-94c0-9994e94a73dd
+
+	/// Change in bookings against the same period one year earlier. Blank when there is no earlier year.
+	measure 'Bookings YoY %' =
+			VAR previous = CALCULATE([Bookings], SAMEPERIODLASTYEAR('Date'[Date]))
+			RETURN
+			    DIVIDE([Bookings] - previous, previous)
+		formatString: 0.0%
+		displayFolder: Time intelligence
+		lineageTag: aea60830-7459-5d19-b42d-72b0566930cb
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Bookings from the first day of the data up to the last date in view.
+	measure 'Running Total Bookings' = CALCULATE([Bookings], FILTER(ALL('Date'), 'Date'[Date] <= MAX('Date'[Date])))
+		formatString: #,##0
+		displayFolder: Time intelligence
+		lineageTag: 7a7ea045-eb30-5da8-9acb-a36fc1f469be
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Bookings divided by the number of years in view (an average year).
+	measure 'Bookings per Year' = DIVIDE([Bookings], DISTINCTCOUNT('Date'[Year]))
+		formatString: #,##0
+		displayFolder: Volume
+		lineageTag: 13a2881d-d038-507a-abe0-b7bed58c58ea
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Bookings as a share of the same year's busiest month.
+	measure 'Share of Year''s Busiest Month' =
+			VAR busiest =
+			    CALCULATE(
+			        MAXX(VALUES('Date'[Month Start]), [Bookings]),
+			        REMOVEFILTERS('Date'),
+			        VALUES('Date'[Year])
+			    )
+			RETURN
+			    DIVIDE([Bookings], busiest)
+		formatString: 0%
+		displayFolder: Time intelligence
+		lineageTag: 0fc07dfb-1dd5-501e-9426-813006c97c0f
+
+	column 'Booking ID'
+		dataType: string
+		lineageTag: 2f19811b-b483-5025-91f1-7da18c311a4d
+		summarizeBy: none
+		sourceColumn: Booking ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Booking Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: b2ab708e-38c2-5a76-8e56-ae69fcb04012
+		summarizeBy: none
+		sourceColumn: Booking Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Travel Month'
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: c4cb42cb-05a9-5151-b3ab-6b93a7c62fd4
+		summarizeBy: none
+		sourceColumn: Travel Month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Package
+		dataType: string
+		lineageTag: c291ce57-b396-593b-8ee6-cc62a51cd7a9
+		summarizeBy: none
+		sourceColumn: Package
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		isHidden
+		lineageTag: f5442ec8-17bf-5af9-ae09-ae929b794b3b
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Departure City'
+		dataType: string
+		lineageTag: a78ca86b-d0bc-5c5e-b271-556bf368e03a
+		summarizeBy: none
+		sourceColumn: Departure City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Travellers
+		dataType: int64
+		formatString: 0
+		lineageTag: 33c59d42-43a6-5e02-a6a8-12c852910b4e
+		summarizeBy: none
+		sourceColumn: Travellers
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Booking Value (GBP)'
+		dataType: int64
+		formatString: \£#,##0
+		lineageTag: 0a0206da-1a9b-59ea-abc9-8a231aef70a1
+		summarizeBy: none
+		sourceColumn: Booking Value (GBP)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Booked Via'
+		dataType: string
+		lineageTag: 99a2a4ce-39eb-5cf4-8ba8-ea78ae5a9a02
+		summarizeBy: none
+		sourceColumn: Booked Via
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Payment Status'
+		dataType: string
+		lineageTag: 46a6b930-700c-5cfb-9962-d55ae897e6a2
+		summarizeBy: none
+		sourceColumn: Payment Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Quote Response (minutes)'
+		dataType: int64
+		formatString: 0
+		lineageTag: d6cd722e-5ad4-531c-a09b-1238a765bbb7
+		summarizeBy: none
+		sourceColumn: Quote Response (minutes)
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Umrah, Hajj or Flights only (first word of the package).
+	column 'Product Group' = SWITCH(TRUE(), LEFT(Bookings[Package], 5) = "Umrah", "Umrah", LEFT(Bookings[Package], 4) = "Hajj", "Hajj", "Flights only")
+		dataType: string
+		lineageTag: bd5e5e3b-cfe5-51a3-815f-51c7be655d7d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Yes when the travel month had passed by December 2025. Cancellation rates use departed trips only.
+	column 'Trip Departed' = IF(Bookings[Travel Month] < DATE(2025, 12, 1), "Yes", "No")
+		dataType: string
+		lineageTag: b7cfa208-0142-57ca-ae52-820370b470d5
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Bookings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "qibla_bookings_synthetic.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"Booking ID", type text},
+				            {"Booking Date", type date},
+				            {"Travel Month", type date},
+				            {"Package", type text},
+				            {"Channel", type text},
+				            {"Departure City", type text},
+				            {"Travellers", Int64.Type},
+				            {"Booking Value (GBP)", Int64.Type},
+				            {"Booked Via", type text},
+				            {"Payment Status", type text},
+				            {"Quote Response (minutes)", Int64.Type}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

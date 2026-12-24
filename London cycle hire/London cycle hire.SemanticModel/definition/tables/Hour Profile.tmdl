@@ -1,0 +1,68 @@
+/// Average hires in each hour of a working day, split by wet or dry morning. Fact table.
+table 'Hour Profile'
+	lineageTag: efd1d0e5-d241-599a-9840-6ff6d1387546
+
+	measure 'Hires per Hour' = AVERAGE('Hour Profile'[Average Hires])
+		formatString: #,##0
+		displayFolder: Hour profile
+		lineageTag: 5db3f0a3-1ffd-5cdf-bf60-60ea3051c79b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Morning Detail'
+		dataType: string
+		lineageTag: 62cf52e7-b3aa-5931-b615-ac0c280ca7f6
+		summarizeBy: none
+		sourceColumn: am_wet
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hour
+		dataType: int64
+		formatString: 0
+		lineageTag: f0aaf206-c3d1-533c-a998-d7e5fb8484fb
+		summarizeBy: none
+		sourceColumn: hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Average Hires'
+		dataType: double
+		lineageTag: c9a4f22f-c7cf-5141-88e8-d4b798a20db6
+		summarizeBy: none
+		sourceColumn: avg_hires
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Morning
+		dataType: string
+		isHidden
+		lineageTag: 970b8f7b-f9d7-5ca3-97e4-14af791a3b53
+		summarizeBy: none
+		sourceColumn: morning
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Hour Profile' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "wet_profile_tab.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"am_wet", type text},
+				            {"hour", Int64.Type},
+				            {"avg_hires", type number},
+				            {"morning", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

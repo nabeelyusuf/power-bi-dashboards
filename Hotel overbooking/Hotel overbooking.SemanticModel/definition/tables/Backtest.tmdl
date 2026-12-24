@@ -1,0 +1,214 @@
+/// Result of each overbooking policy on the busy nights of Sep 2016 to Aug 2017. Not related to the dates.
+table Backtest
+	lineageTag: a5b36cf6-4665-5b6b-b803-8a055d9159f7
+
+	/// Revenue won back minus the cost of walked guests, in thousands of euros.
+	measure 'Net Gain' = SUM(Backtest[net]) / 1000
+		formatString: \€#,##0\k
+		displayFolder: Test
+		lineageTag: 192a8c6f-b61d-56f9-8b94-9aa310c65a3f
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Rooms Refilled' = SUM(Backtest[rooms_resold])
+		formatString: #,##0
+		displayFolder: Test
+		lineageTag: 05a27267-f88b-5d10-a818-013b796ff8f8
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Guests Walked' = SUM(Backtest[guests_walked])
+		formatString: #,##0
+		displayFolder: Test
+		lineageTag: 61e84928-1af3-5f46-8c55-38b4de9a2699
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Busy Nights with a Walk' = DIVIDE(SUM(Backtest[nights_with_walk]), SUM(Backtest[busy_nights]))
+		formatString: 0%
+		displayFolder: Test
+		lineageTag: f5e411ec-90b9-503c-a236-f824ff21ecae
+
+	column policy
+		dataType: string
+		lineageTag: e41f7780-c1ef-5449-8c1a-bc29eb8cc99a
+		summarizeBy: none
+		sourceColumn: policy
+		sortByColumn: 'policy Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column hotel
+		dataType: string
+		lineageTag: 30baff18-ae1f-59a2-b31d-7586fbdbaaf0
+		summarizeBy: none
+		sourceColumn: hotel
+
+		annotation SummarizationSetBy = Automatic
+
+	column busy_nights
+		dataType: int64
+		formatString: 0
+		lineageTag: c478148f-96ff-5c97-a1fb-1ea28347c222
+		summarizeBy: none
+		sourceColumn: busy_nights
+
+		annotation SummarizationSetBy = Automatic
+
+	column rooms_overbooked
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a4edec9-4f52-5601-94be-28533d09970a
+		summarizeBy: none
+		sourceColumn: rooms_overbooked
+
+		annotation SummarizationSetBy = Automatic
+
+	column rooms_resold
+		dataType: int64
+		formatString: 0
+		lineageTag: 23feda9b-ae51-553b-85ce-dfa9b14e4824
+		summarizeBy: none
+		sourceColumn: rooms_resold
+
+		annotation SummarizationSetBy = Automatic
+
+	column guests_walked
+		dataType: int64
+		formatString: 0
+		lineageTag: e0d3105b-969f-5028-8ebc-0b96f48191be
+		summarizeBy: none
+		sourceColumn: guests_walked
+
+		annotation SummarizationSetBy = Automatic
+
+	column nights_with_walk
+		dataType: int64
+		formatString: 0
+		lineageTag: 735089e9-1bcc-5259-8e67-feee9ff6e8c1
+		summarizeBy: none
+		sourceColumn: nights_with_walk
+
+		annotation SummarizationSetBy = Automatic
+
+	column share_nights_walk
+		dataType: double
+		lineageTag: a7eaed38-f856-5b2a-bf84-c64c91c3e6d5
+		summarizeBy: none
+		sourceColumn: share_nights_walk
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column revenue_recovered
+		dataType: double
+		lineageTag: 8cfc1801-e6a2-57ac-b3bd-6356cfe5085b
+		summarizeBy: none
+		sourceColumn: revenue_recovered
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column walk_cost
+		dataType: double
+		lineageTag: 29d2668a-90a9-5474-8ef3-0acc7121c888
+		summarizeBy: none
+		sourceColumn: walk_cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net
+		dataType: double
+		lineageTag: f2f46b91-d3dd-50e5-8f11-b9ab1964df3b
+		summarizeBy: none
+		sourceColumn: net
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column net_if_walk_costs_4_nights
+		dataType: double
+		lineageTag: f1210aa4-8794-5e41-b757-40f6e2d344c1
+		summarizeBy: none
+		sourceColumn: net_if_walk_costs_4_nights
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column late_lost_rooms
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b346574-3200-5638-b1f6-da04cc23f26d
+		summarizeBy: none
+		sourceColumn: late_lost_rooms
+
+		annotation SummarizationSetBy = Automatic
+
+	column late_lost_value
+		dataType: double
+		lineageTag: 1a982b3f-c466-5f0f-849e-f31b7b8d8a73
+		summarizeBy: none
+		sourceColumn: late_lost_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column policy_order
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e4dfece-582c-5e25-9f52-6602c88bdbd2
+		summarizeBy: none
+		sourceColumn: policy_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'policy Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 26f576ae-da5e-5a58-8060-42cfff57fca1
+		summarizeBy: none
+		sourceColumn: policy Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Backtest = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "backtest.csv"), [Delimiter = ",", Columns = 15, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"policy", type text},
+				            {"hotel", type text},
+				            {"busy_nights", Int64.Type},
+				            {"rooms_overbooked", Int64.Type},
+				            {"rooms_resold", Int64.Type},
+				            {"guests_walked", Int64.Type},
+				            {"nights_with_walk", Int64.Type},
+				            {"share_nights_walk", type number},
+				            {"revenue_recovered", type number},
+				            {"walk_cost", type number},
+				            {"net", type number},
+				            {"net_if_walk_costs_4_nights", type number},
+				            {"late_lost_rooms", Int64.Type},
+				            {"late_lost_value", type number},
+				            {"policy_order", Int64.Type}
+				        },
+				        "en-US"
+				    ),
+				    #"Added policy Order" = Table.AddColumn(#"Changed Type", "policy Order", each let position = List.PositionOf({"Rolling 9-in-10 level (last 8 weeks)", "Last year's 9-in-10 level for the month", "Rolling average late loss (last 8 weeks)", "Headline cancellation rate (37%)"}, [policy]) in if position < 0 then 5 else position + 1, Int64.Type)
+				in
+				    #"Added policy Order"
+
+	annotation PBI_ResultType = Table
+

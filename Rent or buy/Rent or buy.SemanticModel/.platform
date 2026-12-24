@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Rent or buy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "254456b3-88cb-56f4-b5b9-1cd31472df51"
+  }
+}

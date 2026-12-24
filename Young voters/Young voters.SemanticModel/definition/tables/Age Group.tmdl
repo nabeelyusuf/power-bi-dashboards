@@ -1,0 +1,52 @@
+/// Age bands used by Ipsos.
+table 'Age Group'
+	lineageTag: c8948a1d-acc2-5d09-b877-88a311a706a2
+
+	column 'Age Group'
+		dataType: string
+		lineageTag: 0ea58334-b907-526b-a0af-b48c326bdb4a
+		summarizeBy: none
+		sourceColumn: Age Group
+		sortByColumn: 'Age Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: becfff20-0e0a-53c1-878b-efd3d564c0b5
+		summarizeBy: none
+		sourceColumn: Age Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Highlight
+		dataType: string
+		lineageTag: cb31d399-e52c-52b3-a901-a715d00f87c6
+		summarizeBy: none
+		sourceColumn: Highlight
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Age Group' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Age Group" = text, #"Age Order" = Int64.Type, Highlight = text],
+				        {
+				            {"18-24", 1, "Under 35"},
+				            {"25-34", 2, "Under 35"},
+				            {"35-44", 3, "Other ages"},
+				            {"45-54", 4, "Other ages"},
+				            {"55-64", 5, "Other ages"},
+				            {"65+", 6, "65 and over"},
+				            {"All adults", 7, "Other ages"}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

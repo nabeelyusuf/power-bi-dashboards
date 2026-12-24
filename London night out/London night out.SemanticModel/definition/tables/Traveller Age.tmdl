@@ -1,0 +1,51 @@
+/// Age band of the traveller (Travelpac / Travel trends).
+table 'Traveller Age'
+	lineageTag: 903d14c4-0509-5793-9f8b-0abf3a03bac3
+
+	column 'Traveller Age'
+		dataType: string
+		lineageTag: 1ff41cbe-dff3-5450-a63f-4c3c4c2651be
+		summarizeBy: none
+		sourceColumn: Traveller Age
+		sortByColumn: 'Traveller Age Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Highlight
+		dataType: string
+		lineageTag: 614ba49b-ecd7-5762-b094-7f5c37eb3725
+		summarizeBy: none
+		sourceColumn: Highlight
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Traveller Age Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 16f419ab-3ff0-514d-ae17-56d2d0d288f3
+		summarizeBy: none
+		sourceColumn: Traveller Age Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Traveller Age' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Traveller Age" = text, Highlight = text, #"Traveller Age Order" = Int64.Type],
+				        {
+				            {"16-24", "16-24", 1},
+				            {"25-34", "25-34", 2},
+				            {"35-44", "Older adults", 3},
+				            {"45-54", "Older adults", 4},
+				            {"55-64", "Older adults", 5},
+				            {"65 & over", "Older adults", 6}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

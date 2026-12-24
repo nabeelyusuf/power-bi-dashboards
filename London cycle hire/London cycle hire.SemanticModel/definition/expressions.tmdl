@@ -1,0 +1,7 @@
+/// Folder that holds the CSV files. The only absolute path in the project: change it here
+/// (or in Power BI Desktop: Transform data > Edit parameters) when the files move.
+expression DataFolder = "C:\power-bi-dashboards\London cycle hire\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 834de6e4-73a3-56ae-8ca4-c168355ed009
+
+	annotation PBI_ResultType = Text
+

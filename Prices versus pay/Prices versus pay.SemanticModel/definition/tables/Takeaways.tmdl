@@ -1,0 +1,89 @@
+/// ONS price quotes: simple average of valid shop prices for eight takeaways, January 2021 and September 2026. Fact table.
+table Takeaways
+	lineageTag: 93339cf9-e03d-534e-8b3d-74897f064642
+
+	measure 'Average Price' = AVERAGE(Takeaways[Average Shop Price])
+		formatString: \£#,##0.00
+		displayFolder: Takeaways
+		lineageTag: eb1bee84-afe6-5ab1-beec-07501b752658
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Takeaway
+		dataType: string
+		lineageTag: ad5e6dbd-bbfe-5b33-8b6f-808911165ccc
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = Automatic
+
+	column When
+		dataType: string
+		lineageTag: 28d083e3-229c-52e2-ae41-f7ea798441c5
+		summarizeBy: none
+		sourceColumn: when
+		sortByColumn: 'When Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Average Shop Price'
+		dataType: double
+		formatString: \£#,##0.00
+		lineageTag: 13de6586-a79e-5473-bff9-3d69dcdee2d8
+		summarizeBy: none
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Shop Quotes'
+		dataType: int64
+		formatString: 0
+		lineageTag: bb009fcd-793a-5127-9f98-703d99aea95f
+		summarizeBy: none
+		sourceColumn: quotes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Against Pay'
+		dataType: string
+		lineageTag: 8f9a6f9c-f6d9-55d7-a0fc-dc09c1a28558
+		summarizeBy: none
+		sourceColumn: outran
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'When Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3f187282-7fbd-5f9a-9195-54025f01f271
+		summarizeBy: none
+		sourceColumn: When Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Takeaways = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "takeaways_long.csv"), [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"item", type text},
+				            {"when", type text},
+				            {"price", type number},
+				            {"quotes", Int64.Type},
+				            {"outran", type text}
+				        },
+				        "en-US"
+				    ),
+				    #"Added When Order" = Table.AddColumn(#"Changed Type", "When Order", each let position = List.PositionOf({"Jan 2021", "Sep 2026"}, [when]) in if position < 0 then 3 else position + 1, Int64.Type)
+				in
+				    #"Added When Order"
+
+	annotation PBI_ResultType = Table
+

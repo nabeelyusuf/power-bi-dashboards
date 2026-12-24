@@ -1,0 +1,80 @@
+/// House of Commons Library: UK general election turnout 1945-2024. Fact table.
+table 'UK Turnout'
+	lineageTag: 7560ccb7-0015-5b5a-9d47-98cc579a444a
+
+	measure 'UK Turnout' = DIVIDE(AVERAGE('UK Turnout'[UK Turnout (%)]), 100)
+		formatString: 0.0%
+		displayFolder: National
+		lineageTag: 38edd9c5-b74e-5e9a-8891-57308f6624cb
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Turnout change on the previous general election (like the Tableau LOOKUP table calc).
+	measure 'Change vs Previous Election' = VAR o = MAX('UK Turnout'[Election Order]) VAR prev = CALCULATE(AVERAGE('UK Turnout'[UK Turnout (%)]), REMOVEFILTERS('UK Turnout'), 'UK Turnout'[Election Order] = o - 1) RETURN IF(o > 1, DIVIDE(AVERAGE('UK Turnout'[UK Turnout (%)]) - prev, 100))
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: National
+		lineageTag: b20c9980-7b2f-578f-a5eb-b40a5817a109
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Election
+		dataType: string
+		lineageTag: fee77b45-3d37-540b-a19a-c919b501c71a
+		summarizeBy: none
+		sourceColumn: election
+		sortByColumn: 'Election Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: double
+		isHidden
+		lineageTag: 6f45032c-559c-5c41-b74c-38e743a36323
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Election Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6900ef61-6fc1-5afc-80ec-ed0d80814fe3
+		summarizeBy: none
+		sourceColumn: order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'UK Turnout (%)'
+		dataType: double
+		lineageTag: ff36e26c-d353-554c-9997-37261dd74e4e
+		summarizeBy: none
+		sourceColumn: turnout_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'UK Turnout' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "national_turnout.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"election", type text},
+				            {"year", type number},
+				            {"order", Int64.Type},
+				            {"turnout_pct", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,71 @@
+/// Calendar, one row per day. Marked as the date table.
+table Date
+	lineageTag: dc064cf2-a0fc-5ebc-b41a-38ebd48f63a4
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 6fc84fdd-06bd-5d32-b4bf-01ec9ed57dec
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year = YEAR([Date])
+		dataType: int64
+		formatString: 0
+		lineageTag: bab6f218-0bdd-5216-9b04-7ac5b16d4d77
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter = "Q" & QUARTER([Date])
+		dataType: string
+		lineageTag: f80d6627-cbbb-5192-ba42-322121cd8124
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number' = MONTH([Date])
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 909c03ec-daee-53af-87dc-edc42c2eb0ec
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month = FORMAT([Date], "MMM")
+		dataType: string
+		lineageTag: 08339961-3451-5f56-ac47-c7ce7deaef72
+		summarizeBy: none
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start' = DATE(YEAR([Date]), MONTH([Date]), 1)
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 4c1244d4-8c02-5ddd-a3d7-d2fa8863038b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Year Month' = FORMAT([Date], "YYYY-MM")
+		dataType: string
+		lineageTag: c9a8e797-e422-5e74-a366-e34a30b4f57b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = calculated
+		mode: import
+		source = CALENDAR(DATE(2021, 1, 1), DATE(2025, 12, 31))
+
+	annotation PBI_Id = b662ebd411785c1198f02d23936e698f
+

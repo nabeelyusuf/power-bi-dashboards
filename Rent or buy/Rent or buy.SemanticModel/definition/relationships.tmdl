@@ -1,0 +1,24 @@
+relationship 8d060b1d-a3d1-5719-9e65-2d3fbb131808
+	fromColumn: Monthly.month
+	toColumn: Date.Date
+
+relationship eb672e4c-e9aa-5b99-8f37-4a9597381879
+	fromColumn: Rates.month
+	toColumn: Date.Date
+
+relationship 424cc661-0162-51c5-a5ea-3fc6bafe60fc
+	fromColumn: Monthly.code
+	toColumn: Council.code
+
+relationship 73849bd7-e1ba-5ef6-95b7-5ad5fa0a36e5
+	fromColumn: Latest.code
+	toColumn: Council.code
+
+relationship 15e89584-8bbd-57c9-bd4a-3627dd94bab8
+	fromColumn: Monthly.home_type
+	toColumn: 'Home Type'.'Home Type'
+
+relationship c4d7a7c1-a77f-5fd3-9fa7-289b3d995466
+	fromColumn: Latest.home_type
+	toColumn: 'Home Type'.'Home Type'
+

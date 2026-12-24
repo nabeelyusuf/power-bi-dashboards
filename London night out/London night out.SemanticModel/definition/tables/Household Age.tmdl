@@ -1,0 +1,43 @@
+/// Age of the household reference person (Family Spending table A11).
+table 'Household Age'
+	lineageTag: d02c0295-6965-5f30-8a85-03d0f042ae46
+
+	column 'Household Age'
+		dataType: string
+		lineageTag: 68614d7f-56c3-5826-9e78-e87dae64b375
+		summarizeBy: none
+		sourceColumn: Household Age
+		sortByColumn: 'Household Age Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Household Age Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b28431a8-64d7-5ab6-bbfc-c0c9a12174c2
+		summarizeBy: none
+		sourceColumn: Household Age Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Household Age' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Household Age" = text, #"Household Age Order" = Int64.Type],
+				        {
+				            {"Under 30", 1},
+				            {"30 to 49", 2},
+				            {"50 to 64", 3},
+				            {"65 to 74", 4},
+				            {"75 and over", 5},
+				            {"All households", 6}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

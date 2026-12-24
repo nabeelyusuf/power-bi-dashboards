@@ -1,0 +1,154 @@
+/// ONS Family Spending table A1, one row per item per year, with the number of diary households recording it. Fact table.
+table Spending
+	lineageTag: 60cc7324-050e-522d-9d83-d5ecd13f4c03
+
+	/// Share of diary households that recorded any spend on the item in their two-week diary (unweighted).
+	measure 'Households Recording' = DIVIDE(SUM(Spending[Recording Households]), SUM(Spending[Sample Households]))
+		formatString: 0%
+		displayFolder: Spending
+		lineageTag: cd10788e-f472-5c14-a452-593c1ba6b3f5
+
+	column 'FYE Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8acbb955-c23c-5ef9-b35c-5f138c290aba
+		summarizeBy: none
+		sourceColumn: fye
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Survey Period'
+		dataType: string
+		lineageTag: 28bc5b96-13d1-571d-ba63-f85276de85c8
+		summarizeBy: none
+		sourceColumn: survey_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column COICOP
+		dataType: string
+		lineageTag: 50a0d4c1-f6b3-5156-9d3e-d92cc56ea2de
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: 5d5152d7-5827-5ba6-9ffd-32b6f709e197
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GBP per Week'
+		dataType: double
+		lineageTag: 116936c8-5d5d-5dab-ac0d-d7ddea6e591e
+		summarizeBy: none
+		sourceColumn: gbp_week
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Spend'
+		dataType: double
+		lineageTag: 5df37eec-e085-57a4-80dd-b0fd588fa28b
+		summarizeBy: none
+		sourceColumn: total_spend
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Share of Spend'
+		dataType: double
+		lineageTag: ab2602a1-ed20-58cf-b0b5-34fb22313fa3
+		summarizeBy: none
+		sourceColumn: share_of_spend
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Recording Households'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a59bec2-de6e-53d2-b8c6-626a18e7009e
+		summarizeBy: none
+		sourceColumn: recording_households
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sample Households'
+		dataType: int64
+		formatString: 0
+		lineageTag: df291a93-763a-5219-a58c-a122a76a364a
+		summarizeBy: none
+		sourceColumn: sample_households
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Share Recording'
+		dataType: double
+		lineageTag: a48cc8d0-fbcc-57aa-bc30-4e7ce95f6979
+		summarizeBy: none
+		sourceColumn: share_recording
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Year Label'
+		dataType: string
+		lineageTag: 579680ab-b226-5cdb-9ba9-34fbfecccbc9
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pandemic Flag'
+		dataType: string
+		lineageTag: 5ca6e911-7729-5097-a340-d38306073580
+		summarizeBy: none
+		sourceColumn: pandemic
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Diary Item' = SWITCH(Spending[Item], "Drinks out (alcohol away from home)", "Drinks out", "Restaurant and cafe meals", "Restaurant and café meals", "Package holidays abroad", "Package holidays abroad", "Other")
+		dataType: string
+		lineageTag: b8c3bfd0-696c-5da8-a4cf-ce960c9c244f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Spending = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "spend_national.csv"), [Delimiter = ",", Columns = 12, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"fye", Int64.Type},
+				            {"survey_year", type text},
+				            {"code", type text},
+				            {"item", type text},
+				            {"gbp_week", type number},
+				            {"total_spend", type number},
+				            {"share_of_spend", type number},
+				            {"recording_households", Int64.Type},
+				            {"sample_households", Int64.Type},
+				            {"share_recording", type number},
+				            {"label", type text},
+				            {"pandemic", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

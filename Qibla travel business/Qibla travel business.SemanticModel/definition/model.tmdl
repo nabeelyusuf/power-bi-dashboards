@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","Bookings","Marketing","Operations","Channel"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Bookings
+ref table Marketing
+ref table Operations
+ref table Date
+ref table Channel
+

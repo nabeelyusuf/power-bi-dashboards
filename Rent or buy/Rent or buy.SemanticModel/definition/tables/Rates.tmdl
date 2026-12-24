@@ -1,0 +1,117 @@
+/// Bank of England quoted fixed mortgage rates, % a year, month end.
+table Rates
+	lineageTag: 9c927371-da29-516c-97e8-d32e044f4e56
+
+	/// Bank of England series IUMB482.
+	measure '2-Year Fix at 90% LTV' = AVERAGE(Rates[fix2_90]) / 100
+		formatString: 0.00%
+		displayFolder: Rates
+		lineageTag: 70700550-b031-55f5-922a-80a3b8ec48eb
+
+	column month
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: d1255d9e-3de9-5446-b045-fd460d0a4650
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fix2_60
+		dataType: double
+		lineageTag: 1a51cd1a-119b-5c37-a333-e804ee5b32c2
+		summarizeBy: none
+		sourceColumn: fix2_60
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fix2_75
+		dataType: double
+		lineageTag: f11d1244-cb40-5887-997d-6695908a7f07
+		summarizeBy: none
+		sourceColumn: fix2_75
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fix2_85
+		dataType: double
+		lineageTag: 98b9766c-2cb1-5bcf-83fb-038f855f23a0
+		summarizeBy: none
+		sourceColumn: fix2_85
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fix2_90
+		dataType: double
+		lineageTag: 7228e43c-e5a3-501a-9c88-7c0285642371
+		summarizeBy: none
+		sourceColumn: fix2_90
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fix2_95
+		dataType: double
+		lineageTag: 46a21823-2288-57b7-95d4-3fa5d9531639
+		summarizeBy: none
+		sourceColumn: fix2_95
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fix5_75
+		dataType: double
+		lineageTag: b4bc8ef0-4c50-5421-a203-bd81d3ef31c4
+		summarizeBy: none
+		sourceColumn: fix5_75
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fix5_95
+		dataType: double
+		lineageTag: efaca891-a422-58dc-b726-e433f58d5899
+		summarizeBy: none
+		sourceColumn: fix5_95
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Rates = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "rates_tab.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"month", type date},
+				            {"fix2_60", type number},
+				            {"fix2_75", type number},
+				            {"fix2_85", type number},
+				            {"fix2_90", type number},
+				            {"fix2_95", type number},
+				            {"fix5_75", type number},
+				            {"fix5_95", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "UK flight delays"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1ce7ef19-b76d-5248-bc47-a6716373a7d4"
+  }
+}

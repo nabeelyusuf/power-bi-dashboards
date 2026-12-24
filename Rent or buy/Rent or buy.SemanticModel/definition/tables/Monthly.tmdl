@@ -1,0 +1,162 @@
+/// One row per council, home type and month, Jan 2019 - Sep 2026: average price (UK HPI), average rent (ONS PIPR), monthly repayment on a 90% 25-year mortgage at the quoted 2-year fix, and buy_flag = 1 when the repayment is below the rent.
+table Monthly
+	lineageTag: acfc0d34-0ed7-53dc-900c-49c6a9420b3a
+
+	/// Councils where the monthly repayment is below the monthly rent.
+	measure 'Councils Buying Cheaper' = SUM(Monthly[buy_flag])
+		formatString: #,##0
+		displayFolder: Over time
+		lineageTag: cbfbe1cf-312d-537f-a1d4-fb04c6866c42
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Councils buying cheaper now minus twelve months earlier.
+	measure 'Change on a Year Earlier' =
+			VAR m = MAX('Date'[Month Start])
+			VAR earlier = CALCULATE([Councils Buying Cheaper], REMOVEFILTERS('Date'), 'Date'[Month Start] = EDATE(m, -12))
+			RETURN
+			    IF(NOT ISBLANK(earlier), [Councils Buying Cheaper] - earlier)
+		formatString: +#,##0;-#,##0;0
+		displayFolder: Over time
+		lineageTag: c2c5827b-1db1-51bc-a7cc-7d3876008f8d
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Median council rent.
+	measure 'Typical Rent' = MEDIAN(Monthly[rent])
+		formatString: \£#,##0
+		displayFolder: Over time
+		lineageTag: 15ad332b-6ac0-56f5-aed5-e3367899ff46
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Median council repayment.
+	measure 'Typical Repayment' = MEDIAN(Monthly[mortgage])
+		formatString: \£#,##0
+		displayFolder: Over time
+		lineageTag: c514f479-febd-5dd9-9a7a-063732fe5220
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column month
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: aed171e7-f267-5fea-92c6-65d4fc4098b8
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column code
+		dataType: string
+		isHidden
+		lineageTag: 86cca279-32bc-5891-a32d-a663612e35e8
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column council
+		dataType: string
+		isHidden
+		lineageTag: 845db3b1-6791-534c-8668-e6b651d0afda
+		summarizeBy: none
+		sourceColumn: council
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: ac50b5cc-e23f-5e99-9e52-82216012e39a
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column price
+		dataType: int64
+		formatString: 0
+		lineageTag: 58ca4b38-c057-5491-a2eb-dbd666a97277
+		summarizeBy: none
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+	column rent
+		dataType: int64
+		formatString: 0
+		lineageTag: d9c5c389-cab0-510d-ae4a-d8e2f9a1ea7b
+		summarizeBy: none
+		sourceColumn: rent
+
+		annotation SummarizationSetBy = Automatic
+
+	column mortgage
+		dataType: double
+		lineageTag: 51ac4658-83a8-51e8-9f0a-a8146483213a
+		summarizeBy: none
+		sourceColumn: mortgage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column rate
+		dataType: double
+		lineageTag: 3e6132c3-5581-5685-acaf-dfcb0abcb591
+		summarizeBy: none
+		sourceColumn: rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column home_type
+		dataType: string
+		isHidden
+		lineageTag: e2e3e5f9-146b-5269-b686-be8657e177cc
+		summarizeBy: none
+		sourceColumn: home_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column buy_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 887cca83-3057-581d-afff-9a16e9dc2664
+		summarizeBy: none
+		sourceColumn: buy_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "monthly_tab.csv"), [Delimiter = ",", Columns = 10, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"month", type date},
+				            {"code", type text},
+				            {"council", type text},
+				            {"region", type text},
+				            {"price", Int64.Type},
+				            {"rent", Int64.Type},
+				            {"mortgage", type number},
+				            {"rate", type number},
+				            {"home_type", type text},
+				            {"buy_flag", Int64.Type}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

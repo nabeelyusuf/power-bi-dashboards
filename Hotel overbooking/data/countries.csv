@@ -1,0 +1,27 @@
+country,country_name,bookings,cancelled,late_lost,is_uk
+PRT,Portugal,33719,13331,3626,Portugal (home market)
+GBR,United Kingdom,11882,2319,217,United Kingdom
+FRA,France,10377,1921,296,Other countries
+ESP,Spain,8407,2041,296,Other countries
+DEU,Germany,7239,1217,135,Other countries
+ITA,Italy,3755,1332,212,Other countries
+IRL,Ireland,3367,829,53,Other countries
+BEL,Belgium,2317,458,68,Other countries
+BRA,Brazil,2215,828,126,Other countries
+NLD,Netherlands,2094,387,51,Other countries
+USA,United States,2088,500,89,Other countries
+CHE,Switzerland,1723,427,58,Other countries
+CN,China,1263,241,26,Other countries
+AUT,Austria,1260,229,17,Other countries
+SWE,Sweden,1019,227,36,Other countries
+CHN,China,998,462,87,Other countries
+POL,Poland,875,176,23,Other countries
+ISR,Israel,669,169,24,Other countries
+RUS,Russia,627,239,34,Other countries
+NOR,Norway,606,181,11,Other countries
+ROU,Romania,500,134,17,Other countries
+Unknown,Unknown,459,43,21,Other countries
+FIN,Finland,446,69,10,Other countries
+DNK,Denmark,435,109,7,Other countries
+AUS,Australia,426,107,12,Other countries
+AGO,Angola,361,205,95,Other countries

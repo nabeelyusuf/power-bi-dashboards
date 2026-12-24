@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "London cycle hire"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2da0000d-e763-59fb-a47d-2ae77875bd0d"
+  }
+}

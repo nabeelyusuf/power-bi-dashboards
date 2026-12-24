@@ -1,0 +1,16 @@
+relationship dc82a50c-c711-546d-be3c-0d3bb7ce6884
+	fromColumn: 'Customer Months'.'Customer ID'
+	toColumn: Customers.'Customer ID'
+
+relationship 44670d38-9604-5c70-8c03-1591ff0ab35f
+	fromColumn: 'Customer Months'.Month
+	toColumn: Date.Date
+
+relationship e286f08c-1c76-5585-86f6-92ea8b9cdebf
+	fromColumn: Monthly.Month
+	toColumn: Date.Date
+
+relationship 7f0788b9-dfa9-5968-9cdb-a43395ab8f4f
+	fromColumn: Customers.'Revenue Decile'
+	toColumn: 'Spend Group'.'Revenue Decile'
+

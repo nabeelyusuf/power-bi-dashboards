@@ -1,0 +1,40 @@
+/// Flat or maisonette, terraced house, semi-detached house.
+table 'Home Type'
+	lineageTag: 3a00c003-d06c-559a-8ad7-b34d269cd2e9
+
+	column 'Home Type'
+		dataType: string
+		lineageTag: 56961eb7-6059-589f-8be7-925d99085d73
+		summarizeBy: none
+		sourceColumn: Home Type
+		sortByColumn: 'Home Type Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Home Type Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d16eb9a4-8219-5ed0-9c32-aefd4b8b4eb6
+		summarizeBy: none
+		sourceColumn: Home Type Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Home Type' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [#"Home Type" = text, #"Home Type Order" = Int64.Type],
+				        {
+				            {"Flat or maisonette", 1},
+				            {"Terraced house", 2},
+				            {"Semi-detached house", 3}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

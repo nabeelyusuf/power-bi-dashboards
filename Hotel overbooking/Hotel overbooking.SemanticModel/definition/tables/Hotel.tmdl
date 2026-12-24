@@ -1,0 +1,39 @@
+/// The two hotels. Shared dimension.
+table Hotel
+	lineageTag: 35346ae5-befb-5b98-ba81-1c00867a03c9
+
+	column Hotel
+		dataType: string
+		lineageTag: 2537b011-5056-54b3-8f96-f29c51809653
+		summarizeBy: none
+		sourceColumn: Hotel
+		sortByColumn: 'Hotel Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hotel Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ed673934-299b-5aa6-a52f-2b92a8a8878f
+		summarizeBy: none
+		sourceColumn: Hotel Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Hotel = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Hotel = text, #"Hotel Order" = Int64.Type],
+				        {
+				            {"City hotel", 1},
+				            {"Resort hotel", 2}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,56 @@
+/// Region, north to south. The label carries the 2025 count of councils within reach.
+table Region
+	lineageTag: 8781149e-fad8-516b-ad7e-0c1d52c8d255
+
+	column Region
+		dataType: string
+		lineageTag: 263096ff-a77b-5a2c-bef8-e832c9e53ef8
+		summarizeBy: none
+		sourceColumn: Region
+		sortByColumn: 'Region Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Label'
+		dataType: string
+		lineageTag: 671bed10-74c9-513a-a0b3-2b686b51b835
+		summarizeBy: none
+		sourceColumn: Region Label
+		sortByColumn: 'Region Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7dd39a10-8bf4-5638-96c5-532ea3d0cd36
+		summarizeBy: none
+		sourceColumn: Region Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Region = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Region = text, #"Region Label" = text, #"Region Order" = Int64.Type],
+				        {
+				            {"North East", "North East · 11 of 12 (2025)", 1},
+				            {"North West", "North West · 26 of 35 (2025)", 2},
+				            {"Yorkshire and The Humber", "Yorkshire and The Humber · 11 of 15 (2025)", 3},
+				            {"Wales", "Wales · 15 of 22 (2025)", 4},
+				            {"East Midlands", "East Midlands · 14 of 35 (2025)", 5},
+				            {"West Midlands", "West Midlands · 5 of 30 (2025)", 6},
+				            {"South West", "South West · 0 of 26 (2025)", 7},
+				            {"East of England", "East of England · 0 of 45 (2025)", 8},
+				            {"South East", "South East · 0 of 64 (2025)", 9},
+				            {"London", "London · 0 of 32 (2025)", 10}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

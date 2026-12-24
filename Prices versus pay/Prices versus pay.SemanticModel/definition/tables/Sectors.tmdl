@@ -1,0 +1,102 @@
+/// AWE regular pay by sector, January 2021 and September 2026, against CPIH. Fact table.
+table Sectors
+	lineageTag: bb350c91-f05d-574e-a238-8681f6775f9b
+
+	/// Regular pay change against CPIH by sector.
+	measure 'Real Pay Change' = AVERAGE(Sectors[Real Change])
+		formatString: +0.0%;-0.0%
+		displayFolder: Pay
+		lineageTag: a53d28b6-acda-5d52-8ef9-f698743f0200
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Sector
+		dataType: string
+		lineageTag: 5c555714-c565-5146-ba5a-89437a29a969
+		summarizeBy: none
+		sourceColumn: sector
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pay Jan 2021'
+		dataType: double
+		lineageTag: 18539864-7813-5e54-8865-846b82f843c2
+		summarizeBy: none
+		sourceColumn: pay_jan21
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pay Sep 2026'
+		dataType: double
+		lineageTag: ec580b45-8441-5c2f-8e2d-9d9b4679b826
+		summarizeBy: none
+		sourceColumn: pay_end
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pay Change'
+		dataType: double
+		lineageTag: 9227fa91-6e07-58d0-af1d-38fa5fce9b34
+		summarizeBy: none
+		sourceColumn: pay_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Real Change'
+		dataType: double
+		lineageTag: 7371daf7-2fc2-5427-bca3-a976745a2cce
+		summarizeBy: none
+		sourceColumn: real_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pay Needed'
+		dataType: double
+		lineageTag: 1968cef8-b2dd-566d-a55e-8290c69c98a7
+		summarizeBy: none
+		sourceColumn: needed
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Direction
+		dataType: string
+		lineageTag: a0fc6ae2-2f13-52b1-853f-8eb31a68af10
+		summarizeBy: none
+		sourceColumn: direction
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Sectors = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "sectors.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"sector", type text},
+				            {"pay_jan21", type number},
+				            {"pay_end", type number},
+				            {"pay_change", type number},
+				            {"real_change", type number},
+				            {"needed", type number},
+				            {"direction", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Rent or buy"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d8e9cd56-129f-506f-8b08-e66d58e46ff3"
+  }
+}

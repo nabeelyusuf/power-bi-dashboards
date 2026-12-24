@@ -1,0 +1,24 @@
+relationship b302e407-8f94-59bd-85ee-3f9be24b49e8
+	fromColumn: 'Councils by Year'.'Council Code'
+	toColumn: Councils.'Council Code'
+
+relationship c701a8e6-b6b3-53c1-8b59-e66b77f156d6
+	fromColumn: 'Councils by Year'.Year
+	toColumn: Years.Year
+
+relationship 07595d39-ff7a-5c27-adab-0541b3bcecf3
+	fromColumn: Councils.'Region Name'
+	toColumn: Region.Region
+
+relationship 26a52697-d648-500c-972d-3012d0caef65
+	fromColumn: Sales.'Region Name'
+	toColumn: Region.Region
+
+relationship 7c9c3743-d12f-5054-b87b-743962523de4
+	fromColumn: Sales.'Sale Year'
+	toColumn: Years.Year
+
+relationship 8599e269-3e38-5880-a617-65a553c6a217
+	fromColumn: Sales.'Sale Date'
+	toColumn: Date.Date
+

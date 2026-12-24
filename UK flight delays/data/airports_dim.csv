@@ -1,0 +1,27 @@
+airport,icao,lat,lon
+Heathrow,EGLL,51.4707,-0.4599
+Gatwick,EGKK,51.1487,-0.1857
+Manchester,EGCC,53.3494,-2.2795
+Stansted,EGSS,51.885,0.235
+Edinburgh,EGPH,55.9501,-3.3723
+Luton,EGGW,51.8747,-0.3683
+Birmingham,EGBB,52.4539,-1.748
+Bristol,EGGD,51.3823,-2.7165
+Glasgow,EGPF,55.8719,-4.4331
+London City,EGLC,51.5053,0.0553
+Belfast International,EGAA,54.6575,-6.2158
+Newcastle,EGNT,55.038,-1.6896
+Liverpool,EGGP,53.3349,-2.8496
+Leeds Bradford,EGNM,53.8659,-1.6606
+Belfast City,EGAC,54.6181,-5.8725
+Aberdeen,EGPD,57.2019,-2.1978
+East Midlands,EGNX,52.8311,-1.3281
+Jersey,EGJJ,49.2079,-2.1955
+Southampton,EGHI,50.9503,-1.3568
+Bournemouth,EGHH,50.7805,-1.8396
+Isle of Man,EGNS,54.0831,-4.6239
+Cardiff,EGFF,51.3967,-3.3433
+Exeter,EGTE,50.7343,-3.414
+Southend,EGMC,51.5706,0.6936
+Teesside,EGNV,54.5092,-1.4294
+Doncaster Sheffield,GB-1212,53.4753,-1.0043

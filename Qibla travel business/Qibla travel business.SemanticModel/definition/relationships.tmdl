@@ -1,0 +1,20 @@
+relationship 0f8852a7-b295-554a-89c4-a3fefa3323fd
+	fromColumn: Bookings.'Booking Date'
+	toColumn: Date.Date
+
+relationship 322c8121-2018-5bda-a4ac-91660c3a24fb
+	fromColumn: Marketing.Month
+	toColumn: Date.Date
+
+relationship aec31ca2-9f00-5167-a916-e4df255e0312
+	fromColumn: Operations.Month
+	toColumn: Date.Date
+
+relationship 6588f7f4-ab6f-5031-8bbd-2320af63f409
+	fromColumn: Bookings.Channel
+	toColumn: Channel.Channel
+
+relationship d9463049-8192-504e-bf20-61f3d46163a2
+	fromColumn: Marketing.Channel
+	toColumn: Channel.Channel
+

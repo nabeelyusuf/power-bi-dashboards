@@ -1,0 +1,39 @@
+/// Dry or wet (1 mm+ of rain, 7-10am). Dimension shared by Mornings and Hour Profile.
+table 'Morning Type'
+	lineageTag: 53cdd91a-3587-51fe-bb37-1a845514899e
+
+	column Morning
+		dataType: string
+		lineageTag: ef7339ba-1489-5edf-b578-a6117c705104
+		summarizeBy: none
+		sourceColumn: Morning
+		sortByColumn: 'Morning Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Morning Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: edc5342f-cc33-5e58-b426-d98423cf472c
+		summarizeBy: none
+		sourceColumn: Morning Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Morning Type' = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Morning = text, #"Morning Order" = Int64.Type],
+				        {
+				            {"Dry morning", 1},
+				            {"Wet morning", 2}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,109 @@
+/// Calendar, one row per day. Marked as the date table.
+table Date
+	lineageTag: 42c24a88-7ad0-52c2-b2a5-37a0f5638d49
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 170f9887-9f35-5a21-9435-04dd761a7977
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year = YEAR([Date])
+		dataType: int64
+		formatString: 0
+		lineageTag: a82f2cac-4bf6-5c90-a270-3aa459291eab
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter = "Q" & QUARTER([Date])
+		dataType: string
+		lineageTag: 9ebd60f8-9d2f-5507-b342-70c5e78dd22d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number' = MONTH([Date])
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6d218f0e-57c2-5374-9935-a4fbd992efc4
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month = FORMAT([Date], "MMM")
+		dataType: string
+		lineageTag: a0f28e9b-f1de-56fb-b7b1-36ee2f9e4107
+		summarizeBy: none
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start' = DATE(YEAR([Date]), MONTH([Date]), 1)
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: c1a19b4c-1732-551e-a2f9-fb8b2e0c53ed
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Year Month' = FORMAT([Date], "YYYY-MM")
+		dataType: string
+		lineageTag: c15c157d-2f7b-50c9-a277-019c8494611d
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekday Number' = WEEKDAY('Date'[Date], 2)
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dfdbed22-e91d-52a5-ae31-28e9bcdcec86
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday = FORMAT('Date'[Date], "dddd")
+		dataType: string
+		lineageTag: a8e41dc5-3e45-5229-812f-a8d14b3bad49
+		summarizeBy: none
+		sortByColumn: 'Weekday Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Pay arrives on the 28th: the most recent 28th on or before this day.
+	column 'Last Payday' =
+			VAR d = 'Date'[Date]
+			VAR base = IF(DAY(d) >= 28, d, EDATE(d, -1))
+			RETURN
+			    DATE(YEAR(base), MONTH(base), 28)
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 05d6f5e9-d8bd-5de2-ab2e-bc43e5e720b9
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Week 1 = the seven days from payday; week 4 = everything from day 22 on.
+	column 'Week After Payday' = "Week " & MIN(4, INT(DATEDIFF('Date'[Last Payday], 'Date'[Date], DAY) / 7) + 1)
+		dataType: string
+		lineageTag: ed8e97d2-a214-5b7a-ae55-694dba065298
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Date = calculated
+		mode: import
+		source = CALENDAR(DATE(2025, 1, 1), DATE(2026, 12, 31))
+
+	annotation PBI_Id = 0f2652e132c656ddbc08ba31508adb01
+

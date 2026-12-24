@@ -1,0 +1,9 @@
+type,measure,premium_pct,councils
+Detached,National comparison,-3.3,210
+Semi-detached,National comparison,6.2,185
+Terraced,National comparison,15.6,97
+Flat,National comparison,67.2,103
+Detached,Same-council comparison,5.055133777335696,210
+Semi-detached,Same-council comparison,13.22916666666667,185
+Terraced,Same-council comparison,28.099173553719005,97
+Flat,Same-council comparison,41.78571428571429,103

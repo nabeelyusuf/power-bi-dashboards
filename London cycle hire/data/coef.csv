@@ -1,0 +1,12 @@
+factor,effect,kind
+Tuesday (vs Monday),2479,Calendar
+Wednesday,2448,Calendar
+Thursday,2504,Calendar
+Friday,-658,Calendar
+Saturday,-4035,Calendar
+Sunday,-6463,Calendar
+Bank holiday,-6204,Calendar
+Christmas fortnight,-10079,Calendar
+Tube strike day,13336,Calendar
+5°C warmer,2190,Weather
+10 mm of rain,-4980,Weather

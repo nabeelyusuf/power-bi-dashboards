@@ -1,0 +1,16 @@
+relationship b8298370-3497-5822-831a-7c38907f31d1
+	fromColumn: Mornings.Date
+	toColumn: Date.Date
+
+relationship 49024906-b64f-5f34-87e6-055c35af3574
+	fromColumn: Daily.Date
+	toColumn: Date.Date
+
+relationship 82e5b6b5-5052-5a02-a291-13aa0b39a387
+	fromColumn: Mornings.Morning
+	toColumn: 'Morning Type'.Morning
+
+relationship f0898d4e-7848-5f3f-9a9c-2c69eecce7f4
+	fromColumn: 'Hour Profile'.Morning
+	toColumn: 'Morning Type'.Morning
+

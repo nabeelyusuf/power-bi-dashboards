@@ -1,0 +1,265 @@
+/// One row per customer, with recency / frequency / monetary scores and segment. Dimension for Customer Months.
+table Customers
+	lineageTag: 4d41924e-bcb5-5e80-8e3d-c6a3490b8991
+
+	measure 'Customers Count' = COUNTROWS(Customers)
+		formatString: #,##0
+		displayFolder: Customers
+		lineageTag: 3daf50cb-7193-54a9-859d-c5aeddb0355a
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Total spend of the customers in view.
+	measure Revenue = SUM(Customers[Customer Revenue])
+		formatString: \£#,##0
+		displayFolder: Revenue
+		lineageTag: 652200bf-d4de-58ec-83de-0b7824698baf
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Total spend, in thousands of pounds.
+	measure 'Past Spend (£k)' = DIVIDE([Revenue], 1000)
+		formatString: \£#,##0\k
+		displayFolder: Revenue
+		lineageTag: 7049f2ae-28f0-5d0a-a6bf-5f86e4b2e16b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of the revenue of all customers.
+	measure 'Revenue Share' = DIVIDE([Revenue], CALCULATE([Revenue], ALL(Customers), ALL('Spend Group')))
+		formatString: 0%
+		displayFolder: Revenue
+		lineageTag: a067a697-ee3b-5284-82e4-a76147fd994f
+
+	/// Share of all customers.
+	measure 'Customer Share' = DIVIDE([Customers Count], CALCULATE([Customers Count], ALL(Customers), ALL('Spend Group')))
+		formatString: 0%
+		displayFolder: Customers
+		lineageTag: f8f73218-5aa5-5d00-8c56-eecb7749e6c5
+
+	/// Running total of revenue share, biggest spenders first.
+	measure 'Cumulative Revenue Share' =
+			VAR upto = MAX('Spend Group'[Decile Order])
+			VAR running = CALCULATE([Revenue], ALL(Customers), ALL('Spend Group'), 'Spend Group'[Decile Order] <= upto)
+			RETURN
+			    IF(NOT ISEMPTY(Customers), DIVIDE(running, CALCULATE([Revenue], ALL(Customers), ALL('Spend Group'))))
+		formatString: 0%
+		displayFolder: Revenue
+		lineageTag: 52cbc356-9943-520b-bcae-4c2fafff9d83
+
+	measure 'Days Since Last Order' = AVERAGE(Customers[Recency Days])
+		formatString: #,##0
+		displayFolder: Customers
+		lineageTag: 79315e44-3711-5462-8d8e-7ba35fe908f1
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Orders = SUM(Customers[Order Count])
+		formatString: #,##0
+		displayFolder: Customers
+		lineageTag: ad5deb1b-148f-5d33-9ef6-058a2f53c3f6
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: 0bcfb6cb-cd22-54ae-bdff-a8352e1d8364
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 1d221fff-558c-5b01-97a5-2d53c728d386
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'UK or Rest of World'
+		dataType: string
+		lineageTag: 39543cd7-a9ef-5861-989f-6a3b977c035e
+		summarizeBy: none
+		sourceColumn: is_uk
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'First Purchase'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 98b45027-8761-512d-84e5-963f10f87427
+		summarizeBy: none
+		sourceColumn: first_purchase
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Last Purchase'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 023247ab-51dd-55b9-9673-475519c038f6
+		summarizeBy: none
+		sourceColumn: last_purchase
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Order Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: cc536d5e-5db2-5b68-adb0-35252f011770
+		summarizeBy: none
+		sourceColumn: orders
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Revenue'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: f5cfbbac-60cf-5959-86a4-51664a498d72
+		summarizeBy: none
+		sourceColumn: revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Recency Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: a02edd23-27ec-5f3d-a29e-e43467623054
+		summarizeBy: none
+		sourceColumn: recency_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Recency Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b3454ea-1e90-5a47-a0e2-bd8781ea1a86
+		summarizeBy: none
+		sourceColumn: R
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Frequency Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1181971b-c7c0-5e45-bbc8-64ad02f5c43c
+		summarizeBy: none
+		sourceColumn: F
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Monetary Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 6845e608-c7a4-522a-b4f2-7213f1b4a611
+		summarizeBy: none
+		sourceColumn: M
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: 736a9556-f9e0-56f9-b65c-50b6e95d657b
+		summarizeBy: none
+		sourceColumn: segment
+		sortByColumn: 'Segment Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cohort
+		dataType: string
+		lineageTag: b7a73160-ff57-5751-ab87-51dedc7ae273
+		summarizeBy: none
+		sourceColumn: cohort
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Revenue Decile'
+		dataType: string
+		isHidden
+		lineageTag: 8f38bd6b-5413-5167-a857-88c65673ce4a
+		summarizeBy: none
+		sourceColumn: revenue_decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Win-back Rank'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3640bf79-04f0-566b-8e62-3a06445fdbe6
+		summarizeBy: none
+		sourceColumn: winback_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Segment Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d0266f82-b365-5647-bf3a-d9336edf0d83
+		summarizeBy: none
+		sourceColumn: Segment Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Win-back List' = IF(Customers[Segment] IN {"At risk", "Can't lose"}, "Lapsed regular", "Everyone else")
+		dataType: string
+		lineageTag: 156d34ea-bdb0-5267-94f5-fa1d452877bf
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer Label' = "#" & Customers[Customer ID] & " · " & IF(Customers[Country] = "United Kingdom", "UK", Customers[Country])
+		dataType: string
+		lineageTag: 0554cb98-08aa-5b98-b047-34dd5a75b341
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Quarter of the first order.
+	column 'Cohort Quarter' = YEAR(Customers[First Purchase]) & " Q" & QUARTER(Customers[First Purchase])
+		dataType: string
+		lineageTag: 13208dbd-9ac5-59c9-8d05-795863504915
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "customers.csv"), [Delimiter = ",", Columns = 15, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"CustomerID", type text},
+				            {"country", type text},
+				            {"is_uk", type text},
+				            {"first_purchase", type date},
+				            {"last_purchase", type date},
+				            {"orders", Int64.Type},
+				            {"revenue", type number},
+				            {"recency_days", Int64.Type},
+				            {"R", Int64.Type},
+				            {"F", Int64.Type},
+				            {"M", Int64.Type},
+				            {"segment", type text},
+				            {"cohort", type text},
+				            {"revenue_decile", type text},
+				            {"winback_rank", Int64.Type}
+				        },
+				        "en-US"
+				    ),
+				    #"Added Segment Order" = Table.AddColumn(#"Changed Type", "Segment Order", each let position = List.PositionOf({"Champions", "Loyal", "Can't lose", "At risk", "Promising", "New", "Hibernating", "Lost"}, [segment]) in if position < 0 then 9 else position + 1, Int64.Type)
+				in
+				    #"Added Segment Order"
+
+	annotation PBI_ResultType = Table
+

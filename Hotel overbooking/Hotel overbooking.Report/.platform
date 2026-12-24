@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Hotel overbooking"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e4589f54-7f9f-53d7-924d-f16431478262"
+  }
+}

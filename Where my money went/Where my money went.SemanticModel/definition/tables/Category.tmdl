@@ -1,0 +1,57 @@
+/// Spending category and the wider group used on the charts. Income and savings transfers are "Not spending". Dimension.
+table Category
+	lineageTag: 2ffc40e9-d3b7-5723-b4c5-e763150f2081
+
+	column Category
+		dataType: string
+		lineageTag: 4976585f-d031-5426-b318-711abfffbc2a
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Category Group'
+		dataType: string
+		lineageTag: 4f8ec78c-d031-5a62-9163-42356c6488cb
+		summarizeBy: none
+		sourceColumn: Category Group
+		sortByColumn: 'Group Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Group Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7b15979b-54f5-57f9-9155-33b614357cd0
+		summarizeBy: none
+		sourceColumn: Group Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Category = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Category = text, #"Category Group" = text, #"Group Order" = Int64.Type],
+				        {
+				            {"Bills", "Housing & bills", 1},
+				            {"Coffee", "Coffee", 7},
+				            {"Drinks out", "Drinks out", 6},
+				            {"Eating out", "Eating out", 5},
+				            {"Groceries", "Groceries", 3},
+				            {"Housing", "Housing & bills", 1},
+				            {"Income", "Not spending", 9},
+				            {"Savings", "Not spending", 9},
+				            {"Shopping", "Other", 8},
+				            {"Subscriptions", "Subscriptions", 2},
+				            {"Transport", "Transport", 4},
+				            {"Travel", "Other", 8}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

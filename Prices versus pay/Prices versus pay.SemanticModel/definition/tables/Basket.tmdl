@@ -1,0 +1,43 @@
+/// Part of the shopping basket. Dimension for Items.
+table Basket
+	lineageTag: a5da2f57-0159-5bff-bc2d-a1e7b32a6a21
+
+	column Basket
+		dataType: string
+		lineageTag: bb1fedc9-8bbe-54c5-b4f3-2eeea6b05d67
+		summarizeBy: none
+		sourceColumn: Basket
+		sortByColumn: 'Basket Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Basket Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 792d8d34-e151-5a71-bd65-df80f4fce41e
+		summarizeBy: none
+		sourceColumn: Basket Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Basket = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Basket = text, #"Basket Order" = Int64.Type],
+				        {
+				            {"Food cupboard", 1},
+				            {"Fresh & chilled", 2},
+				            {"Home", 3},
+				            {"Eating out", 4},
+				            {"Getting about", 5},
+				            {"Family", 6}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

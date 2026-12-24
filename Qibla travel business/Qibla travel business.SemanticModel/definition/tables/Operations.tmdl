@@ -1,0 +1,152 @@
+/// One row per month: team size, bookings, quote speed, operating phase (synthetic). Fact table.
+table Operations
+	lineageTag: 798905c8-41fb-5379-a36a-eae89a9cdec2
+
+	/// Bookings from the monthly operations log. Equals [Bookings]; use it when splitting by Operating Phase.
+	measure 'Bookings Logged' = SUM(Operations[Monthly Bookings])
+		formatString: #,##0
+		displayFolder: Operations
+		lineageTag: 53aa2c5f-148e-5b23-a0cb-9b0325fbdc81
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Average Bookings per Month' = AVERAGE(Operations[Monthly Bookings])
+		formatString: #,##0.0
+		displayFolder: Operations
+		lineageTag: 524aa091-e0f2-54e4-9532-aa53b2543c44
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Average Team Size' = AVERAGE(Operations[Team Size])
+		formatString: #,##0.0
+		displayFolder: Operations
+		lineageTag: 4a70708e-3ffd-55c2-8350-12e34c148e58
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Bookings divided by team size, per staff member per month.
+	measure 'Bookings per Staff Member' = DIVIDE(SUM(Operations[Monthly Bookings]), SUM(Operations[Team Size]))
+		formatString: #,##0.0
+		displayFolder: Operations
+		lineageTag: 9f4be1f1-8ed1-5160-be87-f27a6948b2f0
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Average minutes to send a quote.
+	measure 'Quote Response (minutes)' = AVERAGE(Operations[Avg Quote Response (minutes)])
+		formatString: #,##0
+		displayFolder: Operations
+		lineageTag: 6ea09cfb-0cf5-540b-ad54-f0e1b23c0f39
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Month
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 7f8629e0-5c75-5751-b2e7-5b02deca2143
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Team Size'
+		dataType: int64
+		formatString: 0
+		lineageTag: 71827f74-6a1e-5033-aa6d-7f8eae8c349b
+		summarizeBy: none
+		sourceColumn: Team Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Monthly Bookings'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 537eb2b0-ef95-5797-898b-40f1dd33c71d
+		summarizeBy: none
+		sourceColumn: Bookings
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bookings per Staff Member (logged)'
+		dataType: double
+		isHidden
+		lineageTag: 65339688-7c91-5371-9a74-40390073e14c
+		summarizeBy: none
+		sourceColumn: Bookings per Staff Member
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Avg Quote Response (minutes)'
+		dataType: double
+		lineageTag: 3ef638ab-ae21-5a4a-a36d-144de29726dc
+		summarizeBy: none
+		sourceColumn: Avg Quote Response (minutes)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Revenue (GBP)'
+		dataType: int64
+		isHidden
+		formatString: \£#,##0
+		lineageTag: 54a428c4-3d82-5bcb-8a41-992be1059c8c
+		summarizeBy: none
+		sourceColumn: Revenue (GBP)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Operating Phase'
+		dataType: string
+		lineageTag: 6d5ac3a4-6351-5d17-bea0-cb2e42826fe4
+		summarizeBy: none
+		sourceColumn: Operating Phase
+		sortByColumn: 'Phase Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Phase Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 06e88ba7-c854-5dc7-9ecb-d67e2e69b184
+		summarizeBy: none
+		sourceColumn: Phase Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Operations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "qibla_operations_synthetic.csv"), [Delimiter = ",", Columns = 7, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"Month", type date},
+				            {"Team Size", Int64.Type},
+				            {"Bookings", Int64.Type},
+				            {"Bookings per Staff Member", type number},
+				            {"Avg Quote Response (minutes)", type number},
+				            {"Revenue (GBP)", Int64.Type},
+				            {"Operating Phase", type text}
+				        },
+				        "en-US"
+				    ),
+				    #"Added Phase Order" = Table.AddColumn(#"Changed Type", "Phase Order", each let position = List.PositionOf({"Manual", "Booking platform", "Platform + flight-search agents"}, [Operating Phase]) in if position < 0 then 4 else position + 1, Int64.Type)
+				in
+				    #"Added Phase Order"
+
+	annotation PBI_ResultType = Table
+

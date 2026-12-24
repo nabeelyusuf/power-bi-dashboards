@@ -1,0 +1,197 @@
+/// ONS Family Spending table A1: average weekly spend per UK household on four items, FYE 2019-2025. Fact table.
+table 'Spend Ratio'
+	lineageTag: 007209e3-ebbd-5794-ba8a-58edda8dc3b4
+
+	/// Average weekly spend on package holidays abroad for every £1 on alcoholic drinks away from home.
+	measure 'Holiday per Drinks Pound' = DIVIDE(SUM('Spend Ratio'[Package Abroad GBP]), SUM('Spend Ratio'[Drinks Out GBP]))
+		formatString: \£0.00
+		displayFolder: Spending
+		lineageTag: 885cda0c-d9d9-59b8-a4f8-1e6a3038acfa
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Change in the holiday-per-drinks ratio against the survey year before.
+	measure 'Ratio Change on Year' = VAR y = MAX('Survey Year'[FYE]) RETURN [Holiday per Drinks Pound] - CALCULATE([Holiday per Drinks Pound], REMOVEFILTERS('Survey Year'), 'Survey Year'[FYE] = y - 1)
+		formatString: +\£0.00;-\£0.00
+		displayFolder: Spending
+		lineageTag: d725a1b7-4f2f-56a8-84b4-2d28fcd53aad
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'FYE Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7eaba89b-595c-5192-a3d2-52e9a831289b
+		summarizeBy: none
+		sourceColumn: fye
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Survey Period'
+		dataType: string
+		lineageTag: dfa19085-8e79-5bab-9f56-b3a8f8dd5330
+		summarizeBy: none
+		sourceColumn: survey_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Label'
+		dataType: string
+		lineageTag: 49d6972f-b910-5cbb-9f4b-88c35d9ffcb3
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Drinks Out GBP'
+		dataType: double
+		lineageTag: 98239164-5e78-5970-90f0-3bc93f8bae16
+		summarizeBy: none
+		sourceColumn: drinks_out
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Package Abroad GBP'
+		dataType: double
+		lineageTag: ecd8854c-8511-5b18-b5d4-52f5f91a6ce9
+		summarizeBy: none
+		sourceColumn: package_abroad
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Restaurant Meals GBP'
+		dataType: double
+		lineageTag: 0be0811e-8625-50fa-9ed1-348f702526c7
+		summarizeBy: none
+		sourceColumn: restaurant_meals
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Spend GBP'
+		dataType: double
+		lineageTag: 19bd8bb4-bae9-5efd-a13f-829c35cb9990
+		summarizeBy: none
+		sourceColumn: total_spend
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Ratio (file)'
+		dataType: double
+		isHidden
+		lineageTag: c8bd466a-5cdd-5278-aa85-d21d49edc973
+		summarizeBy: none
+		sourceColumn: holiday_per_drinks_pound
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Drinks Share'
+		dataType: double
+		lineageTag: 5eac55a7-ab28-5ce2-adc6-00ec6f93694c
+		summarizeBy: none
+		sourceColumn: drinks_share
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Package Share'
+		dataType: double
+		lineageTag: e86df378-3ec0-524b-bf5d-4f0165c4b9ad
+		summarizeBy: none
+		sourceColumn: package_share
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Restaurant Share'
+		dataType: double
+		lineageTag: 47c3abfe-840a-537e-93c5-5f7adc283e01
+		summarizeBy: none
+		sourceColumn: restaurant_share
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Drinks Recording'
+		dataType: double
+		lineageTag: f3ce48e2-a86d-5e8f-875c-61292056d94b
+		summarizeBy: none
+		sourceColumn: drinks_recording
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Package Recording'
+		dataType: double
+		lineageTag: 7f970b4c-1537-5193-8f83-24045eeb69ae
+		summarizeBy: none
+		sourceColumn: package_recording
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Restaurant Recording'
+		dataType: double
+		lineageTag: a75edc49-336d-5ca3-a389-8aed046ccf91
+		summarizeBy: none
+		sourceColumn: restaurant_recording
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Pandemic Flag'
+		dataType: string
+		lineageTag: b1369cd0-5ade-5806-9f1e-40b34e3b3142
+		summarizeBy: none
+		sourceColumn: pandemic
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Spend Ratio' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "spend_ratio.csv"), [Delimiter = ",", Columns = 15, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"fye", Int64.Type},
+				            {"survey_year", type text},
+				            {"label", type text},
+				            {"drinks_out", type number},
+				            {"package_abroad", type number},
+				            {"restaurant_meals", type number},
+				            {"total_spend", type number},
+				            {"holiday_per_drinks_pound", type number},
+				            {"drinks_share", type number},
+				            {"package_share", type number},
+				            {"restaurant_share", type number},
+				            {"drinks_recording", type number},
+				            {"package_recording", type number},
+				            {"restaurant_recording", type number},
+				            {"pandemic", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

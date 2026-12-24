@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Checkout AB test"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "060de20e-5217-5cae-8b74-f8682b0f12c0"
+  }
+}

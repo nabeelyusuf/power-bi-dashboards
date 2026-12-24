@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Young voters"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "365a04d4-e5c3-5e15-b6d4-69d31a36fdfc"
+  }
+}

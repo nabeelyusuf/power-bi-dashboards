@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Qibla travel business"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "232c0f31-dd08-5575-9336-e5ad4594c6fc"
+  }
+}

@@ -1,0 +1,215 @@
+/// One row per docking station: bikes leaving and arriving on a typical working-day morning and evening, Oct-Nov 2025.
+table 'Dock Flows'
+	lineageTag: 4b47cf7e-904f-55d8-9903-6a240d9e7210
+
+	/// Bikes arriving minus bikes leaving, 6-10am, typical working day.
+	measure 'Net Bikes per Morning' = SUM('Dock Flows'[Morning Net])
+		formatString: #,##0
+		displayFolder: Docks
+		lineageTag: 951b57ac-bc78-563f-926d-b60a8f0fe41f
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Bikes Leaving' = SUM('Dock Flows'[Morning Out])
+		formatString: #,##0
+		displayFolder: Docks
+		lineageTag: b2b7d1e8-b50e-5301-85c9-28c166c31c61
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Bikes Arriving' = SUM('Dock Flows'[Morning In])
+		formatString: #,##0
+		displayFolder: Docks
+		lineageTag: 21c75ec2-a738-5608-a637-42e7ee7868ec
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Docks = SUM('Dock Flows'[Dock Count])
+		formatString: #,##0
+		displayFolder: Docks
+		lineageTag: f3e18460-3ac8-565d-a4c9-f36ab284baaa
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Stations = COUNTROWS('Dock Flows')
+		formatString: #,##0
+		displayFolder: Docks
+		lineageTag: 44e160cd-fc2d-575f-9b1d-56fea201df64
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Imbalance = ABS([Net Bikes per Morning])
+		formatString: #,##0
+		displayFolder: Docks
+		lineageTag: e52893d3-60b5-5cc3-90fd-8d7420125f9b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Station
+		dataType: string
+		lineageTag: 2a69091e-807c-539b-83e9-30a22197af11
+		summarizeBy: none
+		sourceColumn: station
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Morning Out'
+		dataType: double
+		lineageTag: acb8c776-2d35-58e4-9f5b-ce51ec69d242
+		summarizeBy: none
+		sourceColumn: am_out
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Morning In'
+		dataType: double
+		lineageTag: ebe19665-8cf6-5d63-a116-778990b98f6e
+		summarizeBy: none
+		sourceColumn: am_in
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Evening Out'
+		dataType: double
+		lineageTag: 3c5e5afd-7728-58de-9dff-b6a64f95108c
+		summarizeBy: none
+		sourceColumn: pm_out
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Evening In'
+		dataType: double
+		lineageTag: 41e13364-001d-5f25-a4f2-1fb5f2054d61
+		summarizeBy: none
+		sourceColumn: pm_in
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Morning Net'
+		dataType: double
+		lineageTag: 5157c29e-03e7-5672-bd47-723a06276424
+		summarizeBy: none
+		sourceColumn: am_net
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Evening Net'
+		dataType: double
+		lineageTag: 16c49512-08c2-5b55-9c8e-8018951dbfc6
+		summarizeBy: none
+		sourceColumn: pm_net
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Latitude
+		dataType: double
+		lineageTag: d94fcfda-64a4-5140-b6a1-d0cf5f3a6ca1
+		summarizeBy: none
+		sourceColumn: lat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitude
+		dataType: double
+		lineageTag: 8dc54ea7-9ac6-590a-a8e7-4e2921ddb23a
+		summarizeBy: none
+		sourceColumn: lon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Dock Count'
+		dataType: double
+		lineageTag: 79d37b74-5834-54a1-9962-5994941edf56
+		summarizeBy: none
+		sourceColumn: docks
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Working Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: 524ba23a-1894-5535-86c6-c76763df94e4
+		summarizeBy: none
+		sourceColumn: working_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Morning Role' = IF('Dock Flows'[Morning Net] < 0, "Empties by 10am", "Fills by 10am")
+		dataType: string
+		lineageTag: e21c0c17-b116-5aad-8665-4b9a2f1a0590
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Big Imbalance' = IF('Dock Flows'[Morning Net] <= -20 || 'Dock Flows'[Morning Net] >= 50, "Yes", "No")
+		dataType: string
+		lineageTag: e0725e94-184d-5498-bf5d-d71447b04d03
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Has Location' = IF(ISBLANK('Dock Flows'[Latitude]), "No", "Yes")
+		dataType: string
+		lineageTag: fe35f268-7a4c-5fff-9457-0cb4da54be1c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Neighbourhood: the part of the station name after the last comma.
+	column Area =
+			VAR s = 'Dock Flows'[Station]
+			VAR commas = LEN(s) - LEN(SUBSTITUTE(s, ",", ""))
+			RETURN
+			    IF(commas = 0, s, TRIM(MID(s, FIND("|", SUBSTITUTE(s, ",", "|", commas)) + 1, LEN(s))))
+		dataType: string
+		lineageTag: d6cd6f91-cb0d-5f47-bac3-0cb9a841bb26
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dock Flows' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "station_flow.csv"), [Delimiter = ",", Columns = 11, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"station", type text},
+				            {"am_out", type number},
+				            {"am_in", type number},
+				            {"pm_out", type number},
+				            {"pm_in", type number},
+				            {"am_net", type number},
+				            {"pm_net", type number},
+				            {"lat", type number},
+				            {"lon", type number},
+				            {"docks", type number},
+				            {"working_days", Int64.Type}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

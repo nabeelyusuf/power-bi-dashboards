@@ -1,0 +1,8 @@
+relationship f1422d61-8df6-5fed-8f7e-48fda4ed4376
+	fromColumn: National.month
+	toColumn: Date.Date
+
+relationship 99dfeb46-7fc7-5426-ac3b-4c4369d1ddf0
+	fromColumn: Trusts.region
+	toColumn: Region.region
+

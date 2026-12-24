@@ -1,0 +1,949 @@
+code,council,region,price,rent,mortgage,breakeven_rate,gap_2021,price_ftb,home_type,lat,lon,buy_flag
+E06000001,Hartlepool,North East,77408,485,422.43,6.83,167.13,120980,Flat or maisonette,54.67614,-1.27018,1
+E06000002,Middlesbrough,North East,75489,597,411.95,9.57,190.99,125690,Flat or maisonette,54.54467,-1.21099,1
+E06000003,Redcar and Cleveland,North East,79524,526,433.97,7.44,117.16,134327,Flat or maisonette,54.56752,-1.00608,1
+E06000004,Stockton-on-Tees,North East,86894,626,474.19,8.43,170.95,148174,Flat or maisonette,54.55687,-1.30664,1
+E06000005,Darlington,North East,96638,580,527.37,6.37,86.48,141195,Flat or maisonette,54.53534,-1.56835,1
+E06000006,Halton,North West,103327,635,563.87,6.62,137.19,171463,Flat or maisonette,53.33424,-2.68853,1
+E06000007,Warrington,North West,134632,779,734.7,5.98,113.15,214590,Flat or maisonette,53.39164,-2.56167,1
+E06000008,Blackburn with Darwen,North West,88907,602,485.18,7.7,151.74,148599,Flat or maisonette,53.7008,-2.46361,1
+E06000009,Blackpool,North West,75757,568,413.42,8.91,155.75,127873,Flat or maisonette,53.82164,-3.02199,1
+E06000010,"Kingston upon Hull, City of",Yorkshire and The Humber,78469,563,428.22,8.38,134.42,127401,Flat or maisonette,53.76921,-0.30385,1
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,103771,572,566.29,5.47,77.72,187219,Flat or maisonette,53.88112,-0.66195,1
+E06000012,North East Lincolnshire,Yorkshire and The Humber,75037,506,409.49,7.66,118.14,133837,Flat or maisonette,53.52327,-0.13911,1
+E06000013,North Lincolnshire,Yorkshire and The Humber,76985,521,420.12,7.7,115.53,158681,Flat or maisonette,53.58643,-0.52407,1
+E06000014,York,Yorkshire and The Humber,178665,1014,975.0,5.77,80.32,264554,Flat or maisonette,53.96583,-1.07376,1
+E06000015,Derby,East Midlands,110609,716,603.61,7.19,159.34,192149,Flat or maisonette,52.91464,-1.47186,1
+E06000016,Leicester,East Midlands,144382,796,787.91,5.47,30.34,217784,Flat or maisonette,52.63592,-1.1304,1
+E06000017,Rutland,East Midlands,132643,772,723.85,6.04,82.2,240697,Flat or maisonette,52.66765,-0.6263,1
+E06000018,Nottingham,East Midlands,123686,837,674.97,7.7,154.73,175064,Flat or maisonette,52.9542,-1.16667,1
+E06000019,"Herefordshire, County of",West Midlands,127498,661,695.77,4.85,51.34,226307,Flat or maisonette,52.08162,-2.73931,0
+E06000020,Telford and Wrekin,West Midlands,97974,684,534.66,8.06,160.69,189499,Flat or maisonette,52.71417,-2.48941,1
+E06000021,Stoke-on-Trent,West Midlands,90767,579,495.33,7.03,125.26,139873,Flat or maisonette,53.01706,-2.15888,1
+E06000022,Bath and North East Somerset,South West,238627,1397,1302.22,6.1,99.38,332241,Flat or maisonette,51.35604,-2.48657,1
+E06000023,"Bristol, City of",South West,239873,1514,1309.02,6.91,264.03,311179,Flat or maisonette,51.47113,-2.57742,1
+E06000024,North Somerset,South West,168583,990,919.98,6.13,93.56,245346,Flat or maisonette,51.39706,-2.75438,1
+E06000025,South Gloucestershire,South West,173561,1162,947.15,7.58,206.15,283978,Flat or maisonette,51.54672,-2.46926,1
+E06000026,Plymouth,South West,130971,802,714.73,6.58,143.62,195750,Flat or maisonette,50.40494,-4.11297,1
+E06000027,Torbay,South West,136250,715,743.53,4.97,31.38,192645,Flat or maisonette,50.47092,-3.55523,0
+E06000030,Swindon,South West,152994,913,834.91,6.3,138.72,224538,Flat or maisonette,51.57764,-1.73369,1
+E06000031,Peterborough,East of England,111366,806,607.74,8.48,214.42,204312,Flat or maisonette,52.59214,-0.26874,1
+E06000032,Luton,East of England,157820,983,861.24,6.77,116.84,266343,Flat or maisonette,51.89102,-0.42319,1
+E06000033,Southend-on-Sea,East of England,198138,1042,1081.27,5.0,52.62,270046,Flat or maisonette,51.54917,0.706923,0
+E06000034,Thurrock,East of England,189138,1083,1032.15,5.87,95.34,296723,Flat or maisonette,51.50996,0.334874,1
+E06000035,Medway,South East,167602,1017,914.63,6.48,122.85,269258,Flat or maisonette,51.44772,0.563174,1
+E06000036,Bracknell Forest,South East,212899,1192,1161.82,5.63,60.78,318648,Flat or maisonette,51.41129,-0.73364,1
+E06000037,West Berkshire,South East,209514,1117,1143.35,5.13,94.0,316593,Flat or maisonette,51.44559,-1.27365,0
+E06000038,Reading,South East,221963,1277,1211.28,5.92,110.12,306663,Flat or maisonette,51.45301,-0.99075,1
+E06000039,Slough,South East,224648,1256,1225.93,5.62,63.32,314517,Flat or maisonette,51.5035,-0.57617,1
+E06000040,Windsor and Maidenhead,South East,313657,1447,1711.67,3.72,-71.26,443030,Flat or maisonette,51.48034,-0.67541,0
+E06000041,Wokingham,South East,245516,1208,1339.81,4.34,-11.29,386486,Flat or maisonette,51.42296,-0.89935,0
+E06000042,Milton Keynes,South East,165378,1139,902.49,7.9,283.51,273450,Flat or maisonette,52.07241,-0.7407,1
+E06000043,Brighton and Hove,South East,297793,1386,1625.1,3.81,-33.19,346406,Flat or maisonette,50.8465,-0.15081,0
+E06000044,Portsmouth,South East,162348,1047,885.95,7.15,152.7,226296,Flat or maisonette,50.808,-1.07006,1
+E06000045,Southampton,South East,152267,1002,830.94,7.38,156.67,209917,Flat or maisonette,50.9212,-1.39952,1
+E06000046,Isle of Wight,South East,132343,766,722.21,5.98,12.89,194995,Flat or maisonette,50.67129,-1.33366,1
+E06000047,County Durham,North East,79043,549,431.35,8.0,144.95,126205,Flat or maisonette,54.68513,-1.84047,1
+E06000049,Cheshire East,North West,156607,826,854.63,5.02,103.3,252501,Flat or maisonette,53.16793,-2.29299,0
+E06000050,Cheshire West and Chester,North West,135876,856,741.49,6.89,126.24,224444,Flat or maisonette,53.16336,-2.70298,1
+E06000051,Shropshire,West Midlands,135019,676,736.82,4.51,36.48,225032,Flat or maisonette,52.62209,-2.73667,0
+E06000052,Cornwall,South West,145326,806,793.06,5.54,57.26,228594,Flat or maisonette,50.45022,-4.64254,1
+E06000054,Wiltshire,South West,157723,859,860.72,5.35,70.65,263131,Flat or maisonette,51.32882,-1.92655,0
+E06000055,Bedford,East of England,159355,917,869.62,5.92,123.23,273340,Flat or maisonette,52.19628,-0.45463,1
+E06000056,Central Bedfordshire,East of England,173982,995,949.44,5.85,143.81,302401,Flat or maisonette,51.99903,-0.47754,1
+E06000057,Northumberland,North East,106221,587,579.66,5.5,102.11,176154,Flat or maisonette,55.30038,-2.07523,1
+E06000058,"Bournemouth, Christchurch and Poole",South West,194631,1076,1062.13,5.5,46.56,246510,Flat or maisonette,50.74609,-1.84807,1
+E06000059,Dorset,South West,170522,842,930.56,4.37,19.85,259918,Flat or maisonette,50.79698,-2.41459,0
+E06000060,Buckinghamshire,South East,230315,1220,1256.86,5.07,88.61,349370,Flat or maisonette,51.76967,-0.80573,0
+E06000061,North Northamptonshire,East Midlands,118012,798,644.01,7.69,140.28,219539,Flat or maisonette,52.42547,-0.62504,1
+E06000062,West Northamptonshire,East Midlands,139365,860,760.53,6.67,145.35,241711,Flat or maisonette,52.26898,-1.01682,1
+E06000063,Cumberland,North West,95128,590,519.13,6.72,112.86,154218,Flat or maisonette,54.68606,-3.30797,1
+E06000064,Westmorland and Furness,North West,135484,695,739.35,4.75,55.07,196829,Flat or maisonette,54.4917,-2.71336,0
+E06000065,North Yorkshire,Yorkshire and The Humber,143177,687,781.34,4.1,27.81,219825,Flat or maisonette,54.0937,-1.55033,0
+E06000066,Somerset,South West,135139,792,737.47,6.11,85.3,231965,Flat or maisonette,51.07183,-3.29604,1
+E07000008,Cambridge,East of England,296533,1454,1618.22,4.3,-12.75,396030,Flat or maisonette,52.20017,0.126436,0
+E07000009,East Cambridgeshire,East of England,168440,832,919.2,4.38,68.5,296911,Flat or maisonette,52.35788,0.283149,0
+E07000010,Fenland,East of England,90579,670,494.3,8.75,159.25,192829,Flat or maisonette,52.53545,0.008927,1
+E07000011,Huntingdonshire,East of England,147998,863,807.64,6.06,130.47,249725,Flat or maisonette,52.35314,-0.2247,1
+E07000012,South Cambridgeshire,East of England,197177,1169,1076.02,6.24,147.99,345566,Flat or maisonette,52.10805,0.091017,1
+E07000032,Amber Valley,East Midlands,134953,644,736.46,4.04,-5.62,205960,Flat or maisonette,53.02884,-1.46219,0
+E07000033,Bolsover,East Midlands,89672,557,489.35,6.74,110.27,174407,Flat or maisonette,53.23874,-1.27228,1
+E07000034,Chesterfield,East Midlands,114513,617,624.91,5.24,74.11,182869,Flat or maisonette,53.25574,-1.40115,0
+E07000035,Derbyshire Dales,East Midlands,178012,658,971.44,1.73,-109.38,268171,Flat or maisonette,53.12327,-1.70708,0
+E07000036,Erewash,East Midlands,104533,673,570.45,7.13,132.82,195669,Flat or maisonette,52.93819,-1.35089,1
+E07000037,High Peak,East Midlands,149293,729,814.71,4.26,55.19,226935,Flat or maisonette,53.38563,-1.844,0
+E07000038,North East Derbyshire,East Midlands,126630,656,691.04,4.85,93.33,220487,Flat or maisonette,53.16243,-1.44253,0
+E07000039,South Derbyshire,East Midlands,141915,695,774.45,4.29,39.6,231224,Flat or maisonette,52.8249,-1.5348,0
+E07000040,East Devon,South West,184880,780,1008.92,2.9,-50.02,278985,Flat or maisonette,50.75761,-3.22364,0
+E07000041,Exeter,South West,165617,1045,903.79,6.91,190.3,244959,Flat or maisonette,50.71782,-3.51368,1
+E07000042,Mid Devon,South West,131392,714,717.02,5.33,25.21,233323,Flat or maisonette,50.86884,-3.5921,0
+E07000043,North Devon,South West,137751,668,751.73,4.2,-17.89,229869,Flat or maisonette,51.07621,-3.92688,0
+E07000044,South Hams,South West,190772,854,1041.07,3.44,-130.39,287722,Flat or maisonette,50.37196,-3.81996,0
+E07000045,Teignbridge,South West,149627,735,816.53,4.32,27.07,242534,Flat or maisonette,50.60981,-3.65289,0
+E07000046,Torridge,South West,132947,643,725.51,4.17,-46.87,209486,Flat or maisonette,50.90739,-4.21728,0
+E07000047,West Devon,South West,148025,678,807.79,3.65,-38.59,236870,Flat or maisonette,50.66482,-4.03358,0
+E07000061,Eastbourne,South East,176865,1020,965.18,5.94,127.26,220211,Flat or maisonette,50.77387,0.258516,1
+E07000062,Hastings,South East,139367,793,760.54,5.8,36.48,200112,Flat or maisonette,50.86724,0.578395,1
+E07000063,Lewes,South East,200487,1068,1094.08,5.12,97.72,300846,Flat or maisonette,50.83342,0.007658,0
+E07000064,Rother,South East,179555,923,979.86,4.77,64.82,255706,Flat or maisonette,50.94871,0.542937,0
+E07000065,Wealden,South East,180777,995,986.52,5.46,99.03,291788,Flat or maisonette,50.93323,0.205156,1
+E07000066,Basildon,East of England,189146,1132,1032.2,6.34,177.68,307721,Flat or maisonette,51.59037,0.475056,1
+E07000067,Braintree,East of England,153539,977,837.88,7.0,146.29,261027,Flat or maisonette,51.91635,0.575912,1
+E07000068,Brentwood,East of England,264292,1276,1442.28,4.16,74.58,373471,Flat or maisonette,51.64108,0.290091,0
+E07000069,Castle Point,East of England,169245,1052,923.59,6.75,192.68,316628,Flat or maisonette,51.56159,0.588127,1
+E07000070,Chelmsford,East of England,207628,1208,1133.05,6.04,125.75,298428,Flat or maisonette,51.73503,0.491177,1
+E07000071,Colchester,East of England,162068,956,884.43,6.18,97.9,249711,Flat or maisonette,51.87701,0.85982,1
+E07000072,Epping Forest,East of England,296026,1436,1615.45,4.2,-45.09,415027,Flat or maisonette,51.71278,0.154146,0
+E07000073,Harlow,East of England,181964,1133,993.0,6.76,164.63,286294,Flat or maisonette,51.76614,0.103888,1
+E07000074,Maldon,East of England,179987,860,982.21,4.06,23.97,317488,Flat or maisonette,51.77458,0.773106,0
+E07000075,Rochford,East of England,179330,1067,978.63,6.27,196.77,333615,Flat or maisonette,51.5909,0.683442,1
+E07000076,Tendring,East of England,130581,887,712.6,7.74,148.39,220732,Flat or maisonette,51.85674,1.108981,1
+E07000077,Uttlesford,East of England,200261,1020,1092.85,4.68,24.7,333140,Flat or maisonette,51.9359,0.294499,0
+E07000078,Cheltenham,South West,203387,990,1109.91,4.23,9.88,272435,Flat or maisonette,51.89861,-2.07515,0
+E07000079,Cotswold,South West,206987,977,1129.56,3.94,-69.29,323318,Flat or maisonette,51.77255,-1.97058,0
+E07000080,Forest of Dean,South West,129051,621,704.25,4.12,10.78,245877,Flat or maisonette,51.81249,-2.47755,0
+E07000081,Gloucester,South West,131267,853,716.34,7.24,125.44,209403,Flat or maisonette,51.84641,-2.23263,1
+E07000082,Stroud,South West,164017,839,895.06,4.72,31.85,287694,Flat or maisonette,51.72001,-2.30818,0
+E07000083,Tewkesbury,South West,142191,828,775.96,6.04,83.07,260524,Flat or maisonette,51.93487,-2.19997,1
+E07000084,Basingstoke and Deane,South East,188175,1070,1026.9,5.79,134.7,297966,Flat or maisonette,51.25937,-1.22023,1
+E07000085,East Hampshire,South East,199879,996,1090.77,4.46,-33.51,311549,Flat or maisonette,51.05774,-0.93965,0
+E07000086,Eastleigh,South East,162637,1023,887.53,6.88,141.15,251262,Flat or maisonette,50.94876,-1.32947,1
+E07000087,Fareham,South East,159386,975,869.79,6.57,161.16,263799,Flat or maisonette,50.85388,-1.23742,1
+E07000088,Gosport,South East,151666,963,827.66,6.98,144.8,210140,Flat or maisonette,50.80636,-1.16731,1
+E07000089,Hart,South East,240650,1161,1313.26,4.15,16.88,361007,Flat or maisonette,51.28198,-0.88321,0
+E07000090,Havant,South East,161545,948,881.57,6.13,110.59,258488,Flat or maisonette,50.87231,-1.00398,1
+E07000091,New Forest,South East,192459,1016,1050.27,5.03,-15.38,286853,Flat or maisonette,50.85751,-1.59293,0
+E07000092,Rushmoor,South East,198838,1142,1085.09,5.9,118.76,286525,Flat or maisonette,51.27815,-0.76807,1
+E07000093,Test Valley,South East,169975,985,927.58,5.99,130.94,284404,Flat or maisonette,51.13417,-1.50214,1
+E07000094,Winchester,South East,229666,1216,1253.32,5.06,23.73,344926,Flat or maisonette,51.03002,-1.24393,0
+E07000095,Broxbourne,East of England,222128,1314,1212.18,6.21,145.58,339926,Flat or maisonette,51.7208,-0.05073,1
+E07000096,Dacorum,East of England,261689,1266,1428.07,4.17,22.74,368832,Flat or maisonette,51.76845,-0.55098,0
+E07000098,Hertsmere,East of England,294735,1459,1608.41,4.4,-31.96,412939,Flat or maisonette,51.68017,-0.26899,0
+E07000099,North Hertfordshire,East of England,230777,1165,1259.38,4.59,23.66,345161,Flat or maisonette,51.95732,-0.22316,0
+E07000102,Three Rivers,East of England,292462,1461,1596.0,4.49,-1.73,429308,Flat or maisonette,51.65632,-0.45005,0
+E07000103,Watford,East of England,259834,1436,1417.95,5.5,78.92,348433,Flat or maisonette,51.6717,-0.40429,1
+E07000105,Ashford,South East,162587,1048,887.26,7.15,155.49,285363,Flat or maisonette,51.13096,0.823374,1
+E07000106,Canterbury,South East,187201,1030,1021.58,5.45,109.74,291184,Flat or maisonette,51.28102,1.096328,1
+E07000107,Dartford,South East,202127,1280,1103.03,6.95,154.65,294647,Flat or maisonette,51.43373,0.245276,1
+E07000108,Dover,South East,147709,849,806.07,5.91,9.86,237805,Flat or maisonette,51.21176,1.276887,1
+E07000109,Gravesham,South East,174785,1037,953.83,6.24,102.63,299743,Flat or maisonette,51.39649,0.398744,1
+E07000110,Maidstone,South East,181429,1061,990.08,6.09,117.65,292123,Flat or maisonette,51.23566,0.584061,1
+E07000111,Sevenoaks,South East,275499,1489,1503.44,5.27,120.73,402270,Flat or maisonette,51.27563,0.188936,0
+E07000112,Folkestone and Hythe,South East,167347,927,913.24,5.52,-32.77,247998,Flat or maisonette,51.07215,1.000796,1
+E07000113,Swale,South East,149867,878,817.84,6.11,99.37,257658,Flat or maisonette,51.32251,0.776893,1
+E07000114,Thanet,South East,154602,912,843.68,6.18,41.39,222680,Flat or maisonette,51.35252,1.328226,1
+E07000115,Tonbridge and Malling,South East,221512,1227,1208.82,5.52,111.88,325536,Flat or maisonette,51.26063,0.349305,1
+E07000116,Tunbridge Wells,South East,257350,1235,1404.39,4.1,-33.34,349051,Flat or maisonette,51.10253,0.471631,0
+E07000117,Burnley,North West,82368,529,449.49,7.11,131.74,123519,Flat or maisonette,53.77404,-2.2308,1
+E07000118,Chorley,North West,118475,689,646.53,6.03,100.66,186352,Flat or maisonette,53.67238,-2.61923,1
+E07000119,Fylde,North West,129649,714,707.51,5.46,60.22,190483,Flat or maisonette,53.79709,-2.91914,1
+E07000120,Hyndburn,North West,83712,543,456.83,7.22,121.44,132404,Flat or maisonette,53.75644,-2.38964,1
+E07000121,Lancaster,North West,115780,703,631.83,6.49,128.16,181214,Flat or maisonette,54.07901,-2.6603,1
+E07000122,Pendle,North West,89176,541,486.65,6.48,109.78,140704,Flat or maisonette,53.88636,-2.18956,1
+E07000123,Preston,North West,98747,666,538.88,7.66,161.38,163289,Flat or maisonette,53.82201,-2.71804,1
+E07000124,Ribble Valley,North West,155107,698,846.44,3.49,-6.37,220576,Flat or maisonette,53.92451,-2.41737,0
+E07000125,Rossendale,North West,125287,707,683.71,5.72,54.13,175706,Flat or maisonette,53.68476,-2.26149,1
+E07000126,South Ribble,North West,113289,668,618.23,6.18,102.44,189840,Flat or maisonette,53.72676,-2.72871,1
+E07000127,West Lancashire,North West,125905,693,687.08,5.46,105.46,207222,Flat or maisonette,53.61284,-2.869,1
+E07000128,Wyre,North West,96062,624,524.22,7.23,131.93,166384,Flat or maisonette,53.89991,-2.8036,1
+E07000129,Blaby,East Midlands,135660,788,740.31,6.02,62.2,261229,Flat or maisonette,52.57706,-1.19887,1
+E07000130,Charnwood,East Midlands,133116,776,726.43,6.06,87.29,231646,Flat or maisonette,52.7399,-1.13694,1
+E07000131,Harborough,East Midlands,155656,829,849.44,5.12,34.02,272608,Flat or maisonette,52.53764,-0.90228,0
+E07000132,Hinckley and Bosworth,East Midlands,115910,732,632.54,6.92,95.27,219851,Flat or maisonette,52.60877,-1.41755,1
+E07000133,Melton,East Midlands,122899,632,670.68,4.77,37.15,248148,Flat or maisonette,52.80326,-0.8544,0
+E07000134,North West Leicestershire,East Midlands,135798,741,741.07,5.37,53.38,237773,Flat or maisonette,52.74251,-1.42215,0
+E07000135,Oadby and Wigston,East Midlands,113089,797,617.14,8.17,155.24,233797,Flat or maisonette,52.58875,-1.093,1
+E07000136,Boston,East Midlands,73988,647,403.76,10.88,210.09,156103,Flat or maisonette,52.97797,-0.11218,1
+E07000137,East Lindsey,East Midlands,93637,575,510.99,6.61,77.11,179431,Flat or maisonette,53.26446,0.020516,1
+E07000138,Lincoln,East Midlands,106380,776,580.53,8.58,179.84,167193,Flat or maisonette,53.21921,-0.55848,1
+E07000139,North Kesteven,East Midlands,119270,693,650.87,6.02,91.38,206619,Flat or maisonette,53.08059,-0.47664,1
+E07000140,South Holland,East Midlands,94959,637,518.2,7.6,150.48,198015,Flat or maisonette,52.78759,-0.03057,1
+E07000141,South Kesteven,East Midlands,114992,649,627.53,5.72,85.68,220024,Flat or maisonette,52.84885,-0.49568,1
+E07000142,West Lindsey,East Midlands,91166,584,497.51,7.08,90.28,180620,Flat or maisonette,53.40044,-0.50774,1
+E07000143,Breckland,East of England,109082,708,595.28,7.22,131.78,226358,Flat or maisonette,52.59422,0.818717,1
+E07000144,Broadland,East of England,147175,766,803.15,4.89,35.04,272950,Flat or maisonette,52.69622,1.252273,0
+E07000145,Great Yarmouth,East of England,104021,659,567.66,6.96,70.98,180479,Flat or maisonette,52.68439,1.64951,1
+E07000146,King's Lynn and West Norfolk,East of England,113664,735,620.28,7.18,118.14,222153,Flat or maisonette,52.71285,0.533245,1
+E07000147,North Norfolk,East of England,151275,707,825.53,3.84,-79.57,233220,Flat or maisonette,52.83389,1.132099,0
+E07000148,Norwich,East of England,142478,884,777.52,6.73,124.71,204403,Flat or maisonette,52.64013,1.284979,1
+E07000149,South Norfolk,East of England,133776,823,730.03,6.63,122.82,256443,Flat or maisonette,52.51217,1.373247,1
+E07000170,Ashfield,East Midlands,88097,634,480.76,8.42,143.6,168540,Flat or maisonette,53.09747,-1.25422,1
+E07000171,Bassetlaw,East Midlands,91435,573,498.97,6.84,120.68,183067,Flat or maisonette,53.35604,-0.9787,1
+E07000172,Broxtowe,East Midlands,118130,775,644.65,7.35,186.38,220314,Flat or maisonette,52.97208,-1.25944,1
+E07000173,Gedling,East Midlands,115676,752,631.26,7.24,151.55,211872,Flat or maisonette,53.02434,-1.11907,1
+E07000174,Mansfield,East Midlands,96655,640,527.46,7.45,134.85,164794,Flat or maisonette,53.16703,-1.17804,1
+E07000175,Newark and Sherwood,East Midlands,105132,658,573.72,6.82,120.03,193869,Flat or maisonette,53.1096,-0.94643,1
+E07000176,Rushcliffe,East Midlands,156757,866,855.44,5.5,70.0,270598,Flat or maisonette,52.9124,-1.01097,1
+E07000177,Cherwell,South East,173380,1090,946.16,6.87,199.9,308804,Flat or maisonette,51.88718,-1.28506,1
+E07000178,Oxford,South East,295118,1551,1610.5,4.99,70.05,416059,Flat or maisonette,51.75357,-1.24405,0
+E07000179,South Oxfordshire,South East,236101,1183,1288.43,4.52,19.28,381479,Flat or maisonette,51.62288,-1.07847,0
+E07000180,Vale of White Horse,South East,206773,1153,1128.39,5.59,172.06,329465,Flat or maisonette,51.65444,-1.48537,1
+E07000181,West Oxfordshire,South East,212598,1056,1160.18,4.43,77.46,340227,Flat or maisonette,51.83991,-1.50292,0
+E07000192,Cannock Chase,West Midlands,109249,676,596.19,6.7,143.11,211635,Flat or maisonette,52.70166,-1.98277,1
+E07000193,East Staffordshire,West Midlands,105238,683,574.3,7.22,147.62,194474,Flat or maisonette,52.83652,-1.81441,1
+E07000194,Lichfield,West Midlands,163842,885,894.11,5.27,93.3,268829,Flat or maisonette,52.69615,-1.76059,0
+E07000195,Newcastle-under-Lyme,West Midlands,86692,665,473.09,9.19,200.89,172069,Flat or maisonette,53.00347,-2.32628,1
+E07000196,South Staffordshire,West Midlands,147333,784,804.02,5.11,81.52,254885,Flat or maisonette,52.69691,-2.15496,0
+E07000197,Stafford,West Midlands,111520,707,608.58,6.96,146.37,211149,Flat or maisonette,52.84791,-2.16477,1
+E07000198,Staffordshire Moorlands,West Midlands,110993,585,605.7,5.02,33.56,190792,Flat or maisonette,53.06928,-1.99334,0
+E07000199,Tamworth,West Midlands,120783,759,659.13,6.87,176.57,211436,Flat or maisonette,52.62028,-1.68455,1
+E07000200,Babergh,East of England,152158,805,830.35,5.06,14.46,264013,Flat or maisonette,52.0645,0.916149,0
+E07000202,Ipswich,East of England,130816,877,713.88,7.59,143.27,202451,Flat or maisonette,52.05592,1.166175,1
+E07000203,Mid Suffolk,East of England,141987,805,774.84,5.76,41.83,262149,Flat or maisonette,52.21856,1.096951,1
+E07000207,Elmbridge,South East,349924,1489,1909.58,2.97,-93.75,497436,Flat or maisonette,51.36095,-0.3944,0
+E07000208,Epsom and Ewell,South East,296497,1363,1618.02,3.69,53.41,418656,Flat or maisonette,51.33946,-0.26172,0
+E07000209,Guildford,South East,272541,1384,1487.29,4.65,92.46,397142,Flat or maisonette,51.25366,-0.56257,0
+E07000210,Mole Valley,South East,280884,1282,1532.82,3.62,-49.23,380236,Flat or maisonette,51.22749,-0.30603,0
+E07000211,Reigate and Banstead,South East,266112,1327,1452.21,4.47,-2.53,365989,Flat or maisonette,51.25846,-0.19871,0
+E07000212,Runnymede,South East,248259,1292,1354.78,4.89,63.34,369890,Flat or maisonette,51.39274,-0.53855,0
+E07000213,Spelthorne,South East,270841,1493,1478.02,5.47,169.27,368848,Flat or maisonette,51.41552,-0.46254,1
+E07000214,Surrey Heath,South East,233732,1222,1275.51,4.94,35.28,339637,Flat or maisonette,51.33612,-0.68983,0
+E07000215,Tandridge,South East,252343,1353,1377.07,5.19,14.89,345721,Flat or maisonette,51.23584,-0.04809,0
+E07000216,Waverley,South East,278237,1202,1518.38,3.11,-90.04,399435,Flat or maisonette,51.15686,-0.62343,0
+E07000217,Woking,South East,253051,1297,1380.93,4.74,52.03,335983,Flat or maisonette,51.30839,-0.57981,0
+E07000218,North Warwickshire,West Midlands,137922,807,752.66,6.1,88.98,230094,Flat or maisonette,52.56486,-1.6242,1
+E07000219,Nuneaton and Bedworth,West Midlands,108520,739,592.21,7.77,119.68,201093,Flat or maisonette,52.50094,-1.47964,1
+E07000220,Rugby,West Midlands,127925,841,698.1,7.37,155.63,233247,Flat or maisonette,52.38228,-1.31828,1
+E07000221,Stratford-on-Avon,West Midlands,190370,929,1038.87,4.26,57.69,308985,Flat or maisonette,52.16155,-1.63565,0
+E07000222,Warwick,West Midlands,218127,1024,1190.35,3.89,41.56,309698,Flat or maisonette,52.30142,-1.58369,0
+E07000223,Adur,South East,212813,1162,1161.35,5.38,34.57,319558,Flat or maisonette,50.84572,-0.32417,1
+E07000224,Arun,South East,166211,985,907.04,6.23,53.23,252833,Flat or maisonette,50.84321,-0.64999,1
+E07000225,Chichester,South East,212015,1104,1156.99,4.9,-19.56,331119,Flat or maisonette,50.94177,-0.7163,0
+E07000226,Crawley,South East,208007,1230,1135.12,6.21,146.29,294737,Flat or maisonette,51.12357,-0.19533,1
+E07000227,Horsham,South East,220673,1170,1204.24,5.08,62.03,330922,Flat or maisonette,51.00272,-0.38126,0
+E07000228,Mid Sussex,South East,222035,1152,1211.67,4.86,68.53,332512,Flat or maisonette,51.05954,-0.10275,0
+E07000229,Worthing,South East,179885,1043,981.66,6.0,57.73,244341,Flat or maisonette,50.8331,-0.40127,1
+E07000234,Bromsgrove,West Midlands,152775,793,833.71,4.86,38.6,260122,Flat or maisonette,52.36169,-2.00376,0
+E07000235,Malvern Hills,West Midlands,182731,812,997.19,3.37,-23.83,270706,Flat or maisonette,52.16759,-2.33092,0
+E07000236,Redditch,West Midlands,114142,757,622.89,7.47,146.35,208337,Flat or maisonette,52.28541,-1.9471,1
+E07000237,Worcester,West Midlands,138590,800,756.3,5.95,129.55,227949,Flat or maisonette,52.19477,-2.20997,1
+E07000238,Wychavon,West Midlands,148335,755,809.48,4.67,39.52,247314,Flat or maisonette,52.12886,-2.01614,0
+E07000239,Wyre Forest,West Midlands,120841,649,659.45,5.21,55.12,199213,Flat or maisonette,52.3853,-2.23494,0
+E07000240,St Albans,East of England,336350,1487,1835.51,3.32,-62.82,490043,Flat or maisonette,51.77356,-0.3407,0
+E07000241,Welwyn Hatfield,East of England,247871,1195,1352.67,4.14,-33.1,365848,Flat or maisonette,51.76087,-0.18518,0
+E07000242,East Hertfordshire,East of England,248326,1268,1355.15,4.7,69.42,356350,Flat or maisonette,51.86485,0.002739,0
+E07000243,Stevenage,East of England,165127,1171,901.12,8.24,194.38,269410,Flat or maisonette,51.90539,-0.18987,1
+E07000244,East Suffolk,East of England,141988,655,774.85,3.72,-86.46,231066,Flat or maisonette,52.244,1.456187,0
+E07000245,West Suffolk,East of England,145830,955,795.81,7.32,193.39,247843,Flat or maisonette,52.3084,0.652723,1
+E08000001,Bolton,North West,115793,790,631.9,7.79,156.15,178257,Flat or maisonette,53.5845,-2.47952,1
+E08000002,Bury,North West,135599,832,739.98,6.6,128.59,216331,Flat or maisonette,53.59309,-2.3088,1
+E08000003,Manchester,North West,196912,1152,1074.58,6.09,128.52,239279,Flat or maisonette,53.47009,-2.23359,1
+E08000004,Oldham,North West,131816,816,719.34,6.7,98.93,197152,Flat or maisonette,53.55768,-2.05274,1
+E08000005,Rochdale,North West,116940,708,638.16,6.46,107.65,192127,Flat or maisonette,53.60741,-2.14784,1
+E08000006,Salford,North West,154208,1021,841.53,7.45,140.38,208163,Flat or maisonette,53.47927,-2.38485,1
+E08000007,Stockport,North West,176746,957,964.53,5.29,65.63,267528,Flat or maisonette,53.39111,-2.12465,0
+E08000008,Tameside,North West,126198,793,688.68,6.87,96.32,198051,Flat or maisonette,53.47867,-2.077,1
+E08000009,Trafford,North West,215448,1122,1175.73,4.9,73.64,317419,Flat or maisonette,53.41672,-2.36572,0
+E08000010,Wigan,North West,107781,637,588.18,6.2,103.74,179143,Flat or maisonette,53.51445,-2.57242,1
+E08000011,Knowsley,North West,98695,692,538.59,8.11,158.88,179051,Flat or maisonette,53.43788,-2.83297,1
+E08000012,Liverpool,North West,129470,788,706.54,6.52,145.19,174663,Flat or maisonette,53.40833,-2.91368,1
+E08000013,St. Helens,North West,98112,690,535.41,8.14,165.31,169328,Flat or maisonette,53.45862,-2.70309,1
+E08000014,Sefton,North West,125635,743,685.61,6.21,109.76,190769,Flat or maisonette,53.48212,-2.99177,1
+E08000015,Wirral,North West,124989,715,682.08,5.86,104.55,190242,Flat or maisonette,53.37478,-3.06703,1
+E08000017,Doncaster,Yorkshire and The Humber,90488,554,493.81,6.58,119.24,157861,Flat or maisonette,53.52695,-1.10894,1
+E08000018,Rotherham,Yorkshire and The Humber,101309,558,552.86,5.46,90.16,172137,Flat or maisonette,53.39553,-1.28651,1
+E08000021,Newcastle upon Tyne,North East,130693,996,713.21,9.11,260.16,185145,Flat or maisonette,55.021,-1.65297,1
+E08000022,North Tyneside,North East,118510,718,646.72,6.47,124.16,176665,Flat or maisonette,55.02896,-1.50923,1
+E08000023,South Tyneside,North East,96873,639,528.65,7.41,132.2,148812,Flat or maisonette,54.96988,-1.44679,1
+E08000024,Sunderland,North East,83518,610,455.77,8.59,182.46,133710,Flat or maisonette,54.85719,-1.43344,1
+E08000025,Birmingham,West Midlands,144584,923,789.01,7.04,162.52,212913,Flat or maisonette,52.48404,-1.88141,1
+E08000026,Coventry,West Midlands,128835,854,703.07,7.46,194.93,206359,Flat or maisonette,52.41423,-1.51905,1
+E08000027,Dudley,West Midlands,119884,678,654.22,5.74,110.22,208010,Flat or maisonette,52.49513,-2.10171,1
+E08000028,Sandwell,West Midlands,114326,763,623.89,7.54,155.37,201864,Flat or maisonette,52.51477,-2.00771,1
+E08000029,Solihull,West Midlands,181421,1019,990.04,5.67,88.82,265958,Flat or maisonette,52.431,-1.71558,1
+E08000030,Walsall,West Midlands,123564,754,674.31,6.54,131.22,203118,Flat or maisonette,52.60505,-1.97043,1
+E08000031,Wolverhampton,West Midlands,112893,738,616.07,7.3,142.58,198576,Flat or maisonette,52.59788,-2.12746,1
+E08000032,Bradford,Yorkshire and The Humber,110200,616,601.38,5.62,119.88,167415,Flat or maisonette,53.84382,-1.87389,1
+E08000033,Calderdale,Yorkshire and The Humber,122263,630,667.21,4.79,71.1,171852,Flat or maisonette,53.72047,-1.9618,0
+E08000034,Kirklees,Yorkshire and The Humber,121169,667,661.24,5.46,91.82,185129,Flat or maisonette,53.64233,-1.78085,1
+E08000035,Leeds,Yorkshire and The Humber,152678,907,833.18,6.26,188.34,217438,Flat or maisonette,53.82273,-1.50736,1
+E08000036,Wakefield,Yorkshire and The Humber,99872,667,545.01,7.55,162.56,177507,Flat or maisonette,53.65918,-1.42091,1
+E08000037,Gateshead,North East,97754,710,533.46,8.53,178.66,141840,Flat or maisonette,54.93115,-1.68696,1
+E08000038,Barnsley,Yorkshire and The Humber,92617,579,505.42,6.81,107.91,156232,Flat or maisonette,53.52577,-1.54925,1
+E08000039,Sheffield,Yorkshire and The Humber,133106,777,726.38,6.07,119.31,193534,Flat or maisonette,53.40358,-1.54254,1
+E09000002,Barking and Dagenham,London,247319,1615,1349.65,7.29,319.58,357150,Flat or maisonette,51.54555,0.129479,1
+E09000003,Barnet,London,365749,1741,1995.94,4.02,-194.8,463642,Flat or maisonette,51.61107,-0.21819,0
+E09000004,Bexley,London,246293,1390,1344.05,5.72,121.79,364443,Flat or maisonette,51.45822,0.146212,1
+E09000005,Brent,London,392033,1803,2139.38,3.69,-132.66,491548,Flat or maisonette,51.56438,-0.27568,0
+E09000006,Bromley,London,308674,1518,1684.48,4.33,37.79,400088,Flat or maisonette,51.37266,0.039246,0
+E09000007,Camden,London,650016,2418,3547.22,1.78,-1019.96,687978,Flat or maisonette,51.54305,-0.16291,0
+E09000008,Croydon,London,255761,1440,1395.72,5.69,69.24,330839,Flat or maisonette,51.36598,-0.07761,1
+E09000009,Ealing,London,401773,1878,2192.53,3.85,-143.11,483675,Flat or maisonette,51.52442,-0.3141,0
+E09000010,Enfield,London,297723,1660,1624.71,5.59,37.63,399452,Flat or maisonette,51.64889,-0.08144,1
+E09000011,Greenwich,London,358169,1833,1954.58,4.72,-1.54,417609,Flat or maisonette,51.46394,0.050093,0
+E09000012,Hackney,London,545162,2368,2975.02,3.16,-260.66,570813,Flat or maisonette,51.55492,-0.06045,0
+E09000013,Hammersmith and Fulham,London,562710,2377,3070.78,2.91,-577.89,623860,Flat or maisonette,51.48733,-0.21735,0
+E09000014,Haringey,London,448262,1921,2446.23,3.04,-308.81,511584,Flat or maisonette,51.58771,-0.1067,0
+E09000015,Harrow,London,318856,1617,1740.04,4.63,4.49,437187,Flat or maisonette,51.59467,-0.33598,0
+E09000016,Havering,London,247619,1424,1351.29,5.91,170.88,383874,Flat or maisonette,51.56519,0.235368,1
+E09000017,Hillingdon,London,289710,1454,1580.99,4.53,39.76,407672,Flat or maisonette,51.53664,-0.44179,0
+E09000018,Hounslow,London,343991,1808,1877.21,4.99,-27.6,448233,Flat or maisonette,51.46238,-0.37855,0
+E09000019,Islington,London,557032,2496,3039.8,3.45,-602.89,591894,Flat or maisonette,51.54546,-0.10989,0
+E09000020,Kensington and Chelsea,London,926482,3109,5055.94,0.91,-2509.54,994097,Flat or maisonette,51.49645,-0.18978,0
+E09000021,Kingston upon Thames,London,363614,1612,1984.29,3.35,-85.14,472710,Flat or maisonette,51.39296,-0.28367,0
+E09000022,Lambeth,London,436718,2196,2383.23,4.55,-235.46,468928,Flat or maisonette,51.46445,-0.11385,0
+E09000023,Lewisham,London,382852,1659,2089.27,3.14,-85.16,439490,Flat or maisonette,51.4423,-0.01734,0
+E09000024,Merton,London,403044,1938,2199.47,4.12,-140.93,508428,Flat or maisonette,51.41058,-0.18868,0
+E09000025,Newham,London,324653,1837,1771.68,5.74,141.95,376566,Flat or maisonette,51.53149,0.027261,1
+E09000026,Redbridge,London,307009,1558,1675.39,4.64,35.22,424025,Flat or maisonette,51.58588,0.070085,0
+E09000027,Richmond upon Thames,London,481998,2058,2630.33,3.0,-385.4,630145,Flat or maisonette,51.44035,-0.28914,0
+E09000028,Southwark,London,458194,2214,2500.43,4.16,-170.38,488729,Flat or maisonette,51.46594,-0.07308,0
+E09000029,Sutton,London,280177,1415,1528.96,4.59,19.27,367505,Flat or maisonette,51.35755,-0.17226,0
+E09000030,Tower Hamlets,London,437948,2292,2389.94,4.95,-445.43,437304,Flat or maisonette,51.51554,-0.03647,0
+E09000031,Waltham Forest,London,390181,1601,2129.27,2.64,-146.82,477496,Flat or maisonette,51.59461,-0.0188,0
+E09000032,Wandsworth,London,530057,2341,2892.59,3.31,-382.24,582986,Flat or maisonette,51.4524,-0.20021,0
+E09000033,Westminster,London,763128,2967,4164.49,2.17,-1878.13,768186,Flat or maisonette,51.51221,-0.15295,0
+W06000001,Isle of Anglesey,Wales,135621,620,740.1,3.64,-56.78,188359,Flat or maisonette,53.27931,-4.32298,0
+W06000002,Gwynedd,Wales,112899,634,616.11,5.66,69.98,174403,Flat or maisonette,52.89883,-3.77715,1
+W06000003,Conwy,Wales,129175,664,704.93,4.77,24.05,192051,Flat or maisonette,53.14739,-3.74646,0
+W06000004,Denbighshire,Wales,97597,646,532.6,7.45,132.6,180083,Flat or maisonette,53.08833,-3.34761,1
+W06000005,Flintshire,Wales,106268,672,579.92,6.93,119.89,187514,Flat or maisonette,53.21471,-3.18248,1
+W06000006,Wrexham,Wales,106375,651,580.5,6.58,114.96,181994,Flat or maisonette,53.00167,-2.99203,1
+W06000008,Ceredigion,Wales,113625,612,620.07,5.24,58.27,203970,Flat or maisonette,52.29795,-3.94993,0
+W06000009,Pembrokeshire,Wales,116278,577,634.54,4.42,-5.4,186796,Flat or maisonette,51.85513,-4.90818,0
+W06000010,Carmarthenshire,Wales,91100,564,497.14,6.7,81.71,167689,Flat or maisonette,51.89495,-4.21109,1
+W06000011,Swansea,Wales,111715,751,609.64,7.62,136.89,181722,Flat or maisonette,51.65806,-3.96723,1
+W06000012,Neath Port Talbot,Wales,81595,557,445.27,7.8,99.86,151694,Flat or maisonette,51.6445,-3.74638,1
+W06000013,Bridgend,Wales,111971,622,611.04,5.55,56.13,186731,Flat or maisonette,51.5606,-3.61375,1
+W06000014,Vale of Glamorgan,Wales,151867,802,828.76,5.04,24.4,234391,Flat or maisonette,51.44836,-3.39801,0
+W06000015,Cardiff,Wales,163039,997,889.73,6.57,147.14,237923,Flat or maisonette,51.50254,-3.22209,1
+W06000016,Rhondda Cynon Taf,Wales,86441,583,471.72,7.66,110.36,153847,Flat or maisonette,51.62185,-3.41359,1
+W06000018,Caerphilly,Wales,107653,616,587.48,5.86,74.44,181452,Flat or maisonette,51.65001,-3.19753,1
+W06000019,Blaenau Gwent,Wales,80457,542,439.06,7.65,91.94,135630,Flat or maisonette,51.75364,-3.18592,1
+W06000020,Torfaen,Wales,96748,690,527.97,8.31,118.32,174806,Flat or maisonette,51.69836,-3.05101,1
+W06000021,Monmouthshire,Wales,153249,825,836.3,5.23,53.84,272305,Flat or maisonette,51.77827,-2.9028,0
+W06000022,Newport,Wales,113850,798,621.29,8.11,155.76,195217,Flat or maisonette,51.58231,-2.89769,1
+W06000023,Powys,Wales,95646,488,521.95,4.69,6.3,197500,Flat or maisonette,52.34863,-3.43531,0
+W06000024,Merthyr Tydfil,Wales,67127,601,366.32,11.2,208.99,137265,Flat or maisonette,51.7484,-3.36425,1
+E06000001,Hartlepool,North East,109066,556,595.19,4.69,158.9,120980,Terraced house,54.67614,-1.27018,0
+E06000002,Middlesbrough,North East,109900,710,599.74,7.17,189.05,125690,Terraced house,54.54467,-1.21099,1
+E06000003,Redcar and Cleveland,North East,118672,654,647.61,5.47,117.31,134327,Terraced house,54.56752,-1.00608,1
+E06000004,Stockton-on-Tees,North East,129389,742,706.09,5.88,153.22,148174,Terraced house,54.55687,-1.30664,1
+E06000005,Darlington,North East,130598,691,712.69,5.06,88.99,141195,Terraced house,54.53534,-1.56835,0
+E06000006,Halton,North West,158354,756,864.16,4.05,94.97,171463,Terraced house,53.33424,-2.68853,0
+E06000007,Warrington,North West,205934,891,1123.81,3.12,14.15,214590,Terraced house,53.39164,-2.56167,0
+E06000008,Blackburn with Darwen,North West,137279,722,749.15,5.0,125.84,148599,Terraced house,53.7008,-2.46361,0
+E06000009,Blackpool,North West,120669,746,658.51,6.69,168.2,127873,Terraced house,53.82164,-3.02199,1
+E06000010,"Kingston upon Hull, City of",Yorkshire and The Humber,124846,688,681.3,5.47,103.52,127401,Terraced house,53.76921,-0.30385,1
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,173306,701,945.75,2.52,-10.43,187219,Terraced house,53.88112,-0.66195,0
+E06000012,North East Lincolnshire,Yorkshire and The Humber,118277,649,645.45,5.43,114.8,133837,Terraced house,53.52327,-0.13911,1
+E06000013,North Lincolnshire,Yorkshire and The Humber,131729,657,718.86,4.47,74.5,158681,Terraced house,53.58643,-0.52407,0
+E06000014,York,Yorkshire and The Humber,286988,1198,1566.13,2.8,-98.71,264554,Terraced house,53.96583,-1.07376,0
+E06000015,Derby,East Midlands,172880,856,943.43,4.4,106.35,192149,Terraced house,52.91464,-1.47186,0
+E06000016,Leicester,East Midlands,212284,1006,1158.46,3.98,5.56,217784,Terraced house,52.63592,-1.1304,0
+E06000017,Rutland,East Midlands,236728,913,1291.86,2.1,-115.41,240697,Terraced house,52.66765,-0.6263,0
+E06000018,Nottingham,East Midlands,169154,995,923.1,6.15,165.36,175064,Terraced house,52.9542,-1.16667,1
+E06000019,"Herefordshire, County of",West Midlands,211791,790,1155.77,1.81,-81.51,226307,Terraced house,52.08162,-2.73931,0
+E06000020,Telford and Wrekin,West Midlands,174398,845,951.71,4.19,70.94,189499,Terraced house,52.71417,-2.48941,0
+E06000021,Stoke-on-Trent,West Midlands,128169,726,699.44,5.75,147.57,139873,Terraced house,53.01706,-2.15888,1
+E06000022,Bath and North East Somerset,South West,388058,2031,2117.68,4.95,146.83,332241,Terraced house,51.35604,-2.48657,0
+E06000023,"Bristol, City of",South West,381400,2019,2081.35,5.06,268.33,311179,Terraced house,51.47113,-2.57742,0
+E06000024,North Somerset,South West,272566,1217,1487.43,3.42,-33.24,245346,Terraced house,51.39706,-2.75438,0
+E06000025,South Gloucestershire,South West,293272,1478,1600.42,4.57,94.75,283978,Terraced house,51.54672,-2.46926,0
+E06000026,Plymouth,South West,224393,1050,1224.54,3.86,74.56,195750,Terraced house,50.40494,-4.11297,0
+E06000027,Torbay,South West,213974,942,1167.68,3.28,-14.47,192645,Terraced house,50.47092,-3.55523,0
+E06000030,Swindon,South West,233983,1074,1276.88,3.67,42.65,224538,Terraced house,51.57764,-1.73369,0
+E06000031,Peterborough,East of England,189266,1020,1032.85,5.24,161.23,204312,Terraced house,52.59214,-0.26874,0
+E06000032,Luton,East of England,263970,1227,1440.52,3.79,-19.53,266343,Terraced house,51.89102,-0.42319,0
+E06000033,Southend-on-Sea,East of England,333557,1333,1820.27,2.41,-123.84,270046,Terraced house,51.54917,0.706923,0
+E06000034,Thurrock,East of England,319458,1358,1743.33,2.96,-90.21,296723,Terraced house,51.50996,0.334874,0
+E06000035,Medway,South East,274660,1252,1498.86,3.61,-15.25,269258,Terraced house,51.44772,0.563174,0
+E06000036,Bracknell Forest,South East,348423,1441,1901.39,2.72,-161.38,318648,Terraced house,51.41129,-0.73364,0
+E06000037,West Berkshire,South East,336846,1289,1838.21,2.03,-141.91,316593,Terraced house,51.44559,-1.27365,0
+E06000038,Reading,South East,350726,1615,1913.96,3.7,-9.2,306663,Terraced house,51.45301,-0.99075,0
+E06000039,Slough,South East,368223,1576,2009.44,3.03,-120.51,314517,Terraced house,51.5035,-0.57617,0
+E06000040,Windsor and Maidenhead,South East,499784,1822,2727.39,1.61,-312.05,443030,Terraced house,51.48034,-0.67541,0
+E06000041,Wokingham,South East,373048,1405,2035.77,1.89,-212.25,386486,Terraced house,51.42296,-0.89935,0
+E06000042,Milton Keynes,South East,273694,1347,1493.58,4.34,141.04,273450,Terraced house,52.07241,-0.7407,0
+E06000043,Brighton and Hove,South East,480511,1995,2622.21,2.75,-38.52,346406,Terraced house,50.8465,-0.15081,0
+E06000044,Portsmouth,South East,269172,1411,1468.91,4.96,111.99,226296,Terraced house,50.808,-1.07006,0
+E06000045,Southampton,South East,251106,1334,1370.32,5.1,114.39,209917,Terraced house,50.9212,-1.39952,0
+E06000046,Isle of Wight,South East,205037,990,1118.91,4.16,-40.59,194995,Terraced house,50.67129,-1.33366,0
+E06000047,County Durham,North East,117514,686,641.29,6.07,152.79,126205,Terraced house,54.68513,-1.84047,1
+E06000049,Cheshire East,North West,230160,976,1256.01,2.94,45.74,252501,Terraced house,53.16793,-2.29299,0
+E06000050,Cheshire West and Chester,North West,211769,989,1155.65,3.84,27.33,224444,Terraced house,53.16336,-2.70298,0
+E06000051,Shropshire,West Midlands,208316,799,1136.81,2.05,-63.44,225032,Terraced house,52.62209,-2.73667,0
+E06000052,Cornwall,South West,229125,1029,1250.37,3.47,-7.93,228594,Terraced house,50.45022,-4.64254,0
+E06000054,Wiltshire,South West,264703,1071,1444.52,2.52,-76.31,263131,Terraced house,51.32882,-1.92655,0
+E06000055,Bedford,East of England,277883,1152,1516.44,2.74,-30.72,273340,Terraced house,52.19628,-0.45463,0
+E06000056,Central Bedfordshire,East of England,301471,1213,1645.17,2.47,-51.76,302401,Terraced house,51.99903,-0.47754,0
+E06000057,Northumberland,North East,173250,699,945.45,2.49,25.07,176154,Terraced house,55.30038,-2.07523,0
+E06000058,"Bournemouth, Christchurch and Poole",South West,289447,1347,1579.55,3.8,-20.75,246510,Terraced house,50.74609,-1.84807,0
+E06000059,Dorset,South West,270193,1048,1474.48,2.15,-103.4,259918,Terraced house,50.79698,-2.41459,0
+E06000060,Buckinghamshire,South East,372532,1433,2032.96,2.07,-163.05,349370,Terraced house,51.76967,-0.80573,0
+E06000061,North Northamptonshire,East Midlands,203456,969,1110.29,4.02,15.36,219539,Terraced house,52.42547,-0.62504,0
+E06000062,West Northamptonshire,East Midlands,235011,1067,1282.49,3.57,32.97,241711,Terraced house,52.26898,-1.01682,0
+E06000063,Cumberland,North West,143700,686,784.19,4.05,63.92,154218,Terraced house,54.68606,-3.30797,0
+E06000064,Westmorland and Furness,North West,190347,819,1038.75,3.07,20.86,196829,Terraced house,54.4917,-2.71336,0
+E06000065,North Yorkshire,Yorkshire and The Humber,220726,835,1204.53,1.93,-64.45,219825,Terraced house,54.0937,-1.55033,0
+E06000066,Somerset,South West,233842,1022,1276.11,3.22,-25.95,231965,Terraced house,51.07183,-3.29604,0
+E07000008,Cambridge,East of England,494146,1834,2696.62,1.76,-295.26,396030,Terraced house,52.20017,0.126436,0
+E07000009,East Cambridgeshire,East of England,272743,1028,1488.4,1.9,-55.8,296911,Terraced house,52.35788,0.283149,0
+E07000010,Fenland,East of England,160369,840,875.16,4.96,72.53,192829,Terraced house,52.53545,0.008927,0
+E07000011,Huntingdonshire,East of England,241077,1016,1315.59,2.89,-11.0,249725,Terraced house,52.35314,-0.2247,0
+E07000012,South Cambridgeshire,East of England,326112,1400,1779.64,3.05,-47.08,345566,Terraced house,52.10805,0.091017,0
+E07000032,Amber Valley,East Midlands,174935,779,954.64,3.39,8.27,205960,Terraced house,53.02884,-1.46219,0
+E07000033,Bolsover,East Midlands,147089,683,802.68,3.78,58.36,174407,Terraced house,53.23874,-1.27228,0
+E07000034,Chesterfield,East Midlands,159270,737,869.16,3.75,64.6,182869,Terraced house,53.25574,-1.40115,0
+E07000035,Derbyshire Dales,East Midlands,255127,776,1392.26,0.11,-212.06,268171,Terraced house,53.12327,-1.70708,0
+E07000036,Erewash,East Midlands,170835,810,932.27,3.98,54.75,195669,Terraced house,52.93819,-1.35089,0
+E07000037,High Peak,East Midlands,222628,894,1214.91,2.45,3.04,226935,Terraced house,53.38563,-1.844,0
+E07000038,North East Derbyshire,East Midlands,184474,746,1006.7,2.51,31.96,220487,Terraced house,53.16243,-1.44253,0
+E07000039,South Derbyshire,East Midlands,197049,875,1075.32,3.36,49.66,231224,Terraced house,52.8249,-1.5348,0
+E07000040,East Devon,South West,277511,980,1514.41,1.34,-129.83,278985,Terraced house,50.75761,-3.22364,0
+E07000041,Exeter,South West,284408,1352,1552.05,4.01,92.17,244959,Terraced house,50.71782,-3.51368,0
+E07000042,Mid Devon,South West,223445,866,1219.37,2.14,-145.25,233323,Terraced house,50.86884,-3.5921,0
+E07000043,North Devon,South West,228234,859,1245.5,1.88,-145.2,229869,Terraced house,51.07621,-3.92688,0
+E07000044,South Hams,South West,289879,950,1581.91,0.72,-349.73,287722,Terraced house,50.37196,-3.81996,0
+E07000045,Teignbridge,South West,246454,964,1344.93,2.22,-64.82,242534,Terraced house,50.60981,-3.65289,0
+E07000046,Torridge,South West,202274,792,1103.84,2.23,-141.92,209486,Terraced house,50.90739,-4.21728,0
+E07000047,West Devon,South West,223540,851,1219.89,1.98,-119.09,236870,Terraced house,50.66482,-4.03358,0
+E07000061,Eastbourne,South East,285653,1181,1558.85,2.71,-72.03,220211,Terraced house,50.77387,0.258516,0
+E07000062,Hastings,South East,251805,1037,1374.13,2.68,-156.66,200112,Terraced house,50.86724,0.578395,0
+E07000063,Lewes,South East,329662,1383,1799.01,2.84,-26.85,300846,Terraced house,50.83342,0.007658,0
+E07000064,Rother,South East,288705,1180,1575.5,2.61,-43.56,255706,Terraced house,50.94871,0.542937,0
+E07000065,Wealden,South East,285804,1264,1559.67,3.33,4.48,291788,Terraced house,50.93323,0.205156,0
+E07000066,Basildon,East of England,319947,1439,1745.99,3.48,45.57,307721,Terraced house,51.59037,0.475056,0
+E07000067,Braintree,East of England,269467,1195,1470.52,3.35,-48.74,261027,Terraced house,51.91635,0.575912,0
+E07000068,Brentwood,East of England,435986,1570,2379.23,1.5,-166.49,373471,Terraced house,51.64108,0.290091,0
+E07000069,Castle Point,East of England,296366,1337,1617.31,3.51,41.17,316628,Terraced house,51.56159,0.588127,0
+E07000070,Chelmsford,East of England,339660,1370,1853.57,2.49,-147.72,298428,Terraced house,51.73503,0.491177,0
+E07000071,Colchester,East of England,266009,1233,1451.65,3.77,-2.51,249711,Terraced house,51.87701,0.85982,0
+E07000072,Epping Forest,East of England,468221,1823,2555.14,2.18,-241.53,415027,Terraced house,51.71278,0.154146,0
+E07000073,Harlow,East of England,319035,1519,1741.02,4.02,43.27,286294,Terraced house,51.76614,0.103888,0
+E07000074,Maldon,East of England,290664,1082,1586.19,1.79,-101.72,317488,Terraced house,51.77458,0.773106,0
+E07000075,Rochford,East of England,336044,1299,1833.84,2.12,-80.6,333615,Terraced house,51.5909,0.683442,0
+E07000076,Tendring,East of England,201441,1066,1099.29,5.06,78.3,220732,Terraced house,51.85674,1.108981,0
+E07000077,Uttlesford,East of England,361368,1295,1972.03,1.46,-269.37,333140,Terraced house,51.9359,0.294499,0
+E07000078,Cheltenham,South West,325713,1225,1777.46,1.88,-140.39,272435,Terraced house,51.89861,-2.07515,0
+E07000079,Cotswold,South West,345944,1219,1887.86,1.32,-300.76,323318,Terraced house,51.77255,-1.97058,0
+E07000080,Forest of Dean,South West,218729,832,1193.63,1.98,-74.72,245877,Terraced house,51.81249,-2.47755,0
+E07000081,Gloucester,South West,208953,1131,1140.28,5.29,111.07,209403,Terraced house,51.84641,-2.23263,0
+E07000082,Stroud,South West,283696,1029,1548.17,1.57,-158.71,287694,Terraced house,51.72001,-2.30818,0
+E07000083,Tewkesbury,South West,252179,1076,1376.17,3.0,-45.86,260524,Terraced house,51.93487,-2.19997,0
+E07000084,Basingstoke and Deane,South East,310139,1306,1692.47,2.88,-24.48,297966,Terraced house,51.25937,-1.22023,0
+E07000085,East Hampshire,South East,334851,1286,1827.33,2.06,-226.87,311549,Terraced house,51.05774,-0.93965,0
+E07000086,Eastleigh,South East,272537,1218,1487.27,3.42,-46.72,251262,Terraced house,50.94876,-1.32947,0
+E07000087,Fareham,South East,285336,1152,1557.12,2.5,-90.36,263799,Terraced house,50.85388,-1.23742,0
+E07000088,Gosport,South East,240990,1176,1315.11,4.26,47.06,210140,Terraced house,50.80636,-1.16731,0
+E07000089,Hart,South East,386528,1395,2109.34,1.52,-223.78,361007,Terraced house,51.28198,-0.88321,0
+E07000090,Havant,South East,267930,1180,1462.13,3.29,-18.47,258488,Terraced house,50.87231,-1.00398,0
+E07000091,New Forest,South East,295113,1275,1610.47,3.11,-122.14,286853,Terraced house,50.85751,-1.59293,0
+E07000092,Rushmoor,South East,331704,1389,1810.15,2.83,-85.13,286525,Terraced house,51.27815,-0.76807,0
+E07000093,Test Valley,South East,284243,1258,1551.15,3.33,13.95,284404,Terraced house,51.13417,-1.50214,0
+E07000094,Winchester,South East,390696,1562,2132.08,2.41,-192.21,344926,Terraced house,51.03002,-1.24393,0
+E07000095,Broxbourne,East of England,409551,1667,2234.97,2.57,-154.93,339926,Terraced house,51.7208,-0.05073,0
+E07000096,Dacorum,East of England,423476,1546,2310.97,1.62,-228.88,368832,Terraced house,51.76845,-0.55098,0
+E07000098,Hertsmere,East of England,492548,1755,2687.9,1.41,-412.21,412939,Terraced house,51.68017,-0.26899,0
+E07000099,North Hertfordshire,East of England,385154,1390,2101.84,1.52,-238.96,345161,Terraced house,51.95732,-0.22316,0
+E07000102,Three Rivers,East of England,465139,1674,2538.33,1.5,-349.02,429308,Terraced house,51.65632,-0.45005,0
+E07000103,Watford,East of England,427584,1753,2333.38,2.64,-178.61,348433,Terraced house,51.6717,-0.40429,0
+E07000105,Ashford,South East,283257,1274,1545.77,3.48,-46.13,285363,Terraced house,51.13096,0.823374,0
+E07000106,Canterbury,South East,309606,1345,1689.56,3.16,12.87,291184,Terraced house,51.28102,1.096328,0
+E07000107,Dartford,South East,333798,1585,1821.58,4.0,-19.55,294647,Terraced house,51.43373,0.245276,0
+E07000108,Dover,South East,237650,1048,1296.89,3.3,-126.01,237805,Terraced house,51.21176,1.276887,0
+E07000109,Gravesham,South East,316848,1364,1729.08,3.08,-84.28,299743,Terraced house,51.39649,0.398744,0
+E07000110,Maidstone,South East,295066,1308,1610.21,3.35,-23.96,292123,Terraced house,51.23566,0.584061,0
+E07000111,Sevenoaks,South East,420982,1673,2297.36,2.36,-137.66,402270,Terraced house,51.27563,0.188936,0
+E07000112,Folkestone and Hythe,South East,272341,1213,1486.2,3.39,-157.01,247998,Terraced house,51.07215,1.000796,0
+E07000113,Swale,South East,251400,1165,1371.92,3.76,22.75,257658,Terraced house,51.32251,0.776893,0
+E07000114,Thanet,South East,254729,1169,1390.09,3.67,-85.89,222680,Terraced house,51.35252,1.328226,0
+E07000115,Tonbridge and Malling,South East,343423,1438,1874.11,2.83,-75.22,325536,Terraced house,51.26063,0.349305,0
+E07000116,Tunbridge Wells,South East,405708,1536,2214.0,1.93,-226.37,349051,Terraced house,51.10253,0.471631,0
+E07000117,Burnley,North West,116890,626,637.88,5.18,123.44,123519,Terraced house,53.77404,-2.2308,0
+E07000118,Chorley,North West,173129,793,944.79,3.65,44.8,186352,Terraced house,53.67238,-2.61923,0
+E07000119,Fylde,North West,193567,877,1056.32,3.55,14.16,190483,Terraced house,53.79709,-2.91914,0
+E07000120,Hyndburn,North West,123122,651,671.89,5.05,110.31,132404,Terraced house,53.75644,-2.38964,0
+E07000121,Lancaster,North West,182043,841,993.43,3.73,61.62,181214,Terraced house,54.07901,-2.6603,0
+E07000122,Pendle,North West,136052,659,742.45,4.19,82.7,140704,Terraced house,53.88636,-2.18956,0
+E07000123,Preston,North West,143327,799,782.15,5.59,153.29,163289,Terraced house,53.82201,-2.71804,1
+E07000124,Ribble Valley,North West,199634,821,1089.43,2.66,-2.29,220576,Terraced house,53.92451,-2.41737,0
+E07000125,Rossendale,North West,165912,794,905.4,4.07,22.97,175706,Terraced house,53.68476,-2.26149,0
+E07000126,South Ribble,North West,164588,838,898.18,4.67,103.78,189840,Terraced house,53.72676,-2.72871,0
+E07000127,West Lancashire,North West,184271,816,1005.59,3.34,72.34,207222,Terraced house,53.61284,-2.869,0
+E07000128,Wyre,North West,149988,759,818.5,4.61,93.75,166384,Terraced house,53.89991,-2.8036,0
+E07000129,Blaby,East Midlands,228075,995,1244.64,3.2,-49.78,261229,Terraced house,52.57706,-1.19887,0
+E07000130,Charnwood,East Midlands,216068,938,1179.11,3.16,-22.27,231646,Terraced house,52.7399,-1.13694,0
+E07000131,Harborough,East Midlands,246631,938,1345.9,1.97,-147.14,272608,Terraced house,52.53764,-0.90228,0
+E07000132,Hinckley and Bosworth,East Midlands,198963,913,1085.77,3.67,-20.09,219851,Terraced house,52.60877,-1.41755,0
+E07000133,Melton,East Midlands,208962,763,1140.33,1.62,-107.47,248148,Terraced house,52.80326,-0.8544,0
+E07000134,North West Leicestershire,East Midlands,195090,880,1064.63,3.51,9.27,237773,Terraced house,52.74251,-1.42215,0
+E07000135,Oadby and Wigston,East Midlands,191779,970,1046.56,4.61,55.52,233797,Terraced house,52.58875,-1.093,0
+E07000136,Boston,East Midlands,125333,797,683.96,7.0,167.23,156103,Terraced house,52.97797,-0.11218,1
+E07000137,East Lindsey,East Midlands,148182,703,808.65,3.99,22.5,179431,Terraced house,53.26446,0.020516,0
+E07000138,Lincoln,East Midlands,160531,943,876.04,6.14,158.24,167193,Terraced house,53.21921,-0.55848,1
+E07000139,North Kesteven,East Midlands,172979,812,943.97,3.89,46.87,206619,Terraced house,53.08059,-0.47664,0
+E07000140,South Holland,East Midlands,155527,759,848.73,4.26,76.86,198015,Terraced house,52.78759,-0.03057,0
+E07000141,South Kesteven,East Midlands,198494,831,1083.21,2.83,-2.54,220024,Terraced house,52.84885,-0.49568,0
+E07000142,West Lindsey,East Midlands,148125,730,808.34,4.35,43.18,180620,Terraced house,53.40044,-0.50774,0
+E07000143,Breckland,East of England,194629,920,1062.12,3.95,49.43,226358,Terraced house,52.59422,0.818717,0
+E07000144,Broadland,East of England,228840,947,1248.81,2.72,-55.16,272950,Terraced house,52.69622,1.252273,0
+E07000145,Great Yarmouth,East of England,165776,839,904.66,4.61,21.67,180479,Terraced house,52.68439,1.64951,0
+E07000146,King's Lynn and West Norfolk,East of England,199849,946,1090.6,3.97,26.5,222153,Terraced house,52.71285,0.533245,0
+E07000147,North Norfolk,East of England,222971,850,1216.78,1.99,-190.81,233220,Terraced house,52.83389,1.132099,0
+E07000148,Norwich,East of England,249591,1160,1362.05,3.79,19.59,204403,Terraced house,52.64013,1.284979,0
+E07000149,South Norfolk,East of England,229354,989,1251.62,3.09,-38.8,256443,Terraced house,52.51217,1.373247,0
+E07000170,Ashfield,East Midlands,143234,780,781.65,5.35,97.04,168540,Terraced house,53.09747,-1.25422,0
+E07000171,Bassetlaw,East Midlands,151935,723,829.13,4.02,74.88,183067,Terraced house,53.35604,-0.9787,0
+E07000172,Broxtowe,East Midlands,187227,911,1021.72,4.23,108.61,220314,Terraced house,52.97208,-1.25944,0
+E07000173,Gedling,East Midlands,181274,890,989.24,4.32,78.28,211872,Terraced house,53.02434,-1.11907,0
+E07000174,Mansfield,East Midlands,137066,801,747.99,6.08,156.37,164794,Terraced house,53.16703,-1.17804,1
+E07000175,Newark and Sherwood,East Midlands,172277,797,940.14,3.75,38.37,193869,Terraced house,53.1096,-0.94643,0
+E07000176,Rushcliffe,East Midlands,242110,1021,1321.23,2.89,-55.68,270598,Terraced house,52.9124,-1.01097,0
+E07000177,Cherwell,South East,297044,1309,1621.01,3.29,13.16,308804,Terraced house,51.88718,-1.28506,0
+E07000178,Oxford,South East,477803,2017,2607.44,2.9,-60.38,416059,Terraced house,51.75357,-1.24405,0
+E07000179,South Oxfordshire,South East,373216,1346,2036.69,1.52,-255.24,381479,Terraced house,51.62288,-1.07847,0
+E07000180,Vale of White Horse,South East,324272,1372,1769.6,2.92,23.76,329465,Terraced house,51.65444,-1.48537,0
+E07000181,West Oxfordshire,South East,339701,1330,1853.79,2.23,-48.51,340227,Terraced house,51.83991,-1.50292,0
+E07000192,Cannock Chase,West Midlands,190370,877,1038.87,3.71,84.47,211635,Terraced house,52.70166,-1.98277,0
+E07000193,East Staffordshire,West Midlands,178888,842,976.22,3.91,67.17,194474,Terraced house,52.83652,-1.81441,0
+E07000194,Lichfield,West Midlands,253616,1093,1384.02,3.09,20.42,268829,Terraced house,52.69615,-1.76059,0
+E07000195,Newcastle-under-Lyme,West Midlands,154589,838,843.61,5.3,148.52,172069,Terraced house,53.00347,-2.32628,0
+E07000196,South Staffordshire,West Midlands,237944,945,1298.49,2.35,-26.01,254885,Terraced house,52.69691,-2.15496,0
+E07000197,Stafford,West Midlands,195888,914,1068.99,3.83,80.03,211149,Terraced house,52.84791,-2.16477,0
+E07000198,Staffordshire Moorlands,West Midlands,163642,694,893.02,2.94,-14.7,190792,Terraced house,53.06928,-1.99334,0
+E07000199,Tamworth,West Midlands,202272,919,1103.83,3.58,80.75,211436,Terraced house,52.62028,-1.68455,0
+E07000200,Babergh,East of England,242970,940,1325.92,2.12,-153.3,264013,Terraced house,52.0645,0.916149,0
+E07000202,Ipswich,East of England,210401,971,1148.19,3.73,-21.6,202451,Terraced house,52.05592,1.166175,0
+E07000203,Mid Suffolk,East of England,226667,997,1236.95,3.28,-60.83,262149,Terraced house,52.21856,1.096951,0
+E07000207,Elmbridge,South East,579126,1894,3160.37,0.7,-415.99,497436,Terraced house,51.36095,-0.3944,0
+E07000208,Epsom and Ewell,South East,486796,1682,2656.51,1.15,-210.13,418656,Terraced house,51.33946,-0.26172,0
+E07000209,Guildford,South East,435703,1768,2377.69,2.54,-68.38,397142,Terraced house,51.25366,-0.56257,0
+E07000210,Mole Valley,South East,445575,1477,2431.56,0.81,-379.21,380236,Terraced house,51.22749,-0.30603,0
+E07000211,Reigate and Banstead,South East,428862,1666,2340.36,2.16,-218.32,365989,Terraced house,51.25846,-0.19871,0
+E07000212,Runnymede,South East,426069,1570,2325.12,1.7,-260.47,369890,Terraced house,51.39274,-0.53855,0
+E07000213,Spelthorne,South East,430847,1672,2351.19,2.15,-129.66,368848,Terraced house,51.41552,-0.46254,0
+E07000214,Surrey Heath,South East,375043,1464,2046.66,2.2,-202.36,339637,Terraced house,51.33612,-0.68983,0
+E07000215,Tandridge,South East,407169,1690,2221.98,2.75,-206.86,345721,Terraced house,51.23584,-0.04809,0
+E07000216,Waverley,South East,428671,1419,2339.32,0.8,-339.43,399435,Terraced house,51.15686,-0.62343,0
+E07000217,Woking,South East,385638,1500,2104.48,2.17,-175.44,335983,Terraced house,51.30839,-0.57981,0
+E07000218,North Warwickshire,West Midlands,212732,940,1160.91,3.32,-7.66,230094,Terraced house,52.56486,-1.6242,0
+E07000219,Nuneaton and Bedworth,West Midlands,177195,903,966.98,4.68,38.11,201093,Terraced house,52.50094,-1.47964,0
+E07000220,Rugby,West Midlands,217701,1005,1188.02,3.73,12.91,233247,Terraced house,52.38228,-1.31828,0
+E07000221,Stratford-on-Avon,West Midlands,295435,1107,1612.23,1.84,-73.59,308985,Terraced house,52.16155,-1.63565,0
+E07000222,Warwick,West Midlands,330521,1211,1803.7,1.65,-95.97,309698,Terraced house,52.30142,-1.58369,0
+E07000223,Adur,South East,364293,1503,1988.0,2.69,-166.78,319558,Terraced house,50.84572,-0.32417,0
+E07000224,Arun,South East,273999,1279,1495.25,3.83,-54.0,252833,Terraced house,50.84321,-0.64999,0
+E07000225,Chichester,South East,337721,1366,1842.99,2.52,-211.5,331119,Terraced house,50.94177,-0.7163,0
+E07000226,Crawley,South East,338600,1482,1847.79,3.23,-46.49,294737,Terraced house,51.12357,-0.19533,0
+E07000227,Horsham,South East,379705,1495,2072.1,2.28,-152.21,330922,Terraced house,51.00272,-0.38126,0
+E07000228,Mid Sussex,South East,375550,1425,2049.43,1.95,-168.78,332512,Terraced house,51.05954,-0.10275,0
+E07000229,Worthing,South East,326053,1362,1779.32,2.81,-185.14,244341,Terraced house,50.8331,-0.40127,0
+E07000234,Bromsgrove,West Midlands,269112,982,1468.58,1.62,-150.21,260122,Terraced house,52.36169,-2.00376,0
+E07000235,Malvern Hills,West Midlands,251304,924,1371.4,1.68,-107.54,270706,Terraced house,52.16759,-2.33092,0
+E07000236,Redditch,West Midlands,203107,996,1108.38,4.31,69.74,208337,Terraced house,52.28541,-1.9471,0
+E07000237,Worcester,West Midlands,235142,961,1283.2,2.61,-7.21,227949,Terraced house,52.19477,-2.20997,0
+E07000238,Wychavon,West Midlands,232610,926,1269.38,2.37,-64.33,247314,Terraced house,52.12886,-2.01614,0
+E07000239,Wyre Forest,West Midlands,191230,823,1043.57,3.08,-3.15,199213,Terraced house,52.3853,-2.23494,0
+E07000240,St Albans,East of England,595360,1801,3248.96,0.07,-533.8,490043,Terraced house,51.77356,-0.3407,0
+E07000241,Welwyn Hatfield,East of England,413150,1526,2254.62,1.72,-262.31,365848,Terraced house,51.76087,-0.18518,0
+E07000242,East Hertfordshire,East of England,414235,1440,2260.54,1.21,-268.2,356350,Terraced house,51.86485,0.002739,0
+E07000243,Stevenage,East of England,302035,1475,1648.25,4.27,-13.56,269410,Terraced house,51.90539,-0.18987,0
+E07000244,East Suffolk,East of England,209311,850,1142.24,2.55,-129.21,231066,Terraced house,52.244,1.456187,0
+E07000245,West Suffolk,East of England,232197,1167,1267.13,4.55,102.83,247843,Terraced house,52.3084,0.652723,0
+E08000001,Bolton,North West,166216,867,907.06,4.91,86.57,178257,Terraced house,53.5845,-2.47952,0
+E08000002,Bury,North West,204291,946,1114.84,3.76,35.43,216331,Terraced house,53.59309,-2.3088,0
+E08000003,Manchester,North West,257482,1412,1405.11,5.42,169.72,239279,Terraced house,53.47009,-2.23359,1
+E08000004,Oldham,North West,183298,932,1000.28,4.66,62.95,197152,Terraced house,53.55768,-2.05274,0
+E08000005,Rochdale,North West,174603,845,952.83,4.18,67.12,192127,Terraced house,53.60741,-2.14784,0
+E08000006,Salford,North West,222836,1174,1216.05,5.01,54.99,208163,Terraced house,53.47927,-2.38485,0
+E08000007,Stockport,North West,257013,1125,1402.55,3.23,-10.07,267528,Terraced house,53.39111,-2.12465,0
+E08000008,Tameside,North West,188749,931,1030.03,4.36,30.92,198051,Terraced house,53.47867,-2.077,0
+E08000009,Trafford,North West,345494,1361,1885.41,2.28,-87.97,317419,Terraced house,53.41672,-2.36572,0
+E08000010,Wigan,North West,160662,752,876.75,3.86,56.12,179143,Terraced house,53.51445,-2.57242,0
+E08000011,Knowsley,North West,156103,876,851.88,5.66,148.58,179051,Terraced house,53.43788,-2.83297,1
+E08000012,Liverpool,North West,179544,920,979.8,4.74,132.68,174663,Terraced house,53.40833,-2.91368,0
+E08000013,St. Helens,North West,154841,802,844.99,4.84,106.43,169328,Terraced house,53.45862,-2.70309,0
+E08000014,Sefton,North West,182466,968,995.74,5.08,141.78,190769,Terraced house,53.48212,-2.99177,0
+E08000015,Wirral,North West,176802,871,964.83,4.35,103.52,190242,Terraced house,53.37478,-3.06703,0
+E08000017,Doncaster,Yorkshire and The Humber,136351,702,744.09,4.78,123.54,157861,Terraced house,53.52695,-1.10894,0
+E08000018,Rotherham,Yorkshire and The Humber,151145,681,824.82,3.5,67.22,172137,Terraced house,53.39553,-1.28651,0
+E08000021,Newcastle upon Tyne,North East,212111,1298,1157.52,6.58,273.48,185145,Terraced house,55.021,-1.65297,1
+E08000022,North Tyneside,North East,200580,885,1094.59,3.31,31.63,176665,Terraced house,55.02896,-1.50923,0
+E08000023,South Tyneside,North East,157228,746,858.01,3.99,60.55,148812,Terraced house,54.96988,-1.44679,0
+E08000024,Sunderland,North East,130770,726,713.63,5.55,148.3,133710,Terraced house,54.85719,-1.43344,1
+E08000025,Birmingham,West Midlands,223150,1102,1217.76,4.37,80.33,212913,Terraced house,52.48404,-1.88141,0
+E08000026,Coventry,West Midlands,211108,1043,1152.04,4.38,111.2,206359,Terraced house,52.41423,-1.51905,0
+E08000027,Dudley,West Midlands,203503,868,1110.54,2.99,37.62,208010,Terraced house,52.49513,-2.10171,0
+E08000028,Sandwell,West Midlands,197625,946,1078.47,4.07,73.69,201864,Terraced house,52.51477,-2.00771,0
+E08000029,Solihull,West Midlands,265186,1239,1447.16,3.84,33.29,265958,Terraced house,52.431,-1.71558,0
+E08000030,Walsall,West Midlands,195288,919,1065.71,3.91,74.35,203118,Terraced house,52.60505,-1.97043,0
+E08000031,Wolverhampton,West Midlands,185810,947,1013.99,4.68,109.09,198576,Terraced house,52.59788,-2.12746,0
+E08000032,Bradford,Yorkshire and The Humber,156328,713,853.1,3.61,87.52,167415,Terraced house,53.84382,-1.87389,0
+E08000033,Calderdale,Yorkshire and The Humber,169918,715,927.27,2.87,15.99,171852,Terraced house,53.72047,-1.9618,0
+E08000034,Kirklees,Yorkshire and The Humber,172587,736,941.83,2.99,21.6,185129,Terraced house,53.64233,-1.78085,0
+E08000035,Leeds,Yorkshire and The Humber,207377,1160,1131.68,5.62,272.42,217438,Terraced house,53.82273,-1.50736,1
+E08000036,Wakefield,Yorkshire and The Humber,158903,789,867.16,4.43,96.19,177507,Terraced house,53.65918,-1.42091,0
+E08000037,Gateshead,North East,152480,816,832.1,5.17,106.24,141840,Terraced house,54.93115,-1.68696,0
+E08000038,Barnsley,Yorkshire and The Humber,140862,673,768.7,4.05,53.34,156232,Terraced house,53.52577,-1.54925,0
+E08000039,Sheffield,Yorkshire and The Humber,198414,928,1082.77,3.85,66.61,193534,Terraced house,53.40358,-1.54254,0
+E09000002,Barking and Dagenham,London,407939,1855,2226.18,3.59,66.27,357150,Terraced house,51.54555,0.129479,0
+E09000003,Barnet,London,630729,2236,3441.97,1.37,-660.06,463642,Terraced house,51.61107,-0.21819,0
+E09000004,Bexley,London,419884,1795,2291.36,3.02,-86.72,364443,Terraced house,51.45822,0.146212,0
+E09000005,Brent,London,733307,2338,4001.75,0.49,-762.4,491548,Terraced house,51.56438,-0.27568,0
+E09000006,Bromley,London,496035,1924,2706.93,2.15,-164.1,400088,Terraced house,51.37266,0.039246,0
+E09000007,Camden,London,1512514,3450,8253.99,,-3314.32,687978,Terraced house,51.54305,-0.16291,0
+E09000008,Croydon,London,402887,1802,2198.61,3.43,-102.34,330839,Terraced house,51.36598,-0.07761,0
+E09000009,Ealing,London,705960,2546,3852.52,1.52,-578.83,483675,Terraced house,51.52442,-0.3141,0
+E09000010,Enfield,London,499589,2046,2726.32,2.63,-284.38,399452,Terraced house,51.64889,-0.08144,0
+E09000011,Greenwich,London,559562,2254,3053.61,2.48,-265.68,417609,Terraced house,51.46394,0.050093,0
+E09000012,Hackney,London,1008668,3198,5504.44,0.44,-967.91,570813,Terraced house,51.55492,-0.06045,0
+E09000013,Hammersmith and Fulham,London,1139132,3815,6216.4,0.89,-1385.99,623860,Terraced house,51.48733,-0.21735,0
+E09000014,Haringey,London,766669,2641,4183.82,1.13,-686.06,511584,Terraced house,51.58771,-0.1067,0
+E09000015,Harrow,London,543844,2018,2967.83,1.76,-352.64,437187,Terraced house,51.59467,-0.33598,0
+E09000016,Havering,London,430398,1806,2348.74,2.85,-77.28,383874,Terraced house,51.56519,0.235368,0
+E09000017,Hillingdon,London,467200,1752,2549.57,1.85,-243.72,407672,Terraced house,51.53664,-0.44179,0
+E09000018,Hounslow,London,601550,2232,3282.74,1.76,-485.23,448233,Terraced house,51.46238,-0.37855,0
+E09000019,Islington,London,1157306,3849,6315.57,0.84,-1688.14,591894,Terraced house,51.54546,-0.10989,0
+E09000020,Kensington and Chelsea,London,2278094,4564,12431.87,,-7267.72,994097,Terraced house,51.49645,-0.18978,0
+E09000021,Kingston upon Thames,London,592908,2157,3235.58,1.59,-306.09,472710,Terraced house,51.39296,-0.28367,0
+E09000022,Lambeth,London,798706,3125,4358.65,2.22,-737.73,468928,Terraced house,51.46445,-0.11385,0
+E09000023,Lewisham,London,616795,2093,3365.93,1.0,-365.64,439490,Terraced house,51.4423,-0.01734,0
+E09000024,Merton,London,688475,2474,3757.1,1.49,-601.37,508428,Terraced house,51.41058,-0.18868,0
+E09000025,Newham,London,463353,2073,2528.58,3.43,-60.23,376566,Terraced house,51.53149,0.027261,0
+E09000026,Redbridge,London,549406,2028,2998.18,1.72,-311.6,424025,Terraced house,51.58588,0.070085,0
+E09000027,Richmond upon Thames,London,914946,2701,4992.98,,-1228.46,630145,Terraced house,51.44035,-0.28914,0
+E09000028,Southwark,London,823043,2899,4491.46,1.32,-786.86,488729,Terraced house,51.46594,-0.07308,0
+E09000029,Sutton,London,460081,1764,2510.72,2.04,-226.43,367505,Terraced house,51.35755,-0.17226,0
+E09000030,Tower Hamlets,London,707974,2746,3863.51,2.15,-1089.41,437304,Terraced house,51.51554,-0.03647,0
+E09000031,Waltham Forest,London,630082,2062,3438.44,0.7,-417.35,477496,Terraced house,51.59461,-0.0188,0
+E09000032,Wandsworth,London,986909,3147,5385.7,0.49,-1205.32,582986,Terraced house,51.4524,-0.20021,0
+E09000033,Westminster,London,1578431,3828,8613.71,,-4810.41,768186,Terraced house,51.51221,-0.15295,0
+W06000001,Isle of Anglesey,Wales,160332,711,874.95,3.35,-18.88,188359,Terraced house,53.27931,-4.32298,0
+W06000002,Gwynedd,Wales,159056,707,867.99,3.37,5.49,174403,Terraced house,52.89883,-3.77715,0
+W06000003,Conwy,Wales,177340,773,967.77,3.19,-9.89,192051,Terraced house,53.14739,-3.74646,0
+W06000004,Denbighshire,Wales,153019,689,835.05,3.49,17.3,180083,Terraced house,53.08833,-3.34761,0
+W06000005,Flintshire,Wales,158781,806,866.49,4.64,87.28,187514,Terraced house,53.21471,-3.18248,0
+W06000006,Wrexham,Wales,160870,733,877.89,3.61,30.92,181994,Terraced house,53.00167,-2.99203,0
+W06000008,Ceredigion,Wales,186098,771,1015.56,2.73,-18.58,203970,Terraced house,52.29795,-3.94993,0
+W06000009,Pembrokeshire,Wales,171091,706,933.67,2.69,-44.01,186796,Terraced house,51.85513,-4.90818,0
+W06000010,Carmarthenshire,Wales,145972,697,796.59,4.05,20.86,167689,Terraced house,51.89495,-4.21109,0
+W06000011,Swansea,Wales,173482,824,946.71,4.0,22.18,181722,Terraced house,51.65806,-3.96723,0
+W06000012,Neath Port Talbot,Wales,138787,692,757.38,4.47,39.59,151694,Terraced house,51.6445,-3.74638,0
+W06000013,Bridgend,Wales,171263,753,934.61,3.27,-0.49,186731,Terraced house,51.5606,-3.61375,0
+W06000014,Vale of Glamorgan,Wales,241478,941,1317.78,2.19,-117.32,234391,Terraced house,51.44836,-3.39801,0
+W06000015,Cardiff,Wales,266494,1178,1454.29,3.32,27.57,237923,Terraced house,51.50254,-3.22209,0
+W06000016,Rhondda Cynon Taf,Wales,145507,726,794.05,4.47,57.01,153847,Terraced house,51.62185,-3.41359,0
+W06000018,Caerphilly,Wales,170127,744,928.41,3.22,2.6,181452,Terraced house,51.65001,-3.19753,0
+W06000019,Blaenau Gwent,Wales,130229,646,710.68,4.42,34.7,135630,Terraced house,51.75364,-3.18592,0
+W06000020,Torfaen,Wales,163020,830,889.62,4.67,18.34,174806,Terraced house,51.69836,-3.05101,0
+W06000021,Monmouthshire,Wales,239020,959,1304.36,2.44,-74.74,272305,Terraced house,51.77827,-2.9028,0
+W06000022,Newport,Wales,187038,923,1020.69,4.37,32.48,195217,Terraced house,51.58231,-2.89769,0
+W06000023,Powys,Wales,173769,613,948.28,1.33,-125.8,197500,Terraced house,52.34863,-3.43531,0
+W06000024,Merthyr Tydfil,Wales,128968,684,703.8,5.08,67.5,137265,Terraced house,51.7484,-3.36425,0
+E06000001,Hartlepool,North East,151550,624,827.03,2.68,86.18,120980,Semi-detached house,54.67614,-1.27018,0
+E06000002,Middlesbrough,North East,151991,758,829.44,4.47,90.78,125690,Semi-detached house,54.54467,-1.21099,0
+E06000003,Redcar and Cleveland,North East,156094,718,851.83,3.69,42.27,134327,Semi-detached house,54.56752,-1.00608,0
+E06000004,Stockton-on-Tees,North East,166409,787,908.12,3.96,66.96,148174,Semi-detached house,54.55687,-1.30664,0
+E06000005,Darlington,North East,176637,752,963.93,2.98,-13.91,141195,Semi-detached house,54.53534,-1.56835,0
+E06000006,Halton,North West,204328,818,1115.05,2.42,-4.84,171463,Semi-detached house,53.33424,-2.68853,0
+E06000007,Warrington,North West,267413,978,1459.31,1.64,-116.41,214590,Semi-detached house,53.39164,-2.56167,0
+E06000008,Blackburn with Darwen,North West,182035,768,993.39,2.9,28.44,148599,Semi-detached house,53.7008,-2.46361,0
+E06000009,Blackpool,North West,161065,816,878.95,4.62,83.48,127873,Semi-detached house,53.82164,-3.02199,0
+E06000010,"Kingston upon Hull, City of",Yorkshire and The Humber,158551,740,865.23,3.83,28.48,127401,Semi-detached house,53.76921,-0.30385,0
+E06000011,East Riding of Yorkshire,Yorkshire and The Humber,217143,773,1184.98,1.41,-96.69,187219,Semi-detached house,53.88112,-0.66195,0
+E06000012,North East Lincolnshire,Yorkshire and The Humber,155564,711,848.93,3.63,39.27,133837,Semi-detached house,53.52327,-0.13911,0
+E06000013,North Lincolnshire,Yorkshire and The Humber,162265,703,885.5,3.14,8.64,158681,Semi-detached house,53.58643,-0.52407,0
+E06000014,York,Yorkshire and The Humber,331447,1295,1808.75,2.21,-190.34,264554,Semi-detached house,53.96583,-1.07376,0
+E06000015,Derby,East Midlands,218060,925,1189.98,2.94,11.71,192149,Semi-detached house,52.91464,-1.47186,0
+E06000016,Leicester,East Midlands,269370,1071,1469.99,2.36,-137.34,217784,Semi-detached house,52.63592,-1.1304,0
+E06000017,Rutland,East Midlands,288150,956,1572.47,0.82,-265.53,240697,Semi-detached house,52.66765,-0.6263,0
+E06000018,Nottingham,East Midlands,213010,1062,1162.42,4.47,63.91,175064,Semi-detached house,52.9542,-1.16667,0
+E06000019,"Herefordshire, County of",West Midlands,282095,920,1539.43,0.68,-209.94,226307,Semi-detached house,52.08162,-2.73931,0
+E06000020,Telford and Wrekin,West Midlands,204379,913,1115.32,3.42,22.46,189499,Semi-detached house,52.71417,-2.48941,0
+E06000021,Stoke-on-Trent,West Midlands,162598,767,887.32,3.93,69.41,139873,Semi-detached house,53.01706,-2.15888,0
+E06000022,Bath and North East Somerset,South West,444341,2013,2424.83,3.55,-78.27,332241,Semi-detached house,51.35604,-2.48657,0
+E06000023,"Bristol, City of",South West,444539,2103,2425.91,3.96,110.56,311179,Semi-detached house,51.47113,-2.57742,0
+E06000024,North Somerset,South West,341408,1315,1863.11,2.08,-193.28,245346,Semi-detached house,51.39706,-2.75438,0
+E06000025,South Gloucestershire,South West,369433,1583,2016.05,3.04,-83.93,283978,Semi-detached house,51.54672,-2.46926,0
+E06000026,Plymouth,South West,269727,1067,1471.94,2.32,-67.18,195750,Semi-detached house,50.40494,-4.11297,0
+E06000027,Torbay,South West,272762,999,1488.5,1.65,-187.43,192645,Semi-detached house,50.47092,-3.55523,0
+E06000030,Swindon,South West,292013,1183,1593.55,2.53,-63.77,224538,Semi-detached house,51.57764,-1.73369,0
+E06000031,Peterborough,East of England,240949,1065,1314.89,3.32,29.67,204312,Semi-detached house,52.59214,-0.26874,0
+E06000032,Luton,East of England,327759,1340,1788.62,2.61,-163.89,266343,Semi-detached house,51.89102,-0.42319,0
+E06000033,Southend-on-Sea,East of England,429376,1432,2343.16,0.86,-386.66,270046,Semi-detached house,51.54917,0.706923,0
+E06000034,Thurrock,East of England,401426,1513,2190.64,1.9,-260.68,296723,Semi-detached house,51.50996,0.334874,0
+E06000035,Medway,South East,352080,1385,1921.35,2.27,-183.12,269258,Semi-detached house,51.44772,0.563174,0
+E06000036,Bracknell Forest,South East,444887,1648,2427.81,1.75,-338.21,318648,Semi-detached house,51.41129,-0.73364,0
+E06000037,West Berkshire,South East,417890,1467,2280.48,1.29,-277.58,316593,Semi-detached house,51.44559,-1.27365,0
+E06000038,Reading,South East,441439,1765,2408.99,2.41,-219.32,306663,Semi-detached house,51.45301,-0.99075,0
+E06000039,Slough,South East,474527,1769,2589.56,1.8,-340.86,314517,Semi-detached house,51.5035,-0.57617,0
+E06000040,Windsor and Maidenhead,South East,624004,1940,3405.27,0.29,-649.8,443030,Semi-detached house,51.48034,-0.67541,0
+E06000041,Wokingham,South East,499150,1683,2723.93,0.95,-423.16,386486,Semi-detached house,51.42296,-0.89935,0
+E06000042,Milton Keynes,South East,330766,1426,1805.03,3.09,17.54,273450,Semi-detached house,52.07241,-0.7407,0
+E06000043,Brighton and Hove,South East,554792,2033,3027.57,1.65,-300.21,346406,Semi-detached house,50.8465,-0.15081,0
+E06000044,Portsmouth,South East,341761,1569,1865.04,3.68,-39.66,226296,Semi-detached house,50.808,-1.07006,0
+E06000045,Southampton,South East,312864,1430,1707.34,3.63,-36.3,209917,Semi-detached house,50.9212,-1.39952,0
+E06000046,Isle of Wight,South East,267170,1052,1457.98,2.28,-230.59,194995,Semi-detached house,50.67129,-1.33366,0
+E06000047,County Durham,North East,142432,687,777.27,4.15,78.04,126205,Semi-detached house,54.68513,-1.84047,0
+E06000049,Cheshire East,North West,298844,1098,1630.83,1.68,-68.99,252501,Semi-detached house,53.16793,-2.29299,0
+E06000050,Cheshire West and Chester,North West,269932,1134,1473.06,2.86,-55.67,224444,Semi-detached house,53.16336,-2.70298,0
+E06000051,Shropshire,West Midlands,260919,884,1423.87,0.99,-166.57,225032,Semi-detached house,52.62209,-2.73667,0
+E06000052,Cornwall,South West,278592,1066,1520.31,2.03,-159.82,228594,Semi-detached house,50.45022,-4.64254,0
+E06000054,Wiltshire,South West,327726,1202,1788.44,1.66,-183.86,263131,Semi-detached house,51.32882,-1.92655,0
+E06000055,Bedford,East of England,348699,1318,1902.9,1.92,-140.91,273340,Semi-detached house,52.19628,-0.45463,0
+E06000056,Central Bedfordshire,East of England,379950,1362,2073.44,1.47,-187.0,302401,Semi-detached house,51.99903,-0.47754,0
+E06000057,Northumberland,North East,206894,749,1129.05,1.55,-32.54,176154,Semi-detached house,55.30038,-2.07523,0
+E06000058,"Bournemouth, Christchurch and Poole",South West,353567,1520,1929.46,3.07,-115.13,246510,Semi-detached house,50.74609,-1.84807,0
+E06000059,Dorset,South West,337049,1155,1839.32,1.09,-246.81,259918,Semi-detached house,50.79698,-2.41459,0
+E06000060,Buckinghamshire,South East,465227,1591,2538.81,1.07,-354.19,349370,Semi-detached house,51.76967,-0.80573,0
+E06000061,North Northamptonshire,East Midlands,252046,1033,1375.45,2.63,-102.6,219539,Semi-detached house,52.42547,-0.62504,0
+E06000062,West Northamptonshire,East Midlands,284559,1112,1552.88,2.21,-100.74,241711,Semi-detached house,52.26898,-1.01682,0
+E06000063,Cumberland,North West,180769,766,986.48,2.93,13.94,154218,Semi-detached house,54.68606,-3.30797,0
+E06000064,Westmorland and Furness,North West,254461,918,1388.63,1.52,-105.51,196829,Semi-detached house,54.4917,-2.71336,0
+E06000065,North Yorkshire,Yorkshire and The Humber,271874,903,1483.65,0.83,-175.5,219825,Semi-detached house,54.0937,-1.55033,0
+E06000066,Somerset,South West,289085,1103,1577.58,2.0,-148.92,231965,Semi-detached house,51.07183,-3.29604,0
+E07000008,Cambridge,East of England,601834,2010,3284.29,0.87,-566.52,396030,Semi-detached house,52.20017,0.126436,0
+E07000009,East Cambridgeshire,East of England,325072,1091,1773.96,0.91,-174.04,296911,Semi-detached house,52.35788,0.283149,0
+E07000010,Fenland,East of England,203565,931,1110.88,3.64,-13.5,192829,Semi-detached house,52.53545,0.008927,0
+E07000011,Huntingdonshire,East of England,304464,1143,1661.5,1.86,-127.57,249725,Semi-detached house,52.35314,-0.2247,0
+E07000012,South Cambridgeshire,East of England,400269,1470,2184.32,1.67,-242.98,345566,Semi-detached house,52.10805,0.091017,0
+E07000032,Amber Valley,East Midlands,220248,852,1201.92,2.12,-76.54,205960,Semi-detached house,53.02884,-1.46219,0
+E07000033,Bolsover,East Midlands,178531,727,974.27,2.58,-2.94,174407,Semi-detached house,53.23874,-1.27228,0
+E07000034,Chesterfield,East Midlands,200328,813,1093.22,2.55,-9.18,182869,Semi-detached house,53.25574,-1.40115,0
+E07000035,Derbyshire Dales,East Midlands,302476,896,1650.65,,-265.14,268171,Semi-detached house,53.12327,-1.70708,0
+E07000036,Erewash,East Midlands,218577,900,1192.8,2.68,-35.23,195669,Semi-detached house,52.93819,-1.35089,0
+E07000037,High Peak,East Midlands,289452,971,1579.58,0.91,-134.65,226935,Semi-detached house,53.38563,-1.844,0
+E07000038,North East Derbyshire,East Midlands,233500,854,1274.24,1.64,-28.73,220487,Semi-detached house,53.16243,-1.44253,0
+E07000039,South Derbyshire,East Midlands,245707,933,1340.86,1.96,-54.41,231224,Semi-detached house,52.8249,-1.5348,0
+E07000040,East Devon,South West,342966,1045,1871.61,0.12,-288.42,278985,Semi-detached house,50.75761,-3.22364,0
+E07000041,Exeter,South West,348141,1386,1899.85,2.38,-111.09,244959,Semi-detached house,50.71782,-3.51368,0
+E07000042,Mid Devon,South West,280372,951,1530.03,1.0,-284.8,233323,Semi-detached house,50.86884,-3.5921,0
+E07000043,North Devon,South West,286974,918,1566.06,0.52,-309.53,229869,Semi-detached house,51.07621,-3.92688,0
+E07000044,South Hams,South West,351499,1106,1918.18,0.38,-455.92,287722,Semi-detached house,50.37196,-3.81996,0
+E07000045,Teignbridge,South West,314176,1054,1714.5,0.91,-219.66,242534,Semi-detached house,50.60981,-3.65289,0
+E07000046,Torridge,South West,270654,863,1477.0,0.49,-344.81,209486,Semi-detached house,50.90739,-4.21728,0
+E07000047,West Devon,South West,293815,921,1603.39,0.35,-316.77,236870,Semi-detached house,50.66482,-4.03358,0
+E07000061,Eastbourne,South East,358301,1302,1955.3,1.58,-240.41,220211,Semi-detached house,50.77387,0.258516,0
+E07000062,Hastings,South East,322037,1140,1757.4,1.36,-351.2,200112,Semi-detached house,50.86724,0.578395,0
+E07000063,Lewes,South East,405552,1479,2213.15,1.61,-204.42,300846,Semi-detached house,50.83342,0.007658,0
+E07000064,Rother,South East,364949,1290,1991.58,1.35,-218.19,255706,Semi-detached house,50.94871,0.542937,0
+E07000065,Wealden,South East,344707,1376,1881.11,2.4,-110.94,291788,Semi-detached house,50.93323,0.205156,0
+E07000066,Basildon,East of England,429326,1498,2342.89,1.24,-284.27,307721,Semi-detached house,51.59037,0.475056,0
+E07000067,Braintree,East of England,336057,1313,1833.91,2.21,-190.31,261027,Semi-detached house,51.91635,0.575912,0
+E07000068,Brentwood,East of England,556486,1787,3036.82,0.55,-417.82,373471,Semi-detached house,51.64108,0.290091,0
+E07000069,Castle Point,East of England,361393,1362,1972.17,1.89,-167.03,316628,Semi-detached house,51.56159,0.588127,0
+E07000070,Chelmsford,East of England,424535,1522,2316.74,1.47,-329.95,298428,Semi-detached house,51.73503,0.491177,0
+E07000071,Colchester,East of England,330684,1272,1804.59,2.07,-207.13,249711,Semi-detached house,51.87701,0.85982,0
+E07000072,Epping Forest,East of England,589765,1973,3218.43,0.89,-551.33,415027,Semi-detached house,51.71278,0.154146,0
+E07000073,Harlow,East of England,434227,1696,2369.64,2.21,-207.15,286294,Semi-detached house,51.76614,0.103888,0
+E07000074,Maldon,East of England,365391,1251,1993.99,1.08,-220.8,317488,Semi-detached house,51.77458,0.773106,0
+E07000075,Rochford,East of England,386272,1362,2107.94,1.33,-199.54,333615,Semi-detached house,51.5909,0.683442,0
+E07000076,Tendring,East of England,253372,1141,1382.69,3.5,-53.45,220732,Semi-detached house,51.85674,1.108981,0
+E07000077,Uttlesford,East of England,435953,1432,2379.05,0.73,-418.53,333140,Semi-detached house,51.9359,0.294499,0
+E07000078,Cheltenham,South West,399387,1347,2179.51,0.95,-300.52,272435,Semi-detached house,51.89861,-2.07515,0
+E07000079,Cotswold,South West,405336,1345,2211.97,0.82,-420.14,323318,Semi-detached house,51.77255,-1.97058,0
+E07000080,Forest of Dean,South West,260681,912,1422.57,1.26,-146.93,245877,Semi-detached house,51.81249,-2.47755,0
+E07000081,Gloucester,South West,278167,1223,1517.99,3.27,-53.65,209403,Semi-detached house,51.84641,-2.23263,0
+E07000082,Stroud,South West,337319,1119,1840.8,0.82,-258.15,287694,Semi-detached house,51.72001,-2.30818,0
+E07000083,Tewkesbury,South West,316536,1200,1727.38,1.95,-162.64,260524,Semi-detached house,51.93487,-2.19997,0
+E07000084,Basingstoke and Deane,South East,401714,1435,2192.21,1.44,-233.17,297966,Semi-detached house,51.25937,-1.22023,0
+E07000085,East Hampshire,South East,433940,1430,2368.07,0.76,-467.47,311549,Semi-detached house,51.05774,-0.93965,0
+E07000086,Eastleigh,South East,338522,1341,1847.36,2.33,-188.51,251262,Semi-detached house,50.94876,-1.32947,0
+E07000087,Fareham,South East,345971,1289,1888.01,1.8,-198.34,263799,Semi-detached house,50.85388,-1.23742,0
+E07000088,Gosport,South East,313252,1327,1709.46,2.93,-86.71,210140,Semi-detached house,50.80636,-1.16731,0
+E07000089,Hart,South East,483570,1499,2638.91,0.26,-454.29,361007,Semi-detached house,51.28198,-0.88321,0
+E07000090,Havant,South East,343149,1324,1872.61,2.1,-170.38,258488,Semi-detached house,50.87231,-1.00398,0
+E07000091,New Forest,South East,364260,1351,1987.82,1.76,-325.69,286853,Semi-detached house,50.85751,-1.59293,0
+E07000092,Rushmoor,South East,404936,1533,2209.79,1.93,-221.71,286525,Semi-detached house,51.27815,-0.76807,0
+E07000093,Test Valley,South East,358050,1370,1953.93,2.03,-162.1,284404,Semi-detached house,51.13417,-1.50214,0
+E07000094,Winchester,South East,469794,1710,2563.73,1.6,-371.18,344926,Semi-detached house,51.03002,-1.24393,0
+E07000095,Broxbourne,East of England,525202,1863,2866.1,1.38,-398.04,339926,Semi-detached house,51.7208,-0.05073,0
+E07000096,Dacorum,East of England,552727,1760,3016.31,0.48,-508.13,368832,Semi-detached house,51.76845,-0.55098,0
+E07000098,Hertsmere,East of England,623357,2050,3401.74,0.74,-654.1,412939,Semi-detached house,51.68017,-0.26899,0
+E07000099,North Hertfordshire,East of England,491630,1563,2682.89,0.47,-466.08,345161,Semi-detached house,51.95732,-0.22316,0
+E07000102,Three Rivers,East of England,600152,1999,3275.11,0.85,-567.36,429308,Semi-detached house,51.65632,-0.45005,0
+E07000103,Watford,East of England,530808,2021,2896.69,1.98,-345.61,348433,Semi-detached house,51.6717,-0.40429,0
+E07000105,Ashford,South East,345093,1340,1883.22,2.16,-222.64,285363,Semi-detached house,51.13096,0.823374,0
+E07000106,Canterbury,South East,358250,1478,1955.02,2.69,-57.04,291184,Semi-detached house,51.28102,1.096328,0
+E07000107,Dartford,South East,415680,1712,2268.42,2.68,-218.21,294647,Semi-detached house,51.43373,0.245276,0
+E07000108,Dover,South East,303698,1162,1657.32,2.03,-287.29,237805,Semi-detached house,51.21176,1.276887,0
+E07000109,Gravesham,South East,401283,1557,2189.86,2.15,-234.69,299743,Semi-detached house,51.39649,0.398744,0
+E07000110,Maidstone,South East,378161,1454,2063.68,2.07,-194.93,292123,Semi-detached house,51.23566,0.584061,0
+E07000111,Sevenoaks,South East,531552,1924,2900.75,1.55,-325.97,402270,Semi-detached house,51.27563,0.188936,0
+E07000112,Folkestone and Hythe,South East,341331,1342,1862.69,2.26,-316.23,247998,Semi-detached house,51.07215,1.000796,0
+E07000113,Swale,South East,315342,1258,1720.86,2.39,-125.88,257658,Semi-detached house,51.32251,0.776893,0
+E07000114,Thanet,South East,321379,1286,1753.81,2.42,-248.76,222680,Semi-detached house,51.35252,1.328226,0
+E07000115,Tonbridge and Malling,South East,425606,1606,2322.59,1.91,-225.64,325536,Semi-detached house,51.26063,0.349305,0
+E07000116,Tunbridge Wells,South East,502810,1680,2743.9,0.88,-440.82,349051,Semi-detached house,51.10253,0.471631,0
+E07000117,Burnley,North West,162021,706,884.17,3.19,50.33,123519,Semi-detached house,53.77404,-2.2308,0
+E07000118,Chorley,North West,215869,896,1178.03,2.75,-10.97,186352,Semi-detached house,53.67238,-2.61923,0
+E07000119,Fylde,North West,243439,960,1328.48,2.29,-88.34,190483,Semi-detached house,53.79709,-2.91914,0
+E07000120,Hyndburn,North West,166035,719,906.08,3.13,32.55,132404,Semi-detached house,53.75644,-2.38964,0
+E07000121,Lancaster,North West,226244,903,1234.64,2.4,-36.88,181214,Semi-detached house,54.07901,-2.6603,0
+E07000122,Pendle,North West,184109,769,1004.71,2.8,26.36,140704,Semi-detached house,53.88636,-2.18956,0
+E07000123,Preston,North West,201176,859,1097.84,3.0,17.01,163289,Semi-detached house,53.82201,-2.71804,0
+E07000124,Ribble Valley,North West,275856,924,1505.38,0.9,-157.57,220576,Semi-detached house,53.92451,-2.41737,0
+E07000125,Rossendale,North West,217020,914,1184.31,2.88,-48.56,175706,Semi-detached house,53.68476,-2.26149,0
+E07000126,South Ribble,North West,211617,856,1154.82,2.52,-34.77,189840,Semi-detached house,53.72676,-2.72871,0
+E07000127,West Lancashire,North West,238838,833,1303.37,1.23,-76.82,207222,Semi-detached house,53.61284,-2.869,0
+E07000128,Wyre,North West,190121,818,1037.52,3.07,4.86,166384,Semi-detached house,53.89991,-2.8036,0
+E07000129,Blaby,East Midlands,269354,1026,1469.9,1.99,-166.37,261229,Semi-detached house,52.57706,-1.19887,0
+E07000130,Charnwood,East Midlands,266719,1016,1455.52,1.99,-138.21,231646,Semi-detached house,52.7399,-1.13694,0
+E07000131,Harborough,East Midlands,296601,1030,1618.59,1.2,-245.39,272608,Semi-detached house,52.53764,-0.90228,0
+E07000132,Hinckley and Bosworth,East Midlands,248615,980,1356.73,2.29,-142.79,219851,Semi-detached house,52.60877,-1.41755,0
+E07000133,Melton,East Midlands,257464,844,1405.02,0.72,-203.08,248148,Semi-detached house,52.80326,-0.8544,0
+E07000134,North West Leicestershire,East Midlands,244660,968,1335.14,2.32,-81.47,237773,Semi-detached house,52.74251,-1.42215,0
+E07000135,Oadby and Wigston,East Midlands,262463,1105,1432.3,2.88,-90.87,233797,Semi-detached house,52.58875,-1.093,0
+E07000136,Boston,East Midlands,162590,864,887.28,5.1,82.9,156103,Semi-detached house,52.97797,-0.11218,0
+E07000137,East Lindsey,East Midlands,187616,766,1023.85,2.6,-66.24,179431,Semi-detached house,53.26446,0.020516,0
+E07000138,Lincoln,East Midlands,206956,998,1129.39,4.14,33.05,167193,Semi-detached house,53.21921,-0.55848,0
+E07000139,North Kesteven,East Midlands,209373,840,1142.58,2.44,-55.08,206619,Semi-detached house,53.08059,-0.47664,0
+E07000140,South Holland,East Midlands,192763,840,1051.93,3.19,16.11,198015,Semi-detached house,52.78759,-0.03057,0
+E07000141,South Kesteven,East Midlands,246854,889,1347.12,1.5,-122.37,220024,Semi-detached house,52.84885,-0.49568,0
+E07000142,West Lindsey,East Midlands,187852,785,1025.13,2.81,-53.3,180620,Semi-detached house,53.40044,-0.50774,0
+E07000143,Breckland,East of England,241786,1004,1319.46,2.75,-52.09,226358,Semi-detached house,52.59422,0.818717,0
+E07000144,Broadland,East of England,278266,1006,1518.53,1.54,-173.01,272950,Semi-detached house,52.69622,1.252273,0
+E07000145,Great Yarmouth,East of England,210689,905,1149.76,3.06,-91.83,180479,Semi-detached house,52.68439,1.64951,0
+E07000146,King's Lynn and West Norfolk,East of England,243898,1005,1330.98,2.68,-84.15,222153,Semi-detached house,52.71285,0.533245,0
+E07000147,North Norfolk,East of England,265254,949,1447.53,1.45,-265.5,233220,Semi-detached house,52.83389,1.132099,0
+E07000148,Norwich,East of England,290642,1245,1586.07,3.03,-62.67,204403,Semi-detached house,52.64013,1.284979,0
+E07000149,South Norfolk,East of England,276130,1023,1506.88,1.75,-170.7,256443,Semi-detached house,52.51217,1.373247,0
+E07000170,Ashfield,East Midlands,179402,852,979.02,4.0,25.25,168540,Semi-detached house,53.09747,-1.25422,0
+E07000171,Bassetlaw,East Midlands,187336,762,1022.32,2.57,-10.95,183067,Semi-detached house,53.35604,-0.9787,0
+E07000172,Broxtowe,East Midlands,241154,1020,1316.01,2.92,17.62,220314,Semi-detached house,52.97208,-1.25944,0
+E07000173,Gedling,East Midlands,237177,954,1294.31,2.47,-58.75,211872,Semi-detached house,53.02434,-1.11907,0
+E07000174,Mansfield,East Midlands,176078,832,960.88,3.95,48.02,164794,Semi-detached house,53.16703,-1.17804,0
+E07000175,Newark and Sherwood,East Midlands,208654,861,1138.65,2.69,-31.28,193869,Semi-detached house,53.1096,-0.94643,0
+E07000176,Rushcliffe,East Midlands,309788,1093,1690.55,1.33,-239.61,270598,Semi-detached house,52.9124,-1.01097,0
+E07000177,Cherwell,South East,359781,1420,1963.37,2.3,-108.2,308804,Semi-detached house,51.88718,-1.28506,0
+E07000178,Oxford,South East,600083,2184,3274.73,1.59,-370.0,416059,Semi-detached house,51.75357,-1.24405,0
+E07000179,South Oxfordshire,South East,453724,1572,2476.03,1.18,-351.0,381479,Semi-detached house,51.62288,-1.07847,0
+E07000180,Vale of White Horse,South East,401520,1454,2191.15,1.55,-158.95,329465,Semi-detached house,51.65444,-1.48537,0
+E07000181,West Oxfordshire,South East,416253,1471,2271.55,1.34,-177.47,340227,Semi-detached house,51.83991,-1.50292,0
+E07000192,Cannock Chase,West Midlands,230527,912,1258.02,2.32,-12.02,211635,Semi-detached house,52.70166,-1.98277,0
+E07000193,East Staffordshire,West Midlands,229927,921,1254.74,2.43,-33.77,194474,Semi-detached house,52.83652,-1.81441,0
+E07000194,Lichfield,West Midlands,319068,1137,1741.2,1.41,-152.77,268829,Semi-detached house,52.69615,-1.76059,0
+E07000195,Newcastle-under-Lyme,West Midlands,191283,871,1043.86,3.6,46.33,172069,Semi-detached house,53.00347,-2.32628,0
+E07000196,South Staffordshire,West Midlands,278017,978,1517.18,1.31,-130.1,254885,Semi-detached house,52.69691,-2.15496,0
+E07000197,Stafford,West Midlands,251583,957,1372.92,1.98,-66.34,211149,Semi-detached house,52.84791,-2.16477,0
+E07000198,Staffordshire Moorlands,West Midlands,221203,814,1207.13,1.69,-111.17,190792,Semi-detached house,53.06928,-1.99334,0
+E07000199,Tamworth,West Midlands,243942,980,1331.22,2.46,-7.39,211436,Semi-detached house,52.62028,-1.68455,0
+E07000200,Babergh,East of England,313037,1060,1708.28,0.99,-307.7,264013,Semi-detached house,52.0645,0.916149,0
+E07000202,Ipswich,East of England,266549,1063,1454.59,2.39,-155.49,202451,Semi-detached house,52.05592,1.166175,0
+E07000203,Mid Suffolk,East of England,280506,1077,1530.76,2.06,-191.31,262149,Semi-detached house,52.21856,1.096951,0
+E07000207,Elmbridge,South East,723315,1949,3947.23,,-888.38,497436,Semi-detached house,51.36095,-0.3944,0
+E07000208,Epsom and Ewell,South East,644711,1909,3518.27,,-560.05,418656,Semi-detached house,51.33946,-0.26172,0
+E07000209,Guildford,South East,531662,1944,2901.35,1.63,-237.37,397142,Semi-detached house,51.25366,-0.56257,0
+E07000210,Mole Valley,South East,556520,1767,3037.0,0.46,-520.45,380236,Semi-detached house,51.22749,-0.30603,0
+E07000211,Reigate and Banstead,South East,539075,1764,2941.8,0.7,-519.25,365989,Semi-detached house,51.25846,-0.19871,0
+E07000212,Runnymede,South East,487747,1811,2661.7,1.77,-284.6,369890,Semi-detached house,51.39274,-0.53855,0
+E07000213,Spelthorne,South East,539990,1919,2946.8,1.39,-292.91,368848,Semi-detached house,51.41552,-0.46254,0
+E07000214,Surrey Heath,South East,465281,1617,2539.1,1.2,-385.57,339637,Semi-detached house,51.33612,-0.68983,0
+E07000215,Tandridge,South East,483449,1756,2638.25,1.58,-453.66,345721,Semi-detached house,51.23584,-0.04809,0
+E07000216,Waverley,South East,548728,1565,2994.48,,-631.55,399435,Semi-detached house,51.15686,-0.62343,0
+E07000217,Woking,South East,488126,1772,2663.77,1.57,-333.46,335983,Semi-detached house,51.30839,-0.57981,0
+E07000218,North Warwickshire,West Midlands,267630,1037,1460.49,2.14,-113.5,230094,Semi-detached house,52.56486,-1.6242,0
+E07000219,Nuneaton and Bedworth,West Midlands,221915,984,1211.02,3.35,-59.47,201093,Semi-detached house,52.50094,-1.47964,0
+E07000220,Rugby,West Midlands,278133,1102,1517.81,2.33,-119.65,233247,Semi-detached house,52.38228,-1.31828,0
+E07000221,Stratford-on-Avon,West Midlands,372296,1230,2031.67,0.78,-222.13,308985,Semi-detached house,52.16155,-1.63565,0
+E07000222,Warwick,West Midlands,397104,1298,2167.05,0.69,-245.18,309698,Semi-detached house,52.30142,-1.58369,0
+E07000223,Adur,South East,440411,1540,2403.38,1.25,-408.26,319558,Semi-detached house,50.84572,-0.32417,0
+E07000224,Arun,South East,349751,1371,1908.64,2.24,-266.72,252833,Semi-detached house,50.84321,-0.64999,0
+E07000225,Chichester,South East,417000,1474,2275.63,1.35,-412.63,331119,Semi-detached house,50.94177,-0.7163,0
+E07000226,Crawley,South East,421119,1633,2298.1,2.14,-215.73,294737,Semi-detached house,51.12357,-0.19533,0
+E07000227,Horsham,South East,472646,1654,2579.29,1.26,-338.22,330922,Semi-detached house,51.00272,-0.38126,0
+E07000228,Mid Sussex,South East,460612,1620,2513.62,1.3,-301.45,332512,Semi-detached house,51.05954,-0.10275,0
+E07000229,Worthing,South East,411047,1453,2243.14,1.35,-438.79,244341,Semi-detached house,50.8331,-0.40127,0
+E07000234,Bromsgrove,West Midlands,328118,1048,1790.58,0.5,-303.28,260122,Semi-detached house,52.36169,-2.00376,0
+E07000235,Malvern Hills,West Midlands,318524,1024,1738.23,0.56,-239.06,270706,Semi-detached house,52.16759,-2.33092,0
+E07000236,Redditch,West Midlands,253784,1031,1384.93,2.55,-77.72,208337,Semi-detached house,52.28541,-1.9471,0
+E07000237,Worcester,West Midlands,278527,1051,1519.96,1.91,-76.36,227949,Semi-detached house,52.19477,-2.20997,0
+E07000238,Wychavon,West Midlands,296692,1029,1619.09,1.19,-201.31,247314,Semi-detached house,52.12886,-2.01614,0
+E07000239,Wyre Forest,West Midlands,243595,931,1329.33,2.02,-99.64,199213,Semi-detached house,52.3853,-2.23494,0
+E07000240,St Albans,East of England,796131,2174,4344.59,,-914.28,490043,Semi-detached house,51.77356,-0.3407,0
+E07000241,Welwyn Hatfield,East of England,536545,1668,2928.0,0.29,-606.0,365848,Semi-detached house,51.76087,-0.18518,0
+E07000242,East Hertfordshire,East of England,525751,1680,2869.09,0.51,-451.53,356350,Semi-detached house,51.86485,0.002739,0
+E07000243,Stevenage,East of England,381227,1470,2080.41,2.09,-309.53,269410,Semi-detached house,51.90539,-0.18987,0
+E07000244,East Suffolk,East of England,269948,927,1473.14,1.1,-289.09,231066,Semi-detached house,52.244,1.456187,0
+E07000245,West Suffolk,East of England,282687,1268,1542.66,3.46,1.09,247843,Semi-detached house,52.3084,0.652723,0
+E08000001,Bolton,North West,221791,977,1210.34,3.29,-0.94,178257,Semi-detached house,53.5845,-2.47952,0
+E08000002,Bury,North West,273575,1060,1492.94,2.14,-101.17,216331,Semi-detached house,53.59309,-2.3088,0
+E08000003,Manchester,North West,332271,1504,1813.25,3.54,-12.52,239279,Semi-detached house,53.47009,-2.23359,0
+E08000004,Oldham,North West,246501,1055,1345.19,3.03,-44.99,197152,Semi-detached house,53.55768,-2.05274,0
+E08000005,Rochdale,North West,229038,951,1249.89,2.75,-11.82,192127,Semi-detached house,53.60741,-2.14784,0
+E08000006,Salford,North West,284628,1319,1553.25,3.76,-55.39,208163,Semi-detached house,53.47927,-2.38485,0
+E08000007,Stockport,North West,353096,1230,1926.89,1.22,-240.26,267528,Semi-detached house,53.39111,-2.12465,0
+E08000008,Tameside,North West,246531,1063,1345.35,3.09,-57.78,198051,Semi-detached house,53.47867,-2.077,0
+E08000009,Trafford,North West,446301,1526,2435.52,1.07,-301.95,317419,Semi-detached house,53.41672,-2.36572,0
+E08000010,Wigan,North West,206886,834,1129.0,2.49,-20.51,179143,Semi-detached house,53.51445,-2.57242,0
+E08000011,Knowsley,North West,203685,933,1111.54,3.65,39.77,179051,Semi-detached house,53.43788,-2.83297,0
+E08000012,Liverpool,North West,240265,1012,1311.16,2.88,17.72,174663,Semi-detached house,53.40833,-2.91368,0
+E08000013,St. Helens,North West,200868,887,1096.16,3.31,29.77,169328,Semi-detached house,53.45862,-2.70309,0
+E08000014,Sefton,North West,247804,1018,1352.3,2.65,-31.0,190769,Semi-detached house,53.48212,-2.99177,0
+E08000015,Wirral,North West,252407,951,1377.42,1.89,-70.66,190242,Semi-detached house,53.37478,-3.06703,0
+E08000017,Doncaster,Yorkshire and The Humber,171546,755,936.15,3.28,55.02,157861,Semi-detached house,53.52695,-1.10894,0
+E08000018,Rotherham,Yorkshire and The Humber,188998,742,1031.39,2.25,2.76,172137,Semi-detached house,53.39553,-1.28651,0
+E08000021,Newcastle upon Tyne,North East,242570,1269,1323.74,4.94,145.37,185145,Semi-detached house,55.021,-1.65297,0
+E08000022,North Tyneside,North East,230985,911,1260.52,2.29,-47.78,176665,Semi-detached house,55.02896,-1.50923,0
+E08000023,South Tyneside,North East,194051,789,1058.96,2.56,-28.99,148812,Semi-detached house,54.96988,-1.44679,0
+E08000024,Sunderland,North East,161052,736,878.88,3.63,61.62,133710,Semi-detached house,54.85719,-1.43344,0
+E08000025,Birmingham,West Midlands,276439,1159,1508.56,2.84,-57.64,212913,Semi-detached house,52.48404,-1.88141,0
+E08000026,Coventry,West Midlands,267791,1077,1461.37,2.47,-52.15,206359,Semi-detached house,52.41423,-1.51905,0
+E08000027,Dudley,West Midlands,244434,911,1333.91,1.8,-59.48,208010,Semi-detached house,52.49513,-2.10171,0
+E08000028,Sandwell,West Midlands,234134,1027,1277.7,3.25,21.49,201864,Semi-detached house,52.51477,-2.00771,0
+E08000029,Solihull,West Midlands,346927,1326,1893.23,2.02,-189.41,265958,Semi-detached house,52.431,-1.71558,0
+E08000030,Walsall,West Midlands,235915,969,1287.42,2.65,-14.72,203118,Semi-detached house,52.60505,-1.97043,0
+E08000031,Wolverhampton,West Midlands,231147,1005,1261.4,3.17,14.51,198576,Semi-detached house,52.59788,-2.12746,0
+E08000032,Bradford,Yorkshire and The Humber,207080,782,1130.06,1.91,-8.46,167415,Semi-detached house,53.84382,-1.87389,0
+E08000033,Calderdale,Yorkshire and The Humber,233377,830,1273.57,1.4,-87.05,171852,Semi-detached house,53.72047,-1.9618,0
+E08000034,Kirklees,Yorkshire and The Humber,228346,850,1246.11,1.79,-59.16,185129,Semi-detached house,53.64233,-1.78085,0
+E08000035,Leeds,Yorkshire and The Humber,272793,1230,1488.67,3.51,116.52,217438,Semi-detached house,53.82273,-1.50736,0
+E08000036,Wakefield,Yorkshire and The Humber,199942,874,1091.11,3.22,34.84,177507,Semi-detached house,53.65918,-1.42091,0
+E08000037,Gateshead,North East,182670,848,996.85,3.78,31.1,141840,Semi-detached house,54.93115,-1.68696,0
+E08000038,Barnsley,Yorkshire and The Humber,172793,747,942.95,3.12,13.6,156232,Semi-detached house,53.52577,-1.54925,0
+E08000039,Sheffield,Yorkshire and The Humber,238964,996,1304.06,2.79,-19.61,193534,Semi-detached house,53.40358,-1.54254,0
+E09000002,Barking and Dagenham,London,490220,1979,2675.2,2.5,-114.59,357150,Semi-detached house,51.54555,0.129479,0
+E09000003,Barnet,London,845634,2579,4614.74,0.13,-1232.62,463642,Semi-detached house,51.61107,-0.21819,0
+E09000004,Bexley,London,538896,1982,2940.83,1.68,-356.12,364443,Semi-detached house,51.45822,0.146212,0
+E09000005,Brent,London,867514,2636,4734.14,0.1,-1011.05,491548,Semi-detached house,51.56438,-0.27568,0
+E09000006,Bromley,London,670206,2172,3657.4,0.62,-573.49,400088,Semi-detached house,51.37266,0.039246,0
+E09000007,Camden,London,2036296,3765,11112.34,,-5170.24,687978,Semi-detached house,51.54305,-0.16291,0
+E09000008,Croydon,London,543003,2006,2963.24,1.72,-476.1,330839,Semi-detached house,51.36598,-0.07761,0
+E09000009,Ealing,London,878759,2778,4795.51,0.42,-1039.19,483675,Semi-detached house,51.52442,-0.3141,0
+E09000010,Enfield,London,719597,2439,3926.94,0.99,-792.02,399452,Semi-detached house,51.64889,-0.08144,0
+E09000011,Greenwich,London,729825,2471,3982.75,0.98,-733.33,417609,Semi-detached house,51.46394,0.050093,0
+E09000012,Hackney,London,1254708,3307,6847.11,,-1708.72,570813,Semi-detached house,51.55492,-0.06045,0
+E09000013,Hammersmith and Fulham,London,1479566,3009,8074.19,,-3352.61,623860,Semi-detached house,51.48733,-0.21735,0
+E09000014,Haringey,London,1182123,3116,6451.0,,-1838.34,511584,Semi-detached house,51.58771,-0.1067,0
+E09000015,Harrow,London,672648,2253,3670.73,0.9,-634.33,437187,Semi-detached house,51.59467,-0.33598,0
+E09000016,Havering,London,534796,1933,2918.45,1.54,-339.01,383874,Semi-detached house,51.56519,0.235368,0
+E09000017,Hillingdon,London,595704,2036,3250.84,1.06,-463.92,407672,Semi-detached house,51.53664,-0.44179,0
+E09000018,Hounslow,London,700029,2426,3820.15,1.18,-699.83,448233,Semi-detached house,51.46238,-0.37855,0
+E09000019,Islington,London,1413430,3145,7713.28,,-3162.44,591894,Semi-detached house,51.54546,-0.10989,0
+E09000020,Kensington and Chelsea,London,2812400,4830,15347.64,,-10007.91,994097,Semi-detached house,51.49645,-0.18978,0
+E09000021,Kingston upon Thames,London,816471,2373,4455.59,,-891.49,472710,Semi-detached house,51.39296,-0.28367,0
+E09000022,Lambeth,London,1030474,3397,5623.44,0.76,-1450.66,468928,Semi-detached house,51.46445,-0.11385,0
+E09000023,Lewisham,London,790887,2367,4315.98,,-754.25,439490,Semi-detached house,51.4423,-0.01734,0
+E09000024,Merton,London,950491,2981,5186.96,0.36,-1165.49,508428,Semi-detached house,51.41058,-0.18868,0
+E09000025,Newham,London,506787,2338,2765.6,3.72,-36.35,376566,Semi-detached house,51.53149,0.027261,0
+E09000026,Redbridge,London,700955,2189,3825.21,0.32,-713.62,424025,Semi-detached house,51.58588,0.070085,0
+E09000027,Richmond upon Thames,London,1180085,3060,6439.88,,-1955.94,630145,Semi-detached house,51.44035,-0.28914,0
+E09000028,Southwark,London,1204694,3478,6574.18,,-1770.55,488729,Semi-detached house,51.46594,-0.07308,0
+E09000029,Sutton,London,652585,2037,3561.24,0.32,-683.97,367505,Semi-detached house,51.35755,-0.17226,0
+E09000030,Tower Hamlets,London,689707,3027,3763.82,3.26,-872.32,437304,Semi-detached house,51.51554,-0.03647,0
+E09000031,Waltham Forest,London,812252,2319,4432.57,,-845.94,477496,Semi-detached house,51.59461,-0.0188,0
+E09000032,Wandsworth,London,1352735,3369,7382.06,,-2416.07,582986,Semi-detached house,51.4524,-0.20021,0
+E09000033,Westminster,London,2631290,2932,14359.3,,-10832.64,768186,Semi-detached house,51.51221,-0.15295,0
+W06000001,Isle of Anglesey,Wales,202652,746,1105.9,1.69,-142.16,188359,Semi-detached house,53.27931,-4.32298,0
+W06000002,Gwynedd,Wales,207230,774,1130.88,1.82,-102.41,174403,Semi-detached house,52.89883,-3.77715,0
+W06000003,Conwy,Wales,226829,838,1237.84,1.72,-125.48,192051,Semi-detached house,53.14739,-3.74646,0
+W06000004,Denbighshire,Wales,188731,764,1029.93,2.52,-40.37,180083,Semi-detached house,53.08833,-3.34761,0
+W06000005,Flintshire,Wales,194497,848,1061.4,3.2,4.16,187514,Semi-detached house,53.21471,-3.18248,0
+W06000006,Wrexham,Wales,198662,806,1084.13,2.54,-33.65,181994,Semi-detached house,53.00167,-2.99203,0
+W06000008,Ceredigion,Wales,208753,731,1139.19,1.27,-141.97,203970,Semi-detached house,52.29795,-3.94993,0
+W06000009,Pembrokeshire,Wales,202961,726,1107.59,1.45,-135.71,186796,Semi-detached house,51.85513,-4.90818,0
+W06000010,Carmarthenshire,Wales,178012,732,971.44,2.66,-53.79,167689,Semi-detached house,51.89495,-4.21109,0
+W06000011,Swansea,Wales,215807,880,1177.69,2.59,-81.95,181722,Semi-detached house,51.65806,-3.96723,0
+W06000012,Neath Port Talbot,Wales,166863,732,910.59,3.25,-16.1,151694,Semi-detached house,51.6445,-3.74638,0
+W06000013,Bridgend,Wales,209495,815,1143.24,2.17,-71.24,186731,Semi-detached house,51.5606,-3.61375,0
+W06000014,Vale of Glamorgan,Wales,311084,992,1697.63,0.49,-315.73,234391,Semi-detached house,51.44836,-3.39801,0
+W06000015,Cardiff,Wales,330160,1190,1801.73,1.51,-206.57,237923,Semi-detached house,51.50254,-3.22209,0
+W06000016,Rhondda Cynon Taf,Wales,181609,795,991.06,3.23,-0.31,153847,Semi-detached house,51.62185,-3.41359,0
+W06000018,Caerphilly,Wales,204146,787,1114.05,2.09,-65.44,181452,Semi-detached house,51.65001,-3.19753,0
+W06000019,Blaenau Gwent,Wales,156147,721,852.12,3.73,12.95,135630,Semi-detached house,51.75364,-3.18592,0
+W06000020,Torfaen,Wales,205958,917,1123.94,3.39,-59.0,174806,Semi-detached house,51.69836,-3.05101,0
+W06000021,Monmouthshire,Wales,305360,1027,1666.39,0.93,-233.43,272305,Semi-detached house,51.77827,-2.9028,0
+W06000022,Newport,Wales,243155,1007,1326.93,2.73,-92.51,195217,Semi-detached house,51.58231,-2.89769,0
+W06000023,Powys,Wales,215202,667,1174.39,0.26,-222.09,197500,Semi-detached house,52.34863,-3.43531,0
+W06000024,Merthyr Tydfil,Wales,161779,765,882.85,3.96,32.07,137265,Semi-detached house,51.7484,-3.36425,0

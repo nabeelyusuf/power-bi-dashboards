@@ -1,0 +1,105 @@
+/// One row per customer per month with an order. Fact table.
+table 'Customer Months'
+	lineageTag: 12de97ff-0e50-5af2-8f3c-dd61343ea57a
+
+	/// Customers with at least one order in the months in view.
+	measure 'Active Customers' = DISTINCTCOUNT('Customer Months'[Customer ID])
+		formatString: #,##0
+		displayFolder: Retention
+		lineageTag: 19bc395a-479d-5e49-9174-7fdae4c4007c
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Customers whose first order fell in the cohort quarter.
+	measure 'Cohort Size' = CALCULATE([Active Customers], REMOVEFILTERS('Customer Months'[Month Offset]), REMOVEFILTERS('Customer Months'[Months Since First]))
+		formatString: #,##0
+		displayFolder: Retention
+		lineageTag: fc0652a8-2378-51e4-9dcd-3dbf91f163d8
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of the cohort that ordered again N months after the first order.
+	measure Retention = DIVIDE([Active Customers], [Cohort Size])
+		formatString: 0%
+		displayFolder: Retention
+		lineageTag: f7abb529-9e2e-5899-90c6-d9ddf97c037d
+
+	column 'Customer ID'
+		dataType: string
+		isHidden
+		lineageTag: 91f3f057-44c9-5da1-b1e6-d1997bb6a25c
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: dateTime
+		isHidden
+		formatString: mmm yyyy
+		lineageTag: 4a90e5c5-f3b1-5d12-ab1f-3421a94092bc
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Orders in Month'
+		dataType: int64
+		formatString: 0
+		lineageTag: f459f507-c49e-5c2d-91b7-5d21911d8dc7
+		summarizeBy: none
+		sourceColumn: orders
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Revenue in Month'
+		dataType: double
+		lineageTag: 6becdb7c-b3a2-5a82-9cad-fd6ebf217118
+		summarizeBy: none
+		sourceColumn: revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Months Since First' = DATEDIFF(RELATED(Customers[First Purchase]), 'Customer Months'[Month], MONTH)
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a4625b0-3829-5f02-a409-48e8f1890009
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Months after the first order, +00 to +12. Blank after a year.
+	column 'Month Offset' = IF('Customer Months'[Months Since First] <= 12, "+" & FORMAT('Customer Months'[Months Since First], "00"))
+		dataType: string
+		lineageTag: e8af43c9-8c74-56e6-aeb5-d628b9299f86
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Customer Months' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "customer_months.csv"), [Delimiter = ",", Columns = 4, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"CustomerID", type text},
+				            {"Month", type date},
+				            {"orders", Int64.Type},
+				            {"revenue", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

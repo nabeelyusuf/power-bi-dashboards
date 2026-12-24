@@ -1,0 +1,39 @@
+/// Before or after the spending audit of 1 Feb 2026. Dimension.
+table Period
+	lineageTag: 060031f4-915c-5fc7-9d5e-189197800d8f
+
+	column Period
+		dataType: string
+		lineageTag: ad26d178-5bc1-537c-b53f-bcc210152600
+		summarizeBy: none
+		sourceColumn: Period
+		sortByColumn: 'Period Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Period Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a22815f7-d17c-5e53-bf5e-46051ab3e23d
+		summarizeBy: none
+		sourceColumn: Period Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Period = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Period = text, #"Period Order" = Int64.Type],
+				        {
+				            {"Before audit", 1},
+				            {"After audit", 2}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

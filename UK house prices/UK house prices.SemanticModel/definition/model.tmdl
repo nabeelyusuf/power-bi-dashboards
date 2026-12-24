@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","Councils","Councils by Year","Sales","New-build Premium","Years","Region"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Councils
+ref table 'Councils by Year'
+ref table Sales
+ref table 'New-build Premium'
+ref table Date
+ref table Years
+ref table Region
+

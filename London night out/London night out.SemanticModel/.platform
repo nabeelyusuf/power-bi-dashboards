@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "London night out"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1de3ff3b-9b48-53db-bb4d-6f568a869217"
+  }
+}

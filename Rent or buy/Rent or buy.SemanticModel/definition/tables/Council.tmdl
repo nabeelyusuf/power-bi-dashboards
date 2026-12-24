@@ -1,0 +1,61 @@
+/// Council dimension: 316 councils in England and Wales.
+table Council
+	lineageTag: 646cafc0-252b-5e05-86d2-df128c0ddf19
+
+	column code
+		dataType: string
+		isHidden
+		lineageTag: a230c060-a71c-5c75-92ce-223688ef1093
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Council
+		dataType: string
+		lineageTag: 4e8bab60-85d8-540a-b56f-d6c8a3e2b0a9
+		summarizeBy: none
+		sourceColumn: Council
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 8532feba-93e5-5abd-9f39-64bba0330730
+		summarizeBy: none
+		sourceColumn: Region
+		sortByColumn: 'Region Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a96b8438-7f0a-51ec-a867-0367b46914ce
+		summarizeBy: none
+		sourceColumn: Region Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Council = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "councils.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"code", type text},
+				            {"Council", type text},
+				            {"Region", type text}
+				        },
+				        "en-US"
+				    ),
+				    #"Added Region Order" = Table.AddColumn(#"Changed Type", "Region Order", each let position = List.PositionOf({"North East", "North West", "Yorkshire and The Humber", "East Midlands", "West Midlands", "Wales", "South West", "East of England", "South East", "London"}, [Region]) in if position < 0 then 11 else position + 1, Int64.Type)
+				in
+				    #"Added Region Order"
+
+	annotation PBI_ResultType = Table
+

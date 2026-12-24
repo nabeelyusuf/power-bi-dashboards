@@ -1,0 +1,144 @@
+/// ONS UK Business Counts: sites (local units) and businesses (enterprises) trading each March, 2010-2026, UK and London, four SIC subclasses. Fact table.
+table Venues
+	lineageTag: ee133f44-a98c-5288-a4d7-b664ceb5647d
+
+	/// Sites (or businesses) trading in March.
+	measure Sites = SUM(Venues[Site Count])
+		formatString: #,##0
+		displayFolder: Venues
+		lineageTag: 384e28d3-b549-5a6d-ab41-579f479aeade
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Sites 2010' = CALCULATE([Sites], REMOVEFILTERS('Year'), 'Year'[Year] = 2010)
+		formatString: #,##0
+		displayFolder: Venues
+		lineageTag: 3bc03ac1-4564-58d5-91a5-9226b6b7b935
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Sites 2026' = CALCULATE([Sites], REMOVEFILTERS('Year'), 'Year'[Year] = 2026)
+		formatString: #,##0
+		displayFolder: Venues
+		lineageTag: b941f204-72c4-559c-92cd-53eeec3f094e
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Sites in the year in view as a share of 2010 sites, x100 (2010 = 100).
+	measure 'Index vs 2010' = DIVIDE([Sites], [Sites 2010]) * 100
+		formatString: 0
+		displayFolder: Venues
+		lineageTag: d06e7e49-71d3-5041-a1f7-8a26440553bb
+
+	/// Change in sites between March 2010 and March 2026.
+	measure 'Change 2010 to 2026' = DIVIDE([Sites 2026], [Sites 2010]) - 1
+		formatString: +0%;-0%
+		displayFolder: Venues
+		lineageTag: 1bee0546-25b4-56e5-8c2b-193b4f84e7be
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Licensed restaurants for every licensed club, in the area and year in view.
+	measure 'Restaurants per Club' = DIVIDE(CALCULATE([Sites], 'Venue Type'[Venue Type] = "Licensed restaurants"), CALCULATE([Sites], 'Venue Type'[Venue Type] = "Licensed clubs"))
+		formatString: 0.0
+		displayFolder: Venues
+		lineageTag: a5535d45-e836-5525-a1bb-45080c3b31fb
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Year Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f972c0e9-f295-58fe-8627-9d931a7010a0
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Area
+		dataType: string
+		lineageTag: 0371bf2c-5ec7-5d07-8cb7-15cb5db575e7
+		summarizeBy: none
+		sourceColumn: area
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Area Code'
+		dataType: string
+		lineageTag: f670b454-3ddc-504e-9fbd-7da503e7a6c5
+		summarizeBy: none
+		sourceColumn: area_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SIC Code'
+		dataType: string
+		lineageTag: 78db7fc9-8866-5c16-a412-1f524fb068f5
+		summarizeBy: none
+		sourceColumn: sic
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Venue Type Name'
+		dataType: string
+		isHidden
+		lineageTag: 743803cd-8950-578d-89df-c303164ead2d
+		summarizeBy: none
+		sourceColumn: venue_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit
+		dataType: string
+		lineageTag: b6c89644-cdcc-58b5-ac67-9d6d68591ae1
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Site Count'
+		dataType: int64
+		formatString: 0
+		lineageTag: e07474a5-a8dd-5b01-8800-44e021f67e80
+		summarizeBy: none
+		sourceColumn: count
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Index 2010 (file)'
+		dataType: double
+		isHidden
+		lineageTag: ae3f37d4-6017-5033-b6e8-b244ddd74c26
+		summarizeBy: none
+		sourceColumn: index_2010
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Venues = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "venues.csv"), [Delimiter = ",", Columns = 8, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"year", Int64.Type},
+				            {"area", type text},
+				            {"area_code", type text},
+				            {"sic", type text},
+				            {"venue_type", type text},
+				            {"unit", type text},
+				            {"count", Int64.Type},
+				            {"index_2010", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

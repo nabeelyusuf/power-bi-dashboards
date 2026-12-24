@@ -1,0 +1,28 @@
+/// The two years compared. Shared by Councils by Year and Sales.
+table Years
+	lineageTag: 5ed95fdf-f1ef-519b-ad74-9455a02edcbf
+
+	column Year
+		dataType: string
+		lineageTag: 422c2d35-cb9b-56ea-b961-062c7bb6a116
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Years = m
+		mode: import
+		source =
+				let
+				    Source = #table(
+				        type table [Year = text],
+				        {
+				            {"2015"},
+				            {"2025"}
+				        }
+				    )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

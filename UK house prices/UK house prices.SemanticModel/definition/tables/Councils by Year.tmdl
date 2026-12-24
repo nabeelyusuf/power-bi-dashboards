@@ -1,0 +1,138 @@
+/// One row per council per year (2015, 2025). Fact table.
+table 'Councils by Year'
+	lineageTag: 41cc4e66-3839-5bd0-9cf9-b36ac009fd37
+
+	/// Councils where a flat or terrace costs no more than 4.5 times the local salary.
+	measure 'Councils Within Reach' = SUM('Councils by Year'[Within Reach Flag])
+		formatString: #,##0
+		displayFolder: Reach
+		lineageTag: 2124388c-41b5-521d-81ab-0281f1642704
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Councils within reach as a share of the councils in view.
+	measure 'Share Within Reach' = DIVIDE([Councils Within Reach], DISTINCTCOUNT('Councils by Year'[Council Code]))
+		formatString: 0%
+		displayFolder: Reach
+		lineageTag: 5f3a05cb-c279-5249-b497-070b53feb9c6
+
+	/// Flat/terrace price divided by local salary.
+	measure 'Price to Salary' = AVERAGE('Councils by Year'[Ratio])
+		formatString: 0.0"×"
+		displayFolder: Reach
+		lineageTag: fb5e0b75-1ee6-5b01-be1e-1eb2c229b547
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Council Code'
+		dataType: string
+		isHidden
+		lineageTag: 4c063722-853d-5fdd-b207-0aff6155527f
+		summarizeBy: none
+		sourceColumn: la_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Council Name'
+		dataType: string
+		isHidden
+		lineageTag: 2f0a0ecd-5f21-508c-90df-d38490e739d6
+		summarizeBy: none
+		sourceColumn: la_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Name'
+		dataType: string
+		isHidden
+		lineageTag: b1ee53a4-b5f6-5d2a-ab00-e8c1e45f132d
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: string
+		isHidden
+		lineageTag: cf4a307b-af9e-5625-99ba-602e63f30b71
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ratio
+		dataType: double
+		lineageTag: ca0c9112-714d-5b35-90c1-af52a5be104f
+		summarizeBy: none
+		sourceColumn: ratio
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Starter Price'
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: 6955d304-ad9e-5d1a-8fe2-9d3749a12a36
+		summarizeBy: none
+		sourceColumn: starter_price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Salary
+		dataType: double
+		formatString: \£#,##0
+		lineageTag: ed728e7f-d445-5285-a051-fc427980c66c
+		summarizeBy: none
+		sourceColumn: salary
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'Within Reach Flag'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c6da850-40bc-5d16-bf08-3740768e5a13
+		summarizeBy: none
+		sourceColumn: within
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Council Status'
+		dataType: string
+		isHidden
+		lineageTag: 4707875f-f785-5ce1-8008-b9a9622a11ba
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Councils by Year' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "starter_long.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"la_code", type text},
+				            {"la_name", type text},
+				            {"region", type text},
+				            {"year", type text},
+				            {"ratio", type number},
+				            {"starter_price", type number},
+				            {"salary", type number},
+				            {"within", Int64.Type},
+				            {"status", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

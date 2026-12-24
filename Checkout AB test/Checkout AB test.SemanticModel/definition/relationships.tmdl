@@ -1,0 +1,8 @@
+relationship 5b39880a-cc7d-5922-bddb-36f125809040
+	fromColumn: Visitors.'Visit Date'
+	toColumn: Date.Date
+
+relationship 734afe94-bf21-509f-9419-4a7ff9e7d7e5
+	fromColumn: Visitors.Variant
+	toColumn: Checkout.Variant
+

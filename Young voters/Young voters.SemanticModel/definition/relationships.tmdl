@@ -1,0 +1,16 @@
+relationship d57a79f4-b667-546e-a71d-f1119edf9561
+	fromColumn: 'Turnout by Age'.'Age Group Key'
+	toColumn: 'Age Group'.'Age Group'
+
+relationship fcdc36e6-de62-5214-89ad-d741d06c742d
+	fromColumn: 'Age Change'.'Age Group Key'
+	toColumn: 'Age Group'.'Age Group'
+
+relationship 5bb03363-3271-50d4-8e74-fead83a76fc4
+	fromColumn: Constituencies.'Region Key'
+	toColumn: Region.Region
+
+relationship 4c12d4e8-810d-5273-8277-ef67b668afff
+	fromColumn: Constituencies.'Group Key'
+	toColumn: 'Seat Group'.Group
+

@@ -1,0 +1,16 @@
+relationship 60a3231f-6004-5788-b1d2-32e6af263281
+	fromColumn: Nights.night
+	toColumn: Date.Date
+
+relationship 795880b5-13eb-52c2-aef1-a896f4254f59
+	fromColumn: Nights.hotel
+	toColumn: Hotel.Hotel
+
+relationship 6ddec056-2772-547f-90f3-ec3b14e9a3ae
+	fromColumn: Bookings.arrival_month
+	toColumn: Date.Date
+
+relationship 02b927e4-b312-5ad4-8987-0371d11c1855
+	fromColumn: Bookings.hotel
+	toColumn: Hotel.Hotel
+

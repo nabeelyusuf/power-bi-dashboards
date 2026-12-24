@@ -1,0 +1,50 @@
+/// Living Costs and Food Survey year, April to March, named by the year it ends. Shared by the three spending tables.
+table 'Survey Year'
+	lineageTag: f58f1f6d-0247-5500-a33b-af060fc23106
+
+	column FYE
+		dataType: int64
+		formatString: 0
+		lineageTag: 91381787-c32a-55ee-803e-d96a7dd6fb9b
+		summarizeBy: none
+		sourceColumn: FYE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Survey Label'
+		dataType: string
+		lineageTag: b8a4b9c4-939a-5bc9-8e0e-e0a3d184bbfe
+		summarizeBy: none
+		sourceColumn: Survey Label
+		sortByColumn: FYE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Bar Group'
+		dataType: string
+		lineageTag: 962016ef-efe5-574e-86d0-2a67cc799b11
+		summarizeBy: none
+		sourceColumn: Bar Group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Survey Year' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "dim_survey_year.csv"), [Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"FYE", Int64.Type},
+				            {"Survey Label", type text},
+				            {"Bar Group", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

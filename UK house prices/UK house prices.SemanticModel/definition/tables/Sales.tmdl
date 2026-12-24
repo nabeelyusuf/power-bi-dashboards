@@ -1,0 +1,140 @@
+/// 10% random sample of 1.74 million cleaned HM Land Registry sales, 2015 and 2025. Fact table.
+table Sales
+	lineageTag: 89d3c7c7-250f-5613-a6d0-64123366eb47
+
+	measure 'Sales Count' = COUNTROWS(Sales)
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: 82931cc6-6f3f-51c8-809d-6f9f6776ffcf
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Sales in the price band as a share of all the year's sales.
+	measure 'Share of Year''s Sales' = DIVIDE([Sales Count], CALCULATE([Sales Count], REMOVEFILTERS(Sales[Price Band])))
+		formatString: 0%
+		displayFolder: Sales
+		lineageTag: a6e011f5-60b3-5421-81ae-44c15611394c
+
+	/// Share of sales below £150,000.
+	measure 'Sales under £150k' = DIVIDE(CALCULATE([Sales Count], Sales[Price] < 150000), [Sales Count])
+		formatString: 0%
+		displayFolder: Sales
+		lineageTag: ce3b1a97-cbba-5689-a6fc-99df5947a786
+
+	column 'Sale Year'
+		dataType: string
+		isHidden
+		lineageTag: bc7f4bd8-d924-54e3-813b-a89e4e8483d1
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sale Date'
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: ef38d949-9ed7-543d-8cde-acd0df3a9be7
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Price
+		dataType: int64
+		formatString: \£#,##0
+		lineageTag: e3aee1e4-6e3b-57c6-a3bd-d16031a63a04
+		summarizeBy: none
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column 'New Build'
+		dataType: string
+		lineageTag: 7da5b850-f47b-5795-a274-81804a6e3755
+		summarizeBy: none
+		sourceColumn: new_build
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tenure
+		dataType: string
+		lineageTag: f9081e50-b4d2-5903-bb1e-d9c8019b7a1b
+		summarizeBy: none
+		sourceColumn: tenure
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Council Code'
+		dataType: string
+		lineageTag: 75ef54ac-00be-5314-8201-24139033ab98
+		summarizeBy: none
+		sourceColumn: la_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region Name'
+		dataType: string
+		isHidden
+		lineageTag: 1d27fd63-953a-5fac-b019-51dc562e4f7c
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Property Type'
+		dataType: string
+		lineageTag: addba84f-db11-50ab-8311-d2028eff8f6d
+		summarizeBy: none
+		sourceColumn: type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Council Name'
+		dataType: string
+		lineageTag: 29c474a3-56ed-5e5e-bd84-aaa5dbd092fa
+		summarizeBy: none
+		sourceColumn: la_name
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Sale price in £25,000 bands; everything from £1 million up is one band.
+	column 'Price Band' = INT(MIN(1000000, FLOOR(Sales[Price] / 25000, 1) * 25000))
+		dataType: int64
+		formatString: \£#,##0
+		lineageTag: 2a28f7c9-f709-5b82-a1bc-796462ab077b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "sales_sample.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"year", type text},
+				            {"date", type date},
+				            {"price", Int64.Type},
+				            {"new_build", type text},
+				            {"tenure", type text},
+				            {"la_code", type text},
+				            {"region", type text},
+				            {"type", type text},
+				            {"la_name", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

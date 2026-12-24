@@ -1,0 +1,254 @@
+/// Bookings counted by hotel, arrival month, channel, lead time and deposit type. Fact table.
+table Bookings
+	lineageTag: c68c33b2-af34-58ef-af81-7b66076e0908
+
+	measure 'Booking Count' = SUM(Bookings[bookings])
+		formatString: #,##0
+		displayFolder: Bookings
+		lineageTag: 97657d31-6277-5afa-8485-72a924e248a8
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure Cancellations = SUM(Bookings[cancelled])
+		formatString: #,##0
+		displayFolder: Bookings
+		lineageTag: bc1b8af8-ab05-5711-b03c-684f225c8090
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Cancellation Rate' = DIVIDE([Cancellations], [Booking Count])
+		formatString: 0%
+		displayFolder: Bookings
+		lineageTag: e47b5842-5cde-5c06-b2f6-f98b4cd04f35
+
+	/// Share of bookings lost to a no-show or a cancellation in the last 7 days.
+	measure 'Late-loss Rate' = DIVIDE(SUM(Bookings[late_lost]), [Booking Count])
+		formatString: 0.0%
+		displayFolder: Bookings
+		lineageTag: 33ff3842-229f-5b13-8a44-8740d59f1f25
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Share of Cancellations' = DIVIDE([Cancellations], CALCULATE([Cancellations], ALLSELECTED(Bookings)))
+		formatString: 0%
+		displayFolder: Bookings
+		lineageTag: 2002d42d-d762-5aab-9ab3-3117b984e239
+
+	measure 'Booked Value' = SUM(Bookings[booked_value])
+		formatString: \€#,##0
+		displayFolder: Money
+		lineageTag: 5bfeae24-298d-5375-94b6-872d16850bee
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Value Lost Late' = SUM(Bookings[late_value])
+		formatString: \€#,##0
+		displayFolder: Money
+		lineageTag: 0ea53cc7-6b0c-5a5c-aa03-8d5a6e57f49a
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column hotel
+		dataType: string
+		isHidden
+		lineageTag: c2c18847-a3fa-5a68-8195-a3923109893e
+		summarizeBy: none
+		sourceColumn: hotel
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrival_month
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 6f97e398-1308-5638-ae8b-df91c3bf6b71
+		summarizeBy: none
+		sourceColumn: arrival_month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 7a389422-8e65-5e86-b48d-e8042ebab81f
+		summarizeBy: none
+		sourceColumn: month_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column segment
+		dataType: string
+		lineageTag: 23294250-cf0f-505c-afd3-d4de947eca59
+		summarizeBy: none
+		sourceColumn: segment
+		sortByColumn: 'segment Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column lead_band
+		dataType: string
+		lineageTag: db893297-a7da-570f-a9db-f695a1ee7291
+		summarizeBy: none
+		sourceColumn: lead_band
+		sortByColumn: 'lead_band Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column deposit_type
+		dataType: string
+		lineageTag: 2cb559cb-9a94-54f5-9fec-04ff7b7addf2
+		summarizeBy: none
+		sourceColumn: deposit_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column bookings
+		dataType: int64
+		formatString: 0
+		lineageTag: 792e64d5-4687-5f8c-ae5f-ef5df9e3f616
+		summarizeBy: none
+		sourceColumn: bookings
+
+		annotation SummarizationSetBy = Automatic
+
+	column cancelled
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e8cd776-ae84-5c63-bc5d-562343e9918e
+		summarizeBy: none
+		sourceColumn: cancelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column late_lost
+		dataType: int64
+		formatString: 0
+		lineageTag: eb07efa9-d02c-5991-96cb-eb560a8fcd7a
+		summarizeBy: none
+		sourceColumn: late_lost
+
+		annotation SummarizationSetBy = Automatic
+
+	column no_shows
+		dataType: int64
+		formatString: 0
+		lineageTag: 85f387c2-2909-5427-b9b3-3a9c64eb8b4e
+		summarizeBy: none
+		sourceColumn: no_shows
+
+		annotation SummarizationSetBy = Automatic
+
+	column booked_value
+		dataType: double
+		lineageTag: 69408e1a-1682-5c8c-8fc4-b28805d5f00e
+		summarizeBy: none
+		sourceColumn: booked_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cancelled_value
+		dataType: double
+		lineageTag: b5e55bf9-aa5e-5dfe-98fb-0b540a3c81b8
+		summarizeBy: none
+		sourceColumn: cancelled_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column late_value
+		dataType: double
+		lineageTag: a22042bf-8702-5dfb-8541-37ea95eafed7
+		summarizeBy: none
+		sourceColumn: late_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column first_night_cancelled
+		dataType: double
+		lineageTag: 4d8dba29-f289-50fb-a6d5-651ce06f543b
+		summarizeBy: none
+		sourceColumn: first_night_cancelled
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column band_order
+		dataType: int64
+		formatString: 0
+		lineageTag: 90249b6a-8b61-592e-a46e-a4e3265d7f70
+		summarizeBy: none
+		sourceColumn: band_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column month
+		dataType: string
+		lineageTag: e68fe4b4-7460-5543-aa57-91dade81e9c9
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'lead_band Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a8fc2014-5153-5255-88e1-f872ae663fb6
+		summarizeBy: none
+		sourceColumn: lead_band Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'segment Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c61cd20c-765b-5918-9d5f-6b4a26e86607
+		summarizeBy: none
+		sourceColumn: segment Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Bookings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "bookings_cube.csv"), [Delimiter = ",", Columns = 16, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"hotel", type text},
+				            {"arrival_month", type date},
+				            {"month_num", Int64.Type},
+				            {"segment", type text},
+				            {"lead_band", type text},
+				            {"deposit_type", type text},
+				            {"bookings", Int64.Type},
+				            {"cancelled", Int64.Type},
+				            {"late_lost", Int64.Type},
+				            {"no_shows", Int64.Type},
+				            {"booked_value", type number},
+				            {"cancelled_value", type number},
+				            {"late_value", type number},
+				            {"first_night_cancelled", type number},
+				            {"band_order", Int64.Type},
+				            {"month", type text}
+				        },
+				        "en-US"
+				    ),
+				    #"Added lead_band Order" = Table.AddColumn(#"Changed Type", "lead_band Order", each let position = List.PositionOf({"0–7 days", "8–30 days", "31–90 days", "91–180 days", "181+ days"}, [lead_band]) in if position < 0 then 6 else position + 1, Int64.Type),
+				    #"Added segment Order" = Table.AddColumn(#"Added lead_band Order", "segment Order", each let position = List.PositionOf({"Online travel agent", "Offline agent / tour operator", "Group", "Direct", "Corporate", "Other"}, [segment]) in if position < 0 then 7 else position + 1, Int64.Type)
+				in
+				    #"Added segment Order"
+
+	annotation PBI_ResultType = Table
+

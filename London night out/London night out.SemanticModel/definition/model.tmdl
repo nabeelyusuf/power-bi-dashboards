@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","Venues","Spend Ratio","Spending","Spending by Age","Travel","Year","Survey Year","Venue Type","Household Age","Traveller Age"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Venues
+ref table 'Spend Ratio'
+ref table Spending
+ref table 'Spending by Age'
+ref table Travel
+ref table Year
+ref table 'Survey Year'
+ref table 'Venue Type'
+ref table 'Household Age'
+ref table 'Traveller Age'
+

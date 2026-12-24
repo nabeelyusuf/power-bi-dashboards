@@ -1,0 +1,200 @@
+/// ONS Household Costs Indices: all-items change January 2021 to June 2026, and 2022 spending weights, per household group. Fact table.
+table Households
+	lineageTag: 2399d239-860d-5abc-a18d-a326fd82f3fe
+
+	/// Household Costs Index change, January 2021 to June 2026.
+	measure 'Cost Rise' = AVERAGE(Households[Cost Change])
+		formatString: 0.0%
+		displayFolder: Households
+		lineageTag: a20c2184-3973-5224-a438-3b3b8b82ec56
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Percentage points above or below all households.
+	measure 'Gap vs All Households' =
+			VAR allhh = CALCULATE(AVERAGE(Households[Cost Change]), REMOVEFILTERS(Households), Households[Grouping] = "All households")
+			RETURN
+			    [Cost Rise] - allhh
+		formatString: +0.0%;-0.0%
+		displayFolder: Households
+		lineageTag: 087cfc7e-9d1c-50cd-ae0c-1e51dd066d16
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Gap vs Pay (Households)' = [Cost Rise] - AVERAGE(Households[Pay Change Jan 2021 To Jun 2026])
+		formatString: +0.0%;-0.0%
+		displayFolder: Households
+		lineageTag: 552d9e60-7e8a-583e-b1d9-8e2d7543cb2e
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of spending on food and household energy, 2022 weights.
+	measure 'Food And Energy Share' = AVERAGE(Households[Food And Energy Weight 2022])
+		formatString: 0.0%
+		displayFolder: Households
+		lineageTag: 99e12bef-e4bc-58dd-9c2e-f7c903fcdbc4
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Grouping
+		dataType: string
+		lineageTag: 0a2625fb-ce7b-5726-a109-00fc98a593f1
+		summarizeBy: none
+		sourceColumn: kind
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Household Group'
+		dataType: string
+		lineageTag: d6630353-a9f5-5497-b887-c0cef5d3e2f7
+		summarizeBy: none
+		sourceColumn: group
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Change'
+		dataType: double
+		lineageTag: 241a1e6e-f5bb-52ed-9a11-222325694232
+		summarizeBy: none
+		sourceColumn: change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Food Weight 2022'
+		dataType: double
+		lineageTag: 3458b1ba-30c6-5272-858d-4efce3ffb2c3
+		summarizeBy: none
+		sourceColumn: food_share_2022
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Energy Weight 2022'
+		dataType: double
+		lineageTag: 2a64c4af-a3e0-5da7-9b17-295abfd6f737
+		summarizeBy: none
+		sourceColumn: energy_share_2022
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Food And Energy Weight 2022'
+		dataType: double
+		lineageTag: df2e3696-96c3-5c2a-bed8-61783b07a4e9
+		summarizeBy: none
+		sourceColumn: food_energy_share_2022
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Food Cost Change'
+		dataType: double
+		lineageTag: 8224e89a-7943-53cc-8306-63e5927af3af
+		summarizeBy: none
+		sourceColumn: food_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Energy Cost Change'
+		dataType: double
+		lineageTag: a3cb9f6a-f603-5e7f-b208-6b3009ee8426
+		summarizeBy: none
+		sourceColumn: energy_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Grouping Order'
+		dataType: int64
+		formatString: 0
+		lineageTag: cff7a7bd-f58f-574c-a8d5-ab294f6a52f1
+		summarizeBy: none
+		sourceColumn: kind_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 012a9785-66f8-5cdf-bc90-251f6da9a97c
+		summarizeBy: none
+		sourceColumn: decile
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Income Decile'
+		dataType: string
+		lineageTag: 3b6f710c-494d-5679-833b-02b4faac3bfa
+		summarizeBy: none
+		sourceColumn: decile_label
+		sortByColumn: 'Decile Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pay Change Jan 2021 To Jun 2026'
+		dataType: double
+		lineageTag: 25efcfa4-1fcc-5766-9908-efd15715241f
+		summarizeBy: none
+		sourceColumn: pay_change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Highlight
+		dataType: string
+		lineageTag: 13236b7c-f245-56a8-a191-a98b29662e83
+		summarizeBy: none
+		sourceColumn: highlight
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Decile Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 876e4dcf-9d5a-5dff-81f0-2510e7aa65df
+		summarizeBy: none
+		sourceColumn: Decile Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Households = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "households.csv"), [Delimiter = ",", Columns = 13, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"kind", type text},
+				            {"group", type text},
+				            {"change", type number},
+				            {"food_share_2022", type number},
+				            {"energy_share_2022", type number},
+				            {"food_energy_share_2022", type number},
+				            {"food_change", type number},
+				            {"energy_change", type number},
+				            {"kind_order", Int64.Type},
+				            {"decile", Int64.Type},
+				            {"decile_label", type text},
+				            {"pay_change", type number},
+				            {"highlight", type text}
+				        },
+				        "en-US"
+				    ),
+				    #"Added Decile Order" = Table.AddColumn(#"Changed Type", "Decile Order", each let position = List.PositionOf({"", "D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10"}, [decile_label]) in if position < 0 then 12 else position + 1, Int64.Type)
+				in
+				    #"Added Decile Order"
+
+	annotation PBI_ResultType = Table
+

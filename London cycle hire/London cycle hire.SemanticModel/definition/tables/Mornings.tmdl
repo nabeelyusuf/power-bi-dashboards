@@ -1,0 +1,138 @@
+/// One row per working day: hires between 7 and 10am, and whether it rained then. Drizzle mornings are left out. Fact table.
+table Mornings
+	lineageTag: cba3805f-9caf-5f29-9ca7-d61e4722a74b
+
+	/// Average hires between 7 and 10am on a working day.
+	measure 'Hires 7-10am' = AVERAGE(Mornings[Hires 7 to 10am])
+		formatString: #,##0
+		displayFolder: Mornings
+		lineageTag: 6c1a88c2-e3af-5e1f-9ddf-23135d3be29b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Morning hires against the dry mornings of the same period.
+	measure 'Gap vs Dry Mornings' = DIVIDE([Hires 7-10am], CALCULATE([Hires 7-10am], REMOVEFILTERS('Morning Type'), 'Morning Type'[Morning] = "Dry morning")) - 1
+		formatString: +0%;-0%
+		displayFolder: Mornings
+		lineageTag: 365639bb-f4e7-5778-8d11-16b56c66139b
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Mornings Count' = COUNTROWS(Mornings)
+		formatString: #,##0
+		displayFolder: Mornings
+		lineageTag: 544c9bd7-bcdf-5fba-92ab-a15e54a32556
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 9952e6b8-9322-5831-886b-db213112bded
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month Key'
+		dataType: string
+		isHidden
+		lineageTag: 76cfecab-8eab-5e0b-943d-d24398d9d87d
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hires 7 to 10am'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e7bb32f-44d1-5a0b-ae3c-55774da83992
+		summarizeBy: none
+		sourceColumn: am_hires
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rain 7 to 10am (mm)'
+		dataType: double
+		lineageTag: 7658f7ec-de22-59b0-b1a4-5376629f229f
+		summarizeBy: none
+		sourceColumn: am_rain
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Temperature 7 to 10am'
+		dataType: double
+		lineageTag: d1197b4e-ac0f-5ecc-819b-57c40c9dfd1f
+		summarizeBy: none
+		sourceColumn: am_temp
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Morning Detail'
+		dataType: string
+		lineageTag: 24a2fc34-3efc-549b-9a4f-9213757fa4fe
+		summarizeBy: none
+		sourceColumn: am_wet
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Hires Rest of Day'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4938336c-526b-5e37-a48a-207789839779
+		summarizeBy: none
+		sourceColumn: rest_hires
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Label'
+		dataType: string
+		isHidden
+		lineageTag: 57894b58-a072-59b0-81cc-c00fd726077a
+		summarizeBy: none
+		sourceColumn: month_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column Morning
+		dataType: string
+		isHidden
+		lineageTag: 4ffead9a-0e46-527c-bcac-7f74875ecafb
+		summarizeBy: none
+		sourceColumn: morning
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Mornings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "mornings_tab.csv"), [Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"date", type date},
+				            {"month", type text},
+				            {"am_hires", Int64.Type},
+				            {"am_rain", type number},
+				            {"am_temp", type number},
+				            {"am_wet", type text},
+				            {"rest_hires", Int64.Type},
+				            {"month_label", type text},
+				            {"morning", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

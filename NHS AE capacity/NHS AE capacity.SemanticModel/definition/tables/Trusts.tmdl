@@ -1,0 +1,274 @@
+/// One row per trust with a major A&E, November 2025 to October 2026 (provider files). Fact table.
+table Trusts
+	lineageTag: 633633c6-264f-5182-a30e-0ae3a405de77
+
+	measure 'Trust 12-hour waits' = SUM(Trusts[waits_12h])
+		formatString: #,##0
+		displayFolder: Trusts
+		lineageTag: 502eda37-0d5b-559c-8086-fd7966bcb8fc
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Share of all 12-hour waits at the trusts in view.
+	measure 'Share of England' = DIVIDE([Trust 12-hour waits], CALCULATE([Trust 12-hour waits], ALL(Trusts)))
+		formatString: 0.0%
+		displayFolder: Trusts
+		lineageTag: 6fd8026c-6a78-57de-8ded-834100497788
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Trust within 4 hours' = DIVIDE(SUM(Trusts[attendances]) - SUM(Trusts[over_4h]), SUM(Trusts[attendances]))
+		formatString: 0.0%
+		displayFolder: Trusts
+		lineageTag: b98e11f3-05b0-5271-8adb-c34881049275
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// 12-hour waits per 1,000 major (type 1) A&E attendances.
+	measure 'Waits per 1,000 attendances' = DIVIDE([Trust 12-hour waits], SUM(Trusts[attendances_type1])) * 1000
+		formatString: #,##0
+		displayFolder: Trusts
+		lineageTag: 1f6a9f04-b44a-5ba4-8f65-dc15c4727a2f
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'Trust attendances' = SUM(Trusts[attendances])
+		formatString: #,##0
+		displayFolder: Trusts
+		lineageTag: 3bb7f9ad-9614-5a43-afd0-b0a25708e6c6
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	/// Running share of all 12-hour waits, trusts taken biggest first.
+	measure 'Cumulative share of waits' =
+			VAR r = MAX(Trusts[rank_12h])
+			RETURN
+			    DIVIDE(
+			        CALCULATE([Trust 12-hour waits], FILTER(ALL(Trusts), Trusts[rank_12h] <= r)),
+			        CALCULATE([Trust 12-hour waits], ALL(Trusts))
+			    )
+		formatString: 0%
+		displayFolder: Trusts
+		lineageTag: 9557a847-745e-5ba6-b6b3-1588835c0dc7
+
+	measure 'Rank by 12-hour waits' = RANKX(ALL(Trusts[trust]), [Trust 12-hour waits])
+		formatString: 0
+		displayFolder: Trusts
+		lineageTag: 5361a911-b28f-5156-bea1-e406f56d7d8f
+
+	measure 'Share of attendances' = DIVIDE([Trust attendances], CALCULATE([Trust attendances], ALL(Trusts)))
+		formatString: 0.0%
+		displayFolder: Trusts
+		lineageTag: adf24653-5736-5a0f-bf42-62ea2ce8b9dc
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	column org_code
+		dataType: string
+		lineageTag: b92109fb-0cb6-5009-863d-018025d68de4
+		summarizeBy: none
+		sourceColumn: org_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column trust
+		dataType: string
+		lineageTag: 4741a445-942f-5754-b3cf-53c8c776cf1d
+		summarizeBy: none
+		sourceColumn: trust
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: 94e006cc-a705-5a1e-ae9d-b5b7f0ebba9b
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column kind
+		dataType: string
+		lineageTag: 168b627b-fdb3-567c-825f-8074da0ae43c
+		summarizeBy: none
+		sourceColumn: kind
+
+		annotation SummarizationSetBy = Automatic
+
+	column group
+		dataType: string
+		lineageTag: ea2e3a6d-b482-5c1e-bfb9-947fa7e9755d
+		summarizeBy: none
+		sourceColumn: group
+
+		annotation SummarizationSetBy = Automatic
+
+	column rank_12h
+		dataType: int64
+		formatString: 0
+		lineageTag: ad274196-eaf0-5183-8ce6-6bd5a63224b4
+		summarizeBy: none
+		sourceColumn: rank_12h
+
+		annotation SummarizationSetBy = Automatic
+
+	column rank_4h
+		dataType: int64
+		formatString: 0
+		lineageTag: 3cf5f850-e9a1-5100-9750-401085a33402
+		summarizeBy: none
+		sourceColumn: rank_4h
+
+		annotation SummarizationSetBy = Automatic
+
+	column attendances
+		dataType: int64
+		formatString: 0
+		lineageTag: 6412449a-d99a-570b-8c82-e8147ea92f09
+		summarizeBy: none
+		sourceColumn: attendances
+
+		annotation SummarizationSetBy = Automatic
+
+	column attendances_type1
+		dataType: int64
+		formatString: 0
+		lineageTag: 2be65e17-3c4d-5a1f-97ee-dee02e696b91
+		summarizeBy: none
+		sourceColumn: attendances_type1
+
+		annotation SummarizationSetBy = Automatic
+
+	column over_4h
+		dataType: int64
+		formatString: 0
+		lineageTag: 1db4195e-77e3-5f55-9c43-40df38660bf0
+		summarizeBy: none
+		sourceColumn: over_4h
+
+		annotation SummarizationSetBy = Automatic
+
+	column admissions_via_ae
+		dataType: int64
+		formatString: 0
+		lineageTag: 856baf7f-c82e-550a-9cbd-676f1c55e760
+		summarizeBy: none
+		sourceColumn: admissions_via_ae
+
+		annotation SummarizationSetBy = Automatic
+
+	column waits_12h
+		dataType: int64
+		formatString: 0
+		lineageTag: eb14a19e-7a6a-58f1-9883-04c58cd2b640
+		summarizeBy: none
+		sourceColumn: waits_12h
+
+		annotation SummarizationSetBy = Automatic
+
+	column waits_4_12h
+		dataType: int64
+		formatString: 0
+		lineageTag: cdd9703d-ca37-50e9-9c65-45ca319f74ee
+		summarizeBy: none
+		sourceColumn: waits_4_12h
+
+		annotation SummarizationSetBy = Automatic
+
+	column pct_4h
+		dataType: double
+		lineageTag: ae160025-e4a9-5b53-9824-835e8484a483
+		summarizeBy: none
+		sourceColumn: pct_4h
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pct_4h_type1
+		dataType: double
+		lineageTag: f9a3e939-01b4-5ad7-91dc-fec6840aa042
+		summarizeBy: none
+		sourceColumn: pct_4h_type1
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column waits_12h_per_1k_type1
+		dataType: double
+		lineageTag: c373391d-f920-5dc3-b34e-ca6fe814422c
+		summarizeBy: none
+		sourceColumn: waits_12h_per_1k_type1
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column waits_12h_per_1k_adm
+		dataType: double
+		lineageTag: 80d71701-28ea-504b-a820-a262bc053e50
+		summarizeBy: none
+		sourceColumn: waits_12h_per_1k_adm
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column share_12h
+		dataType: double
+		lineageTag: 8690de03-1efe-576f-97f6-fbd7a3863b0e
+		summarizeBy: none
+		sourceColumn: share_12h
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cum_share_12h
+		dataType: double
+		lineageTag: 079f225f-67cb-57be-9184-4eb40fbbb4e0
+		summarizeBy: none
+		sourceColumn: cum_share_12h
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Trusts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "trusts.csv"), [Delimiter = ",", Columns = 19, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"org_code", type text},
+				            {"trust", type text},
+				            {"region", type text},
+				            {"kind", type text},
+				            {"group", type text},
+				            {"rank_12h", Int64.Type},
+				            {"rank_4h", Int64.Type},
+				            {"attendances", Int64.Type},
+				            {"attendances_type1", Int64.Type},
+				            {"over_4h", Int64.Type},
+				            {"admissions_via_ae", Int64.Type},
+				            {"waits_12h", Int64.Type},
+				            {"waits_4_12h", Int64.Type},
+				            {"pct_4h", type number},
+				            {"pct_4h_type1", type number},
+				            {"waits_12h_per_1k_type1", type number},
+				            {"waits_12h_per_1k_adm", type number},
+				            {"share_12h", type number},
+				            {"cum_share_12h", type number}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

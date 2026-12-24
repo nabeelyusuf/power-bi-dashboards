@@ -1,0 +1,30 @@
+/// Airline brand (operating companies grouped, e.g. BA + BA CityFlyer + BA Euroflyer). Dimension.
+table Airline
+	lineageTag: e5238f67-5c03-5bdb-bd19-8603351dec12
+
+	column Airline
+		dataType: string
+		lineageTag: 88fea31a-3fd3-572c-8c5e-f020652c06d7
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Airline = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\" & "airlines_dim.csv"), [Delimiter = ",", Columns = 1, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Promoted Headers",
+				        {
+				            {"brand", type text}
+				        },
+				        "en-US"
+				    )
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

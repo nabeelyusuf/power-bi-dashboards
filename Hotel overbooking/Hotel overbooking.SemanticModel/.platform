@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Hotel overbooking"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "894dd883-83b2-5692-b7c9-f75e392dddca"
+  }
+}
